@@ -184,19 +184,19 @@
       },
       "last_start": "2026-12-13T02:00:00+00:00",
       "log": [
-        "Nov 15: Removed Joe Pyfer (16-3-0) vs Bo Nickal (9-1-0) \u00b7 Middleweight",
         "Nov 18: Moved to Prelims: Quentin Pasley (4-0-0) vs Junior Tafa (7-6-0) \u00b7 Light Heavyweight",
         "Nov 18: Removed Maycee Barber (15-3-0) vs Carli Judice (7-2-0) \u00b7 W Flyweight",
         "Nov 20: Added Kyler Phillips (12-5-0) vs Ethyn Ewing (10-2-0) \u00b7 Bantamweight (Main Card)",
         "Nov 20: Added Damian Pinas (11-1-0) vs Baisangur Susurkaev (12-0-0) \u00b7 Middleweight (Main Card)",
         "Nov 25: Prelims start moved to Sat Dec 12 3:00 PM PST",
         "Nov 27: Added Roque Concei\u00e7\u00e3o (12-3-0) vs Nilson Rojas (9-1-0) \u00b7 Flyweight (Early Prelims)",
-        "Nov 27: Added Jacqueline Cavalcanti (10-2-0) vs Michelle Montague (8-0-0) \u00b7 W Bantamweight (Early Prelims)"
+        "Nov 27: Added Jacqueline Cavalcanti (10-2-0) vs Michelle Montague (8-0-0) \u00b7 W Bantamweight (Early Prelims)",
+        "Nov 28: Prelims start moved to Sat Dec 12 4:00 PM PST"
       ],
       "starts": {
         "early": "2026-12-12T22:00:00+00:00",
         "main": "2026-12-13T02:00:00+00:00",
-        "prelims": "2026-12-12T23:00:00+00:00"
+        "prelims": "2026-12-13T00:00:00+00:00"
       }
     },
     "600061420": {
@@ -366,7 +366,7 @@
         },
         "marc-andre barriault vs tresean gore": {
           "kind": "prelims",
-          "line": "Tresean Gore (8-4-0) vs Marc-Andre Barriault (18-11-0) \u00b7 Middleweight"
+          "line": "Marc-Andre Barriault (18-11-0) vs Tresean Gore (8-4-0) \u00b7 Middleweight"
         }
       },
       "last_start": "2027-01-31T02:00:00+00:00",
@@ -531,7 +531,7 @@
           "line": "Mateusz R\u0119becki (21-5-0) vs Elves Brener (17-6-0) \u00b7 Lightweight"
         },
         "gabriel santos vs luke riley": {
-          "kind": "main",
+          "kind": "prelims",
           "line": "Luke Riley (14-0-0) vs Gabriel Santos (12-2-0) \u00b7 Featherweight"
         },
         "ian machado garry vs yaroslav amosov": {
@@ -568,19 +568,19 @@
         },
         "mehemmedeli osmanli vs pavel andrusca": {
           "kind": "prelims",
-          "line": "Pavel Andrusca (9-0-0) vs Mehemmedeli Osmanli (12-2-0) \u00b7 Bantamweight"
+          "line": "Pavel Andrusca (9-0-0) vs Mehemmedeli Osmanli (13-2-0) \u00b7 Bantamweight"
         }
       },
       "last_start": "2026-12-05T18:00:00+00:00",
       "log": [
-        "Nov 11: Moved to Prelims: Magomed Tuchalov (7-0-0) vs Ion Cutelaba (20-12-1) \u00b7 Light Heavyweight",
         "Nov 18: Moved to Main Card: Levan Chokheli (15-3-0) vs Islam Dulatov (12-1-0) \u00b7 Welterweight",
         "Nov 18: Moved to Main Card: Mairon Santos (18-1-0) vs Akbar Abdullaev (14-0-0) \u00b7 Lightweight",
         "Nov 18: Moved to Main Card: Magomed Tuchalov (7-0-0) vs Ion Cutelaba (20-12-1) \u00b7 Light Heavyweight",
         "Nov 21: Moved to Prelims: Levan Chokheli (15-3-0) vs Islam Dulatov (12-1-0) \u00b7 Welterweight",
         "Nov 21: Added Luke Riley (14-0-0) vs Gabriel Santos (12-2-0) \u00b7 Featherweight (Main Card)",
         "Nov 23: Moved to Main Card: Levan Chokheli (15-3-0) vs Islam Dulatov (12-1-0) \u00b7 Welterweight",
-        "Nov 24: Added Mateusz R\u0119becki (21-5-0) vs Elves Brener (17-6-0) \u00b7 Lightweight (Prelims)"
+        "Nov 24: Added Mateusz R\u0119becki (21-5-0) vs Elves Brener (17-6-0) \u00b7 Lightweight (Prelims)",
+        "Nov 28: Moved to Prelims: Luke Riley (14-0-0) vs Gabriel Santos (12-2-0) \u00b7 Featherweight"
       ],
       "starts": {
         "main": "2026-12-05T18:00:00+00:00",
@@ -591,7 +591,7 @@
       "bouts": {
         "gabriel bonfim vs sean brady": {
           "kind": "main",
-          "line": "Gabriel Bonfim (20-1-0) vs Sean Brady (19-2-0) \u00b7 Welterweight"
+          "line": "Sean Brady (19-2-0) vs Gabriel Bonfim (20-1-0) \u00b7 Welterweight"
         }
       },
       "last_start": "2027-01-24T01:00:00+00:00",
@@ -607,18 +607,22 @@
           "line": "Joe Pyfer (16-3-0) vs Bo Nickal (9-1-0) \u00b7 Middleweight"
         }
       },
-      "last_start": "2027-02-14T01:00:00+00:00",
-      "log": [],
+      "last_start": "2027-02-13T22:00:00+00:00",
+      "log": [
+        "Nov 28: Main Card start moved to Sat Feb 13 2:00 PM PST"
+      ],
       "starts": {
-        "main": "2027-02-14T01:00:00+00:00"
+        "main": "2027-02-13T22:00:00+00:00"
       }
     },
     "600062902": {
       "bouts": {},
-      "last_start": "2027-02-20T23:00:00+00:00",
-      "log": [],
+      "last_start": "2027-02-20T22:00:00+00:00",
+      "log": [
+        "Nov 28: Card start moved to Sat Feb 20 2:00 PM PST"
+      ],
       "starts": {
-        "card": "2027-02-20T23:00:00+00:00"
+        "card": "2027-02-20T22:00:00+00:00"
       }
     }
   },
@@ -649,19 +653,19 @@
       "seq": 7
     },
     "ufc-600061401-early@ufc-calendar": {
-      "hash": "818555b8d3bf7d63b218b386188fc5b22f5c29079a082c5355e1f762a4b0c7f1",
-      "modified": "20261127T211557Z",
-      "seq": 0
+      "hash": "17a81042d47e237f375b1896501c6a50da24248f4945264290742372590324de",
+      "modified": "20261129T072236Z",
+      "seq": 1
     },
     "ufc-600061401-main@ufc-calendar": {
-      "hash": "c91adc37610b67635c258b9fc2788021fac5ed2435481b87b586f80273e270d9",
-      "modified": "20261127T211557Z",
-      "seq": 7
+      "hash": "e669601e1def22b8de745a5667dc523832c4cd258c76c53aa0cfb96e06350f56",
+      "modified": "20261129T072236Z",
+      "seq": 8
     },
     "ufc-600061401-prelims@ufc-calendar": {
-      "hash": "b823d066c850cbd74ddebb64ddf027e7907245a99cda29b894835f1c24bce17a",
-      "modified": "20261127T211557Z",
-      "seq": 6
+      "hash": "ae9c0aa0eedc2b24bc5bcb6dfa6f66d60fafd0bbe28c782dcf6941ea2470c3cd",
+      "modified": "20261129T072236Z",
+      "seq": 7
     },
     "ufc-600061420-main@ufc-calendar": {
       "hash": "811889b0937719dfbf5707b02c46aa9be9f1c3374adcc1d2faa4def721ba1c0b",
@@ -694,9 +698,9 @@
       "seq": 3
     },
     "ufc-600062191-prelims@ufc-calendar": {
-      "hash": "9b454117ec34d84e79b8bb8cbebd1f9c4e24e5c3736948424439e1e3f7e85876",
-      "modified": "20261124T021152Z",
-      "seq": 2
+      "hash": "84185367dbccfa7d32d8ee084a137334f9926944753d73fb6df0698b9fe87e7b",
+      "modified": "20261129T072236Z",
+      "seq": 3
     },
     "ufc-600062420-main@ufc-calendar": {
       "hash": "2b586afe8d0ba6e5a565b3fc7a904123bc937185fe99743f30ae912c04c787dc",
@@ -719,29 +723,29 @@
       "seq": 1
     },
     "ufc-600062700-main@ufc-calendar": {
-      "hash": "4c909f53505d5d7e4137721fa83bec4f9fb24d69cf961541ac7913749a9f7ed3",
-      "modified": "20261125T155705Z",
-      "seq": 6
+      "hash": "caecb88b5279b75ac5a4075c62cdc5dff186c83281616bf86e2eb8e58ab348d0",
+      "modified": "20261129T072236Z",
+      "seq": 7
     },
     "ufc-600062700-prelims@ufc-calendar": {
-      "hash": "4f5ac5c3e9d5a604b16b2935413bde0e406b37f8c221851505715fe36c788ce9",
-      "modified": "20261124T133913Z",
-      "seq": 5
+      "hash": "9b1cccb5e90b0d2ded9cbaf740ac4e97876ba2981d52be75ea74a01ab67002bf",
+      "modified": "20261129T072236Z",
+      "seq": 6
     },
     "ufc-600062900-main@ufc-calendar": {
-      "hash": "7b375cdb2867e30c9a00e68807d0a6789a3adc8869a3dea80f7906e24f396cfd",
-      "modified": "20261115T062554Z",
-      "seq": 0
+      "hash": "71d2f2e11383565f13dc29ef427ae2f64f1019a6c0285a591b764c3c12081991",
+      "modified": "20261129T072236Z",
+      "seq": 1
     },
     "ufc-600062901-main@ufc-calendar": {
-      "hash": "62866109d911c7db3adda04cc36b12d58022b5db49dcb59fe1c1a5d8084b435a",
-      "modified": "20261115T062554Z",
-      "seq": 0
+      "hash": "8cb080551f96c4862e633814928e3dc29fba3c0a313c9ac6f4797bdacbdc4b3e",
+      "modified": "20261129T072236Z",
+      "seq": 1
     },
     "ufc-600062902-card@ufc-calendar": {
-      "hash": "0767a2e955c24bced081b2defc4ed98151b9cf4693e7a42ecddeb35a3281ffa0",
-      "modified": "20261115T062554Z",
-      "seq": 0
+      "hash": "4e49660a9ff18473b21eb60b82799d8f3dbcc17094147f84c58f74d3e3b94bf3",
+      "modified": "20261129T072236Z",
+      "seq": 1
     }
   }
 }
