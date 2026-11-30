@@ -9,42 +9,10 @@ X-WR-CALDESC:UFC events and Dana White's Contender Series\, split by card s
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:ufc-600061420-prelims@ufc-calendar
-DTSTAMP:20261101T055927Z
-LAST-MODIFIED:20261101T055927Z
-SEQUENCE:5
-DTSTART:20261031T210000Z
-DTEND:20261101T000000Z
-SUMMARY:UFC Fight Night Prelims: Moicano vs. Nolan
-DESCRIPTION:Prelims starts Sat Oct 31 2:00 PM PDT\nWatch: Paramount+\n\nFra
- ncis Marshall (10-4-0) vs Dakota Hope (12-2-0) · Featherweight · W: Dako
- ta Hope\nRodrigo Sezinando (10-2-0) vs Theodor Berggren (8-5-0) · Welterw
- eight · W: Rodrigo Sezinando\nJulian Erosa (32-14-0) vs JeongYeong Lee (1
- 1-4-0) · Featherweight · W: Julian Erosa\nZach Reese (11-4-0) vs Mickey 
- Gall (7-8-0) · Middleweight · W: Zach Reese\nNick Klein (6-4-0) vs Joe K
- ropschot (10-3-0) · Middleweight · W: Joe Kropschot\nTalita Alencar (8-2
- -1) vs Piera Rodriguez (13-2-0) · W Strawweight · W: Piera Rodriguez\nLu
- cia Szabová (13-0-0) vs Tainara Lisboa (7-5-0) · W Flyweight · W: Lucia
-  Szabová\n\nUpdates:\nOct 24: Added Zach Reese (10-4-0) vs Mickey Gall (7
- -7-0) · Middleweight (Prelims)\nOct 24: Added Francis Marshall (10-3-0) v
- s Dakota Hope (11-2-0) · Featherweight (Main Card)\nOct 24: Added Randy B
- rown (20-8-0) vs Jacobe Smith (13-0-0) · Welterweight (Main Card)\nOct 26
- : Moved to Prelims: Francis Marshall (10-3-0) vs Dakota Hope (11-2-0) · F
- eatherweight\nOct 27: Removed Azamat Bekoev (20-5-0) vs Andre Petroski (13
- -7-0) · Middleweight\n\nFull card: https://www.espn.com/mma/fightcenter/_
- /id/600061420/league/ufc\nTimes and bouts can change\; this calendar refre
- shes every few hours.
-LOCATION:Meta APEX\, Las Vegas\, NV
-URL:https://www.espn.com/mma/fightcenter/_/id/600061420/league/ufc
-CATEGORIES:UFC\,Prelims
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ufc-600061420-main@ufc-calendar
-DTSTAMP:20261101T055927Z
-LAST-MODIFIED:20261101T055927Z
-SEQUENCE:5
+DTSTAMP:20261130T223007Z
+LAST-MODIFIED:20261130T223007Z
+SEQUENCE:6
 DTSTART:20261101T000000Z
 DTEND:20261101T030000Z
 SUMMARY:UFC Fight Night Main Card: Moicano vs. Nolan
@@ -55,14 +23,19 @@ DESCRIPTION:Main Card starts Sat Oct 31 5:00 PM PDT\nWatch: Paramount+\n\nR
  · W: Cody Durden\nYana Santos (17-9-0) vs Luana Santos (12-2-0) · W Bant
  amweight · W: Luana Santos\nJean-Paul Lebosnoyani (12-2-0) vs Farman Hasa
  nov (5-1-0) · Welterweight · W: Jean-Paul Lebosnoyani\n\nUpdates:\nOct 2
- 4: Added Zach Reese (10-4-0) vs Mickey Gall (7-7-0) · Middleweight (Preli
- ms)\nOct 24: Added Francis Marshall (10-3-0) vs Dakota Hope (11-2-0) · Fe
- atherweight (Main Card)\nOct 24: Added Randy Brown (20-8-0) vs Jacobe Smit
- h (13-0-0) · Welterweight (Main Card)\nOct 26: Moved to Prelims: Francis 
- Marshall (10-3-0) vs Dakota Hope (11-2-0) · Featherweight\nOct 27: Remove
- d Azamat Bekoev (20-5-0) vs Andre Petroski (13-7-0) · Middleweight\n\nFul
- l card: https://www.espn.com/mma/fightcenter/_/id/600061420/league/ufc\nTi
- mes and bouts can change\; this calendar refreshes every few hours.
+ 7: Removed Azamat Bekoev (20-5-0) vs Andre Petroski (13-7-0) · Middleweig
+ ht\nNov 30: Removed Francis Marshall (10-4-0) vs Dakota Hope (12-2-0) · F
+ eatherweight · W: Dakota Hope\nNov 30: Removed Julian Erosa (32-14-0) vs 
+ JeongYeong Lee (11-4-0) · Featherweight · W: Julian Erosa\nNov 30: Remov
+ ed Nick Klein (6-4-0) vs Joe Kropschot (10-3-0) · Middleweight · W: Joe 
+ Kropschot\nNov 30: Removed Lucia Szabová (13-0-0) vs Tainara Lisboa (7-5-
+ 0) · W Flyweight · W: Lucia Szabová\nNov 30: Removed Zach Reese (11-4-0
+ ) vs Mickey Gall (7-8-0) · Middleweight · W: Zach Reese\nNov 30: Removed
+  Talita Alencar (8-2-1) vs Piera Rodriguez (13-2-0) · W Strawweight · W:
+  Piera Rodriguez\nNov 30: Removed Rodrigo Sezinando (10-2-0) vs Theodor Be
+ rggren (8-5-0) · Welterweight · W: Rodrigo Sezinando\n\nFull card: https
+ ://www.espn.com/mma/fightcenter/_/id/600061420/league/ufc\nTimes and bouts
+  can change\; this calendar refreshes every few hours.
 LOCATION:Meta APEX\, Las Vegas\, NV
 URL:https://www.espn.com/mma/fightcenter/_/id/600061420/league/ufc
 CATEGORIES:UFC\,Main Card

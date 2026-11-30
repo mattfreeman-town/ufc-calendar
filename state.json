@@ -205,10 +205,6 @@
           "kind": "main",
           "line": "Ode' Osbourne (13-10-0) vs Cody Durden (19-11-1) \u00b7 Flyweight \u00b7 W: Cody Durden"
         },
-        "dakota hope vs francis marshall": {
-          "kind": "prelims",
-          "line": "Francis Marshall (10-4-0) vs Dakota Hope (12-2-0) \u00b7 Featherweight \u00b7 W: Dakota Hope"
-        },
         "farman hasanov vs jean-paul lebosnoyani": {
           "kind": "main",
           "line": "Jean-Paul Lebosnoyani (12-2-0) vs Farman Hasanov (5-1-0) \u00b7 Welterweight \u00b7 W: Jean-Paul Lebosnoyani"
@@ -217,50 +213,28 @@
           "kind": "main",
           "line": "Randy Brown (20-9-0) vs Jacobe Smith (14-0-0) \u00b7 Welterweight \u00b7 W: Jacobe Smith"
         },
-        "jeongyeong lee vs julian erosa": {
-          "kind": "prelims",
-          "line": "Julian Erosa (32-14-0) vs JeongYeong Lee (11-4-0) \u00b7 Featherweight \u00b7 W: Julian Erosa"
-        },
-        "joe kropschot vs nick klein": {
-          "kind": "prelims",
-          "line": "Nick Klein (6-4-0) vs Joe Kropschot (10-3-0) \u00b7 Middleweight \u00b7 W: Joe Kropschot"
-        },
         "luana santos vs yana santos": {
           "kind": "main",
           "line": "Yana Santos (17-9-0) vs Luana Santos (12-2-0) \u00b7 W Bantamweight \u00b7 W: Luana Santos"
         },
-        "lucia szabov\u00e1 vs tainara lisboa": {
-          "kind": "prelims",
-          "line": "Lucia Szabov\u00e1 (13-0-0) vs Tainara Lisboa (7-5-0) \u00b7 W Flyweight \u00b7 W: Lucia Szabov\u00e1"
-        },
-        "mickey gall vs zach reese": {
-          "kind": "prelims",
-          "line": "Zach Reese (11-4-0) vs Mickey Gall (7-8-0) \u00b7 Middleweight \u00b7 W: Zach Reese"
-        },
-        "piera rodriguez vs talita alencar": {
-          "kind": "prelims",
-          "line": "Talita Alencar (8-2-1) vs Piera Rodriguez (13-2-0) \u00b7 W Strawweight \u00b7 W: Piera Rodriguez"
-        },
         "renato moicano vs tom nolan": {
           "kind": "main",
           "line": "Renato Moicano (21-8-1) vs Tom Nolan (12-1-0) \u00b7 Lightweight \u00b7 W: Tom Nolan"
-        },
-        "rodrigo sezinando vs theodor berggren": {
-          "kind": "prelims",
-          "line": "Rodrigo Sezinando (10-2-0) vs Theodor Berggren (8-5-0) \u00b7 Welterweight \u00b7 W: Rodrigo Sezinando"
         }
       },
       "last_start": "2026-11-01T00:00:00+00:00",
       "log": [
-        "Oct 24: Added Zach Reese (10-4-0) vs Mickey Gall (7-7-0) \u00b7 Middleweight (Prelims)",
-        "Oct 24: Added Francis Marshall (10-3-0) vs Dakota Hope (11-2-0) \u00b7 Featherweight (Main Card)",
-        "Oct 24: Added Randy Brown (20-8-0) vs Jacobe Smith (13-0-0) \u00b7 Welterweight (Main Card)",
-        "Oct 26: Moved to Prelims: Francis Marshall (10-3-0) vs Dakota Hope (11-2-0) \u00b7 Featherweight",
-        "Oct 27: Removed Azamat Bekoev (20-5-0) vs Andre Petroski (13-7-0) \u00b7 Middleweight"
+        "Oct 27: Removed Azamat Bekoev (20-5-0) vs Andre Petroski (13-7-0) \u00b7 Middleweight",
+        "Nov 30: Removed Francis Marshall (10-4-0) vs Dakota Hope (12-2-0) \u00b7 Featherweight \u00b7 W: Dakota Hope",
+        "Nov 30: Removed Julian Erosa (32-14-0) vs JeongYeong Lee (11-4-0) \u00b7 Featherweight \u00b7 W: Julian Erosa",
+        "Nov 30: Removed Nick Klein (6-4-0) vs Joe Kropschot (10-3-0) \u00b7 Middleweight \u00b7 W: Joe Kropschot",
+        "Nov 30: Removed Lucia Szabov\u00e1 (13-0-0) vs Tainara Lisboa (7-5-0) \u00b7 W Flyweight \u00b7 W: Lucia Szabov\u00e1",
+        "Nov 30: Removed Zach Reese (11-4-0) vs Mickey Gall (7-8-0) \u00b7 Middleweight \u00b7 W: Zach Reese",
+        "Nov 30: Removed Talita Alencar (8-2-1) vs Piera Rodriguez (13-2-0) \u00b7 W Strawweight \u00b7 W: Piera Rodriguez",
+        "Nov 30: Removed Rodrigo Sezinando (10-2-0) vs Theodor Berggren (8-5-0) \u00b7 Welterweight \u00b7 W: Rodrigo Sezinando"
       ],
       "starts": {
-        "main": "2026-11-01T00:00:00+00:00",
-        "prelims": "2026-10-31T21:00:00+00:00"
+        "main": "2026-11-01T00:00:00+00:00"
       }
     },
     "600061665": {
@@ -714,14 +688,9 @@
       "seq": 8
     },
     "ufc-600061420-main@ufc-calendar": {
-      "hash": "811889b0937719dfbf5707b02c46aa9be9f1c3374adcc1d2faa4def721ba1c0b",
-      "modified": "20261101T055927Z",
-      "seq": 5
-    },
-    "ufc-600061420-prelims@ufc-calendar": {
-      "hash": "da483a704bc1a01bfa72058db6e49033c381130eb8ab5eac3c6ef5afb705b0af",
-      "modified": "20261101T055927Z",
-      "seq": 5
+      "hash": "2e3ccb4b2ab2dc424df2ed1bdb880e9f31efe74cddc953e0806000fa129589f9",
+      "modified": "20261130T223007Z",
+      "seq": 6
     },
     "ufc-600061665-main@ufc-calendar": {
       "hash": "e5792265d9ee3148a980f904fd040b794020b683c685881c381f03ad1dc3dd79",
