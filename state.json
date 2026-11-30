@@ -184,19 +184,19 @@
       },
       "last_start": "2026-12-13T02:00:00+00:00",
       "log": [
-        "Nov 18: Moved to Prelims: Quentin Pasley (4-0-0) vs Junior Tafa (7-6-0) \u00b7 Light Heavyweight",
         "Nov 18: Removed Maycee Barber (15-3-0) vs Carli Judice (7-2-0) \u00b7 W Flyweight",
         "Nov 20: Added Kyler Phillips (12-5-0) vs Ethyn Ewing (10-2-0) \u00b7 Bantamweight (Main Card)",
         "Nov 20: Added Damian Pinas (11-1-0) vs Baisangur Susurkaev (12-0-0) \u00b7 Middleweight (Main Card)",
         "Nov 25: Prelims start moved to Sat Dec 12 3:00 PM PST",
         "Nov 27: Added Roque Concei\u00e7\u00e3o (12-3-0) vs Nilson Rojas (9-1-0) \u00b7 Flyweight (Early Prelims)",
         "Nov 27: Added Jacqueline Cavalcanti (10-2-0) vs Michelle Montague (8-0-0) \u00b7 W Bantamweight (Early Prelims)",
-        "Nov 28: Prelims start moved to Sat Dec 12 4:00 PM PST"
+        "Nov 28: Prelims start moved to Sat Dec 12 4:00 PM PST",
+        "Nov 29: Prelims start moved to Sat Dec 12 3:00 PM PST"
       ],
       "starts": {
         "early": "2026-12-12T22:00:00+00:00",
         "main": "2026-12-13T02:00:00+00:00",
-        "prelims": "2026-12-13T00:00:00+00:00"
+        "prelims": "2026-12-12T23:00:00+00:00"
       }
     },
     "600061420": {
@@ -531,7 +531,7 @@
           "line": "Mateusz R\u0119becki (21-5-0) vs Elves Brener (17-6-0) \u00b7 Lightweight"
         },
         "gabriel santos vs luke riley": {
-          "kind": "prelims",
+          "kind": "main",
           "line": "Luke Riley (14-0-0) vs Gabriel Santos (12-2-0) \u00b7 Featherweight"
         },
         "ian machado garry vs yaroslav amosov": {
@@ -558,10 +558,6 @@
           "kind": "prelims",
           "line": "Marco Tulio (14-3-0) vs JunYong Park (19-7-0) \u00b7 Middleweight"
         },
-        "mario pinto vs serghei spivac": {
-          "kind": "main",
-          "line": "Serghei Spivac (18-7-0) vs Mario Pinto (13-0-0) \u00b7 Heavyweight"
-        },
         "matthieu letho duclos vs modestino rodrigues": {
           "kind": "prelims",
           "line": "Modestino Rodrigues (8-1-0) vs Matthieu Letho Duclos (11-3-0) \u00b7 Middleweight"
@@ -573,14 +569,14 @@
       },
       "last_start": "2026-12-05T18:00:00+00:00",
       "log": [
-        "Nov 18: Moved to Main Card: Levan Chokheli (15-3-0) vs Islam Dulatov (12-1-0) \u00b7 Welterweight",
-        "Nov 18: Moved to Main Card: Mairon Santos (18-1-0) vs Akbar Abdullaev (14-0-0) \u00b7 Lightweight",
         "Nov 18: Moved to Main Card: Magomed Tuchalov (7-0-0) vs Ion Cutelaba (20-12-1) \u00b7 Light Heavyweight",
         "Nov 21: Moved to Prelims: Levan Chokheli (15-3-0) vs Islam Dulatov (12-1-0) \u00b7 Welterweight",
         "Nov 21: Added Luke Riley (14-0-0) vs Gabriel Santos (12-2-0) \u00b7 Featherweight (Main Card)",
         "Nov 23: Moved to Main Card: Levan Chokheli (15-3-0) vs Islam Dulatov (12-1-0) \u00b7 Welterweight",
         "Nov 24: Added Mateusz R\u0119becki (21-5-0) vs Elves Brener (17-6-0) \u00b7 Lightweight (Prelims)",
-        "Nov 28: Moved to Prelims: Luke Riley (14-0-0) vs Gabriel Santos (12-2-0) \u00b7 Featherweight"
+        "Nov 28: Moved to Prelims: Luke Riley (14-0-0) vs Gabriel Santos (12-2-0) \u00b7 Featherweight",
+        "Nov 29: Moved to Main Card: Luke Riley (14-0-0) vs Gabriel Santos (12-2-0) \u00b7 Featherweight",
+        "Nov 29: Removed Serghei Spivac (18-7-0) vs Mario Pinto (13-0-0) \u00b7 Heavyweight"
       ],
       "starts": {
         "main": "2026-12-05T18:00:00+00:00",
@@ -591,7 +587,7 @@
       "bouts": {
         "gabriel bonfim vs sean brady": {
           "kind": "main",
-          "line": "Sean Brady (19-2-0) vs Gabriel Bonfim (20-1-0) \u00b7 Welterweight"
+          "line": "Gabriel Bonfim (20-1-0) vs Sean Brady (19-2-0) \u00b7 Welterweight"
         }
       },
       "last_start": "2027-01-24T01:00:00+00:00",
@@ -653,19 +649,19 @@
       "seq": 7
     },
     "ufc-600061401-early@ufc-calendar": {
-      "hash": "17a81042d47e237f375b1896501c6a50da24248f4945264290742372590324de",
-      "modified": "20261129T072236Z",
-      "seq": 1
+      "hash": "a6d73896f374ecdb064110fc6cdfd46a907c4230d1328dd7683d4f4d28b70aa3",
+      "modified": "20261130T000918Z",
+      "seq": 2
     },
     "ufc-600061401-main@ufc-calendar": {
-      "hash": "e669601e1def22b8de745a5667dc523832c4cd258c76c53aa0cfb96e06350f56",
-      "modified": "20261129T072236Z",
-      "seq": 8
+      "hash": "a56689d358dcd1ef6670637137fc89d4cc5ba52dec6502114aa3870d84f2c646",
+      "modified": "20261130T000918Z",
+      "seq": 9
     },
     "ufc-600061401-prelims@ufc-calendar": {
-      "hash": "ae9c0aa0eedc2b24bc5bcb6dfa6f66d60fafd0bbe28c782dcf6941ea2470c3cd",
-      "modified": "20261129T072236Z",
-      "seq": 7
+      "hash": "35623ad7136b294855990c76b7500c7f8b6c53bb18e5700f41a3389957d18937",
+      "modified": "20261130T000918Z",
+      "seq": 8
     },
     "ufc-600061420-main@ufc-calendar": {
       "hash": "811889b0937719dfbf5707b02c46aa9be9f1c3374adcc1d2faa4def721ba1c0b",
@@ -723,19 +719,19 @@
       "seq": 1
     },
     "ufc-600062700-main@ufc-calendar": {
-      "hash": "caecb88b5279b75ac5a4075c62cdc5dff186c83281616bf86e2eb8e58ab348d0",
-      "modified": "20261129T072236Z",
-      "seq": 7
+      "hash": "1be3b7994eae5527175ef3afd69c718aba6cbec55d372b3d98842abcf072107b",
+      "modified": "20261130T000918Z",
+      "seq": 8
     },
     "ufc-600062700-prelims@ufc-calendar": {
-      "hash": "9b1cccb5e90b0d2ded9cbaf740ac4e97876ba2981d52be75ea74a01ab67002bf",
-      "modified": "20261129T072236Z",
-      "seq": 6
+      "hash": "4c2197a6e0b7416a83800099f4478b6d00ff48993ea100b085b1bf148f12b70d",
+      "modified": "20261130T000918Z",
+      "seq": 7
     },
     "ufc-600062900-main@ufc-calendar": {
-      "hash": "71d2f2e11383565f13dc29ef427ae2f64f1019a6c0285a591b764c3c12081991",
-      "modified": "20261129T072236Z",
-      "seq": 1
+      "hash": "b8aba031cc8f6cf05157d12d7f330fb474d1ede546037f1fa6389d11f2343f16",
+      "modified": "20261130T000918Z",
+      "seq": 2
     },
     "ufc-600062901-main@ufc-calendar": {
       "hash": "8cb080551f96c4862e633814928e3dc29fba3c0a313c9ac6f4797bdacbdc4b3e",
