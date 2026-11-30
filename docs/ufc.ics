@@ -529,17 +529,64 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ufc-600062900-prelims@ufc-calendar
+DTSTAMP:20261130T081502Z
+LAST-MODIFIED:20261130T081502Z
+SEQUENCE:0
+DTSTART:20270123T220000Z
+DTEND:20270124T010000Z
+SUMMARY:UFC Fight Night Prelims: Bonfim vs. Brady
+DESCRIPTION:Prelims starts Sat Jan 23 2:00 PM PST\nWatch: Paramount+\n\nTre
+ nt Miller (10-3-0) vs Nick Klein (6-4-0) · Middleweight\nRamon Taveras (1
+ 0-4-0) vs Roman Puga (6-1-0) · Featherweight\nJamall Emmers (23-8-0) vs R
+ amiro Jimenez (11-0-0) · Featherweight\nAnna Melisano (6-2-0) vs Marina S
+ pasić (7-2-0) · W Strawweight\nTy Miller (8-0-0) vs Christopher Alvidrez
+  (7-1-0) · Welterweight\nSmilla Sundell (3-0-0) vs Melissa Mullins (7-3-0
+ ) · W Bantamweight\n\nUpdates:\nNov 30: Added Jamall Emmers (23-8-0) vs R
+ amiro Jimenez (11-0-0) · Featherweight (Prelims)\nNov 30: Added Anna Meli
+ sano (6-2-0) vs Marina Spasić (7-2-0) · W Strawweight (Prelims)\nNov 30:
+  Added Ty Miller (8-0-0) vs Christopher Alvidrez (7-1-0) · Welterweight (
+ Prelims)\nNov 30: Added Smilla Sundell (3-0-0) vs Melissa Mullins (7-3-0) 
+ · W Bantamweight (Prelims)\nNov 30: Added Pat Sabatini (22-5-0) vs Vinici
+ us Oliveira (24-4-0) · Featherweight (Main Card)\nNov 30: Added Neil Magn
+ y (32-15-0) vs Daniil Donchenko (16-2-0) · Welterweight (Main Card)\nNov 
+ 30: Added Azamat Bekoev (20-5-0) vs Eric McConico (11-5-1) · Middleweight
+  (Main Card)\nNov 30: Added Yadier del Valle (11-1-0) vs Ezra Elliott (8-0
+ -0) · Featherweight (Main Card)\n\nFull card: https://www.espn.com/mma/fi
+ ghtcenter/_/id/600062900/league/ufc\nTimes and bouts can change\; this cal
+ endar refreshes every few hours.
+LOCATION:Meta APEX\, Las Vegas\, NV
+URL:https://www.espn.com/mma/fightcenter/_/id/600062900/league/ufc
+CATEGORIES:UFC\,Prelims
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ufc-600062900-main@ufc-calendar
-DTSTAMP:20261130T000918Z
-LAST-MODIFIED:20261130T000918Z
-SEQUENCE:2
+DTSTAMP:20261130T081502Z
+LAST-MODIFIED:20261130T081502Z
+SEQUENCE:3
 DTSTART:20270124T010000Z
 DTEND:20270124T040000Z
-SUMMARY:UFC Fight Night Main Card: Brady vs. Bonfim
+SUMMARY:UFC Fight Night Main Card: Bonfim vs. Brady
 DESCRIPTION:Main Card starts Sat Jan 23 5:00 PM PST\nWatch: Paramount+\n\nG
- abriel Bonfim (20-1-0) vs Sean Brady (19-2-0) · Welterweight\n\nFull card
- : https://www.espn.com/mma/fightcenter/_/id/600062900/league/ufc\nTimes an
- d bouts can change\; this calendar refreshes every few hours.
+ abriel Bonfim (20-1-0) vs Sean Brady (19-2-0) · Welterweight\nPat Sabatin
+ i (22-5-0) vs Vinicius Oliveira (24-4-0) · Featherweight\nNeil Magny (32-
+ 15-0) vs Daniil Donchenko (16-2-0) · Welterweight\nAzamat Bekoev (20-5-0)
+  vs Eric McConico (11-5-1) · Middleweight\nYadier del Valle (11-1-0) vs E
+ zra Elliott (8-0-0) · Featherweight\n\nUpdates:\nNov 30: Added Jamall Emm
+ ers (23-8-0) vs Ramiro Jimenez (11-0-0) · Featherweight (Prelims)\nNov 30
+ : Added Anna Melisano (6-2-0) vs Marina Spasić (7-2-0) · W Strawweight (
+ Prelims)\nNov 30: Added Ty Miller (8-0-0) vs Christopher Alvidrez (7-1-0) 
+ · Welterweight (Prelims)\nNov 30: Added Smilla Sundell (3-0-0) vs Melissa
+  Mullins (7-3-0) · W Bantamweight (Prelims)\nNov 30: Added Pat Sabatini (
+ 22-5-0) vs Vinicius Oliveira (24-4-0) · Featherweight (Main Card)\nNov 30
+ : Added Neil Magny (32-15-0) vs Daniil Donchenko (16-2-0) · Welterweight 
+ (Main Card)\nNov 30: Added Azamat Bekoev (20-5-0) vs Eric McConico (11-5-1
+ ) · Middleweight (Main Card)\nNov 30: Added Yadier del Valle (11-1-0) vs 
+ Ezra Elliott (8-0-0) · Featherweight (Main Card)\n\nFull card: https://ww
+ w.espn.com/mma/fightcenter/_/id/600062900/league/ufc\nTimes and bouts can 
+ change\; this calendar refreshes every few hours.
 LOCATION:Meta APEX\, Las Vegas\, NV
 URL:https://www.espn.com/mma/fightcenter/_/id/600062900/league/ufc
 CATEGORIES:UFC\,Main Card

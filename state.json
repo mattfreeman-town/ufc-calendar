@@ -585,15 +585,65 @@
     },
     "600062900": {
       "bouts": {
+        "anna melisano vs marina spasi\u0107": {
+          "kind": "prelims",
+          "line": "Anna Melisano (6-2-0) vs Marina Spasi\u0107 (7-2-0) \u00b7 W Strawweight"
+        },
+        "azamat bekoev vs eric mcconico": {
+          "kind": "main",
+          "line": "Azamat Bekoev (20-5-0) vs Eric McConico (11-5-1) \u00b7 Middleweight"
+        },
+        "christopher alvidrez vs ty miller": {
+          "kind": "prelims",
+          "line": "Ty Miller (8-0-0) vs Christopher Alvidrez (7-1-0) \u00b7 Welterweight"
+        },
+        "daniil donchenko vs neil magny": {
+          "kind": "main",
+          "line": "Neil Magny (32-15-0) vs Daniil Donchenko (16-2-0) \u00b7 Welterweight"
+        },
+        "ezra elliott vs yadier del valle": {
+          "kind": "main",
+          "line": "Yadier del Valle (11-1-0) vs Ezra Elliott (8-0-0) \u00b7 Featherweight"
+        },
         "gabriel bonfim vs sean brady": {
           "kind": "main",
           "line": "Gabriel Bonfim (20-1-0) vs Sean Brady (19-2-0) \u00b7 Welterweight"
+        },
+        "jamall emmers vs ramiro jimenez": {
+          "kind": "prelims",
+          "line": "Jamall Emmers (23-8-0) vs Ramiro Jimenez (11-0-0) \u00b7 Featherweight"
+        },
+        "melissa mullins vs smilla sundell": {
+          "kind": "prelims",
+          "line": "Smilla Sundell (3-0-0) vs Melissa Mullins (7-3-0) \u00b7 W Bantamweight"
+        },
+        "nick klein vs trent miller": {
+          "kind": "prelims",
+          "line": "Trent Miller (10-3-0) vs Nick Klein (6-4-0) \u00b7 Middleweight"
+        },
+        "pat sabatini vs vinicius oliveira": {
+          "kind": "main",
+          "line": "Pat Sabatini (22-5-0) vs Vinicius Oliveira (24-4-0) \u00b7 Featherweight"
+        },
+        "ramon taveras vs roman puga": {
+          "kind": "prelims",
+          "line": "Ramon Taveras (10-4-0) vs Roman Puga (6-1-0) \u00b7 Featherweight"
         }
       },
       "last_start": "2027-01-24T01:00:00+00:00",
-      "log": [],
+      "log": [
+        "Nov 30: Added Jamall Emmers (23-8-0) vs Ramiro Jimenez (11-0-0) \u00b7 Featherweight (Prelims)",
+        "Nov 30: Added Anna Melisano (6-2-0) vs Marina Spasi\u0107 (7-2-0) \u00b7 W Strawweight (Prelims)",
+        "Nov 30: Added Ty Miller (8-0-0) vs Christopher Alvidrez (7-1-0) \u00b7 Welterweight (Prelims)",
+        "Nov 30: Added Smilla Sundell (3-0-0) vs Melissa Mullins (7-3-0) \u00b7 W Bantamweight (Prelims)",
+        "Nov 30: Added Pat Sabatini (22-5-0) vs Vinicius Oliveira (24-4-0) \u00b7 Featherweight (Main Card)",
+        "Nov 30: Added Neil Magny (32-15-0) vs Daniil Donchenko (16-2-0) \u00b7 Welterweight (Main Card)",
+        "Nov 30: Added Azamat Bekoev (20-5-0) vs Eric McConico (11-5-1) \u00b7 Middleweight (Main Card)",
+        "Nov 30: Added Yadier del Valle (11-1-0) vs Ezra Elliott (8-0-0) \u00b7 Featherweight (Main Card)"
+      ],
       "starts": {
-        "main": "2027-01-24T01:00:00+00:00"
+        "main": "2027-01-24T01:00:00+00:00",
+        "prelims": "2027-01-23T22:00:00+00:00"
       }
     },
     "600062901": {
@@ -729,9 +779,14 @@
       "seq": 7
     },
     "ufc-600062900-main@ufc-calendar": {
-      "hash": "b8aba031cc8f6cf05157d12d7f330fb474d1ede546037f1fa6389d11f2343f16",
-      "modified": "20261130T000918Z",
-      "seq": 2
+      "hash": "57aeaa0897978e8bcfb352d865c9dde0bf6509f812cc8c7cb22b763737541199",
+      "modified": "20261130T081502Z",
+      "seq": 3
+    },
+    "ufc-600062900-prelims@ufc-calendar": {
+      "hash": "3c747de2d8d4bb78182c3e58f95d837f3e80fc58a5806795a10b77835b3d79bb",
+      "modified": "20261130T081502Z",
+      "seq": 0
     },
     "ufc-600062901-main@ufc-calendar": {
       "hash": "8cb080551f96c4862e633814928e3dc29fba3c0a313c9ac6f4797bdacbdc4b3e",
