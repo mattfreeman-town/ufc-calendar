@@ -9,40 +9,6 @@ X-WR-CALDESC:UFC events and Dana White's Contender Series\, split by card s
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:ufc-600061420-main@ufc-calendar
-DTSTAMP:20261130T223007Z
-LAST-MODIFIED:20261130T223007Z
-SEQUENCE:6
-DTSTART:20261101T000000Z
-DTEND:20261101T030000Z
-SUMMARY:UFC Fight Night Main Card: Moicano vs. Nolan
-DESCRIPTION:Main Card starts Sat Oct 31 5:00 PM PDT\nWatch: Paramount+\n\nR
- enato Moicano (21-8-1) vs Tom Nolan (12-1-0) · Lightweight · W: Tom Nola
- n\nRandy Brown (20-9-0) vs Jacobe Smith (14-0-0) · Welterweight · W: Jac
- obe Smith\nOde' Osbourne (13-10-0) vs Cody Durden (19-11-1) · Flyweight 
- · W: Cody Durden\nYana Santos (17-9-0) vs Luana Santos (12-2-0) · W Bant
- amweight · W: Luana Santos\nJean-Paul Lebosnoyani (12-2-0) vs Farman Hasa
- nov (5-1-0) · Welterweight · W: Jean-Paul Lebosnoyani\n\nUpdates:\nOct 2
- 7: Removed Azamat Bekoev (20-5-0) vs Andre Petroski (13-7-0) · Middleweig
- ht\nNov 30: Removed Francis Marshall (10-4-0) vs Dakota Hope (12-2-0) · F
- eatherweight · W: Dakota Hope\nNov 30: Removed Julian Erosa (32-14-0) vs 
- JeongYeong Lee (11-4-0) · Featherweight · W: Julian Erosa\nNov 30: Remov
- ed Nick Klein (6-4-0) vs Joe Kropschot (10-3-0) · Middleweight · W: Joe 
- Kropschot\nNov 30: Removed Lucia Szabová (13-0-0) vs Tainara Lisboa (7-5-
- 0) · W Flyweight · W: Lucia Szabová\nNov 30: Removed Zach Reese (11-4-0
- ) vs Mickey Gall (7-8-0) · Middleweight · W: Zach Reese\nNov 30: Removed
-  Talita Alencar (8-2-1) vs Piera Rodriguez (13-2-0) · W Strawweight · W:
-  Piera Rodriguez\nNov 30: Removed Rodrigo Sezinando (10-2-0) vs Theodor Be
- rggren (8-5-0) · Welterweight · W: Rodrigo Sezinando\n\nFull card: https
- ://www.espn.com/mma/fightcenter/_/id/600061420/league/ufc\nTimes and bouts
-  can change\; this calendar refreshes every few hours.
-LOCATION:Meta APEX\, Las Vegas\, NV
-URL:https://www.espn.com/mma/fightcenter/_/id/600061420/league/ufc
-CATEGORIES:UFC\,Main Card
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ufc-600061268-prelims@ufc-calendar
 DTSTAMP:20261108T101700Z
 LAST-MODIFIED:20261108T101700Z
@@ -283,9 +249,9 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-600062700-prelims@ufc-calendar
-DTSTAMP:20261130T000918Z
-LAST-MODIFIED:20261130T000918Z
-SEQUENCE:7
+DTSTAMP:20261201T160148Z
+LAST-MODIFIED:20261201T160148Z
+SEQUENCE:8
 DTSTART:20261205T150000Z
 DTEND:20261205T180000Z
 SUMMARY:UFC Fight Night Prelims: Adesanya vs Magomedov
@@ -296,19 +262,20 @@ DESCRIPTION:Prelims starts Sat Dec 5 7:00 AM PST\nWatch: Paramount+\n\nUran
  (8-1-0) vs Matthieu Letho Duclos (11-3-0) · Middleweight\nBruno Silva (15
  -9-2) vs Jafel Filho (17-5-0) · Flyweight\nPavel Andrusca (9-0-0) vs Mehe
  mmedeli Osmanli (13-2-0) · Bantamweight\nMarco Tulio (14-3-0) vs JunYong 
- Park (19-7-0) · Middleweight\n\nUpdates:\nNov 18: Moved to Main Card: Mag
- omed Tuchalov (7-0-0) vs Ion Cutelaba (20-12-1) · Light Heavyweight\nNov 
- 21: Moved to Prelims: Levan Chokheli (15-3-0) vs Islam Dulatov (12-1-0) ·
-  Welterweight\nNov 21: Added Luke Riley (14-0-0) vs Gabriel Santos (12-2-0
- ) · Featherweight (Main Card)\nNov 23: Moved to Main Card: Levan Chokheli
-  (15-3-0) vs Islam Dulatov (12-1-0) · Welterweight\nNov 24: Added Mateusz
-  Rębecki (21-5-0) vs Elves Brener (17-6-0) · Lightweight (Prelims)\nNov 
- 28: Moved to Prelims: Luke Riley (14-0-0) vs Gabriel Santos (12-2-0) · Fe
- atherweight\nNov 29: Moved to Main Card: Luke Riley (14-0-0) vs Gabriel Sa
- ntos (12-2-0) · Featherweight\nNov 29: Removed Serghei Spivac (18-7-0) vs
-  Mario Pinto (13-0-0) · Heavyweight\n\nFull card: https://www.espn.com/mm
- a/fightcenter/_/id/600062700/league/ufc\nTimes and bouts can change\; this
-  calendar refreshes every few hours.
+ Park (19-7-0) · Middleweight\nAnvarbek Daniyalbekov (8-0-0) vs Robert Bry
+ czek (18-8-0) · Middleweight\n\nUpdates:\nNov 21: Moved to Prelims: Levan
+  Chokheli (15-3-0) vs Islam Dulatov (12-1-0) · Welterweight\nNov 21: Adde
+ d Luke Riley (14-0-0) vs Gabriel Santos (12-2-0) · Featherweight (Main Ca
+ rd)\nNov 23: Moved to Main Card: Levan Chokheli (15-3-0) vs Islam Dulatov 
+ (12-1-0) · Welterweight\nNov 24: Added Mateusz Rębecki (21-5-0) vs Elves
+  Brener (17-6-0) · Lightweight (Prelims)\nNov 28: Moved to Prelims: Luke 
+ Riley (14-0-0) vs Gabriel Santos (12-2-0) · Featherweight\nNov 29: Moved 
+ to Main Card: Luke Riley (14-0-0) vs Gabriel Santos (12-2-0) · Featherwei
+ ght\nNov 29: Removed Serghei Spivac (18-7-0) vs Mario Pinto (13-0-0) · He
+ avyweight\nDec 1: Added Anvarbek Daniyalbekov (8-0-0) vs Robert Bryczek (1
+ 8-8-0) · Middleweight (Prelims)\n\nFull card: https://www.espn.com/mma/fi
+ ghtcenter/_/id/600062700/league/ufc\nTimes and bouts can change\; this cal
+ endar refreshes every few hours.
 LOCATION:ANB Arena\, Riyadh\, Saudi Arabia
 URL:https://www.espn.com/mma/fightcenter/_/id/600062700/league/ufc
 CATEGORIES:UFC\,Prelims
@@ -317,9 +284,9 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-600062700-main@ufc-calendar
-DTSTAMP:20261130T000918Z
-LAST-MODIFIED:20261130T000918Z
-SEQUENCE:8
+DTSTAMP:20261201T160148Z
+LAST-MODIFIED:20261201T160148Z
+SEQUENCE:9
 DTSTART:20261205T180000Z
 DTEND:20261205T210000Z
 SUMMARY:UFC Fight Night Main Card: Adesanya vs Magomedov
@@ -329,19 +296,19 @@ DESCRIPTION:Main Card starts Sat Dec 5 10:00 AM PST\nWatch: Paramount+\n\nI
  ley (14-0-0) vs Gabriel Santos (12-2-0) · Featherweight\nLevan Chokheli (
  15-3-0) vs Islam Dulatov (12-1-0) · Welterweight\nMairon Santos (18-1-0) 
  vs Akbar Abdullaev (14-0-0) · Lightweight\nMagomed Tuchalov (7-0-0) vs Io
- n Cutelaba (20-12-1) · Light Heavyweight\n\nUpdates:\nNov 18: Moved to Ma
- in Card: Magomed Tuchalov (7-0-0) vs Ion Cutelaba (20-12-1) · Light Heavy
- weight\nNov 21: Moved to Prelims: Levan Chokheli (15-3-0) vs Islam Dulatov
-  (12-1-0) · Welterweight\nNov 21: Added Luke Riley (14-0-0) vs Gabriel Sa
- ntos (12-2-0) · Featherweight (Main Card)\nNov 23: Moved to Main Card: Le
- van Chokheli (15-3-0) vs Islam Dulatov (12-1-0) · Welterweight\nNov 24: A
- dded Mateusz Rębecki (21-5-0) vs Elves Brener (17-6-0) · Lightweight (Pr
- elims)\nNov 28: Moved to Prelims: Luke Riley (14-0-0) vs Gabriel Santos (1
- 2-2-0) · Featherweight\nNov 29: Moved to Main Card: Luke Riley (14-0-0) v
- s Gabriel Santos (12-2-0) · Featherweight\nNov 29: Removed Serghei Spivac
-  (18-7-0) vs Mario Pinto (13-0-0) · Heavyweight\n\nFull card: https://www
- .espn.com/mma/fightcenter/_/id/600062700/league/ufc\nTimes and bouts can c
- hange\; this calendar refreshes every few hours.
+ n Cutelaba (20-12-1) · Light Heavyweight\n\nUpdates:\nNov 21: Moved to Pr
+ elims: Levan Chokheli (15-3-0) vs Islam Dulatov (12-1-0) · Welterweight\n
+ Nov 21: Added Luke Riley (14-0-0) vs Gabriel Santos (12-2-0) · Featherwei
+ ght (Main Card)\nNov 23: Moved to Main Card: Levan Chokheli (15-3-0) vs Is
+ lam Dulatov (12-1-0) · Welterweight\nNov 24: Added Mateusz Rębecki (21-5
+ -0) vs Elves Brener (17-6-0) · Lightweight (Prelims)\nNov 28: Moved to Pr
+ elims: Luke Riley (14-0-0) vs Gabriel Santos (12-2-0) · Featherweight\nNo
+ v 29: Moved to Main Card: Luke Riley (14-0-0) vs Gabriel Santos (12-2-0) 
+ · Featherweight\nNov 29: Removed Serghei Spivac (18-7-0) vs Mario Pinto (
+ 13-0-0) · Heavyweight\nDec 1: Added Anvarbek Daniyalbekov (8-0-0) vs Robe
+ rt Bryczek (18-8-0) · Middleweight (Prelims)\n\nFull card: https://www.es
+ pn.com/mma/fightcenter/_/id/600062700/league/ufc\nTimes and bouts can chan
+ ge\; this calendar refreshes every few hours.
 LOCATION:ANB Arena\, Riyadh\, Saudi Arabia
 URL:https://www.espn.com/mma/fightcenter/_/id/600062700/league/ufc
 CATEGORIES:UFC\,Main Card
@@ -350,26 +317,28 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-600061401-early@ufc-calendar
-DTSTAMP:20261130T000918Z
-LAST-MODIFIED:20261130T000918Z
-SEQUENCE:2
+DTSTAMP:20261201T160148Z
+LAST-MODIFIED:20261201T160148Z
+SEQUENCE:3
 DTSTART:20261212T220000Z
 DTEND:20261212T230000Z
 SUMMARY:UFC 335 Early Prelims: Oliveira vs. Lopes
 DESCRIPTION:Early Prelims starts Sat Dec 12 2:00 PM PST\nWatch: Paramount+\
  n\nJacqueline Cavalcanti (10-2-0) vs Michelle Montague (8-0-0) · W Bantam
- weight\nRoque Conceição (12-3-0) vs Nilson Rojas (9-1-0) · Flyweight\n\
- nUpdates:\nNov 18: Removed Maycee Barber (15-3-0) vs Carli Judice (7-2-0) 
- · W Flyweight\nNov 20: Added Kyler Phillips (12-5-0) vs Ethyn Ewing (10-2
- -0) · Bantamweight (Main Card)\nNov 20: Added Damian Pinas (11-1-0) vs Ba
- isangur Susurkaev (12-0-0) · Middleweight (Main Card)\nNov 25: Prelims st
- art moved to Sat Dec 12 3:00 PM PST\nNov 27: Added Roque Conceição (12-3
- -0) vs Nilson Rojas (9-1-0) · Flyweight (Early Prelims)\nNov 27: Added Ja
- cqueline Cavalcanti (10-2-0) vs Michelle Montague (8-0-0) · W Bantamweigh
- t (Early Prelims)\nNov 28: Prelims start moved to Sat Dec 12 4:00 PM PST\n
- Nov 29: Prelims start moved to Sat Dec 12 3:00 PM PST\n\nFull card: https:
- //www.espn.com/mma/fightcenter/_/id/600061401/league/ufc\nTimes and bouts 
- can change\; this calendar refreshes every few hours.
+ weight\nRoque Conceição (12-3-0) vs Nilson Rojas (9-1-0) · Flyweight\nC
+ hase Hooper (17-5-1) vs Chris Padilla (18-6-1) · Lightweight\nChris Gutie
+ rrez (22-7-2) vs Cody Haddon (9-1-0) · Bantamweight\n\nUpdates:\nNov 20: 
+ Added Damian Pinas (11-1-0) vs Baisangur Susurkaev (12-0-0) · Middleweigh
+ t (Main Card)\nNov 25: Prelims start moved to Sat Dec 12 3:00 PM PST\nNov 
+ 27: Added Roque Conceição (12-3-0) vs Nilson Rojas (9-1-0) · Flyweight 
+ (Early Prelims)\nNov 27: Added Jacqueline Cavalcanti (10-2-0) vs Michelle 
+ Montague (8-0-0) · W Bantamweight (Early Prelims)\nNov 28: Prelims start 
+ moved to Sat Dec 12 4:00 PM PST\nNov 29: Prelims start moved to Sat Dec 12
+  3:00 PM PST\nDec 1: Added Chase Hooper (17-5-1) vs Chris Padilla (18-6-1)
+  · Lightweight (Early Prelims)\nDec 1: Added Chris Gutierrez (22-7-2) vs 
+ Cody Haddon (9-1-0) · Bantamweight (Early Prelims)\n\nFull card: https://
+ www.espn.com/mma/fightcenter/_/id/600061401/league/ufc\nTimes and bouts ca
+ n change\; this calendar refreshes every few hours.
 LOCATION:T-Mobile Arena\, Las Vegas\, NV
 URL:https://www.espn.com/mma/fightcenter/_/id/600061401/league/ufc
 CATEGORIES:UFC\,Early Prelims
@@ -378,25 +347,25 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-600061401-prelims@ufc-calendar
-DTSTAMP:20261130T000918Z
-LAST-MODIFIED:20261130T000918Z
-SEQUENCE:8
+DTSTAMP:20261201T160148Z
+LAST-MODIFIED:20261201T160148Z
+SEQUENCE:9
 DTSTART:20261212T230000Z
 DTEND:20261213T020000Z
 SUMMARY:UFC 335 Prelims: Oliveira vs. Lopes
 DESCRIPTION:Prelims starts Sat Dec 12 3:00 PM PST\nWatch: Paramount+\n\nQue
  ntin Pasley (4-0-0) vs Junior Tafa (7-6-0) · Light Heavyweight\n\nUpdates
- :\nNov 18: Removed Maycee Barber (15-3-0) vs Carli Judice (7-2-0) · W Fly
- weight\nNov 20: Added Kyler Phillips (12-5-0) vs Ethyn Ewing (10-2-0) · B
- antamweight (Main Card)\nNov 20: Added Damian Pinas (11-1-0) vs Baisangur 
- Susurkaev (12-0-0) · Middleweight (Main Card)\nNov 25: Prelims start move
- d to Sat Dec 12 3:00 PM PST\nNov 27: Added Roque Conceição (12-3-0) vs N
- ilson Rojas (9-1-0) · Flyweight (Early Prelims)\nNov 27: Added Jacqueline
-  Cavalcanti (10-2-0) vs Michelle Montague (8-0-0) · W Bantamweight (Early
-  Prelims)\nNov 28: Prelims start moved to Sat Dec 12 4:00 PM PST\nNov 29: 
- Prelims start moved to Sat Dec 12 3:00 PM PST\n\nFull card: https://www.es
- pn.com/mma/fightcenter/_/id/600061401/league/ufc\nTimes and bouts can chan
- ge\; this calendar refreshes every few hours.
+ :\nNov 20: Added Damian Pinas (11-1-0) vs Baisangur Susurkaev (12-0-0) · 
+ Middleweight (Main Card)\nNov 25: Prelims start moved to Sat Dec 12 3:00 P
+ M PST\nNov 27: Added Roque Conceição (12-3-0) vs Nilson Rojas (9-1-0) ·
+  Flyweight (Early Prelims)\nNov 27: Added Jacqueline Cavalcanti (10-2-0) v
+ s Michelle Montague (8-0-0) · W Bantamweight (Early Prelims)\nNov 28: Pre
+ lims start moved to Sat Dec 12 4:00 PM PST\nNov 29: Prelims start moved to
+  Sat Dec 12 3:00 PM PST\nDec 1: Added Chase Hooper (17-5-1) vs Chris Padil
+ la (18-6-1) · Lightweight (Early Prelims)\nDec 1: Added Chris Gutierrez (
+ 22-7-2) vs Cody Haddon (9-1-0) · Bantamweight (Early Prelims)\n\nFull car
+ d: https://www.espn.com/mma/fightcenter/_/id/600061401/league/ufc\nTimes a
+ nd bouts can change\; this calendar refreshes every few hours.
 LOCATION:T-Mobile Arena\, Las Vegas\, NV
 URL:https://www.espn.com/mma/fightcenter/_/id/600061401/league/ufc
 CATEGORIES:UFC\,Prelims
@@ -405,9 +374,9 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-600061401-main@ufc-calendar
-DTSTAMP:20261130T000918Z
-LAST-MODIFIED:20261130T000918Z
-SEQUENCE:9
+DTSTAMP:20261201T160148Z
+LAST-MODIFIED:20261201T160148Z
+SEQUENCE:10
 DTSTART:20261213T020000Z
 DTEND:20261213T050000Z
 SUMMARY:UFC 335 Main Card: Oliveira vs. Lopes
@@ -416,18 +385,18 @@ DESCRIPTION:Main Card starts Sat Dec 12 6:00 PM PST\nWatch: Paramount+\n\nC
  eira (13-4-0) vs Sergei Pavlovich (21-3-0) · Heavyweight\nBrandon Moreno 
  (24-10-2) vs Charles Johnson (20-9-0) · Flyweight\nDamian Pinas (11-1-0) 
  vs Baisangur Susurkaev (12-0-0) · Middleweight\nKyler Phillips (12-5-0) v
- s Ethyn Ewing (10-2-0) · Bantamweight\n\nUpdates:\nNov 18: Removed Maycee
-  Barber (15-3-0) vs Carli Judice (7-2-0) · W Flyweight\nNov 20: Added Kyl
- er Phillips (12-5-0) vs Ethyn Ewing (10-2-0) · Bantamweight (Main Card)\n
- Nov 20: Added Damian Pinas (11-1-0) vs Baisangur Susurkaev (12-0-0) · Mid
- dleweight (Main Card)\nNov 25: Prelims start moved to Sat Dec 12 3:00 PM P
- ST\nNov 27: Added Roque Conceição (12-3-0) vs Nilson Rojas (9-1-0) · Fl
- yweight (Early Prelims)\nNov 27: Added Jacqueline Cavalcanti (10-2-0) vs M
- ichelle Montague (8-0-0) · W Bantamweight (Early Prelims)\nNov 28: Prelim
- s start moved to Sat Dec 12 4:00 PM PST\nNov 29: Prelims start moved to Sa
- t Dec 12 3:00 PM PST\n\nFull card: https://www.espn.com/mma/fightcenter/_/
- id/600061401/league/ufc\nTimes and bouts can change\; this calendar refres
- hes every few hours.
+ s Ethyn Ewing (10-2-0) · Bantamweight\n\nUpdates:\nNov 20: Added Damian P
+ inas (11-1-0) vs Baisangur Susurkaev (12-0-0) · Middleweight (Main Card)\
+ nNov 25: Prelims start moved to Sat Dec 12 3:00 PM PST\nNov 27: Added Roqu
+ e Conceição (12-3-0) vs Nilson Rojas (9-1-0) · Flyweight (Early Prelims
+ )\nNov 27: Added Jacqueline Cavalcanti (10-2-0) vs Michelle Montague (8-0-
+ 0) · W Bantamweight (Early Prelims)\nNov 28: Prelims start moved to Sat D
+ ec 12 4:00 PM PST\nNov 29: Prelims start moved to Sat Dec 12 3:00 PM PST\n
+ Dec 1: Added Chase Hooper (17-5-1) vs Chris Padilla (18-6-1) · Lightweigh
+ t (Early Prelims)\nDec 1: Added Chris Gutierrez (22-7-2) vs Cody Haddon (9
+ -1-0) · Bantamweight (Early Prelims)\n\nFull card: https://www.espn.com/m
+ ma/fightcenter/_/id/600061401/league/ufc\nTimes and bouts can change\; thi
+ s calendar refreshes every few hours.
 LOCATION:T-Mobile Arena\, Las Vegas\, NV
 URL:https://www.espn.com/mma/fightcenter/_/id/600061401/league/ufc
 CATEGORIES:UFC\,Main Card
@@ -598,29 +567,29 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-600062191-prelims@ufc-calendar
-DTSTAMP:20261129T072236Z
-LAST-MODIFIED:20261129T072236Z
-SEQUENCE:3
+DTSTAMP:20261201T160148Z
+LAST-MODIFIED:20261201T160148Z
+SEQUENCE:4
 DTSTART:20270131T000000Z
 DTEND:20270131T020000Z
 SUMMARY:UFC 336 Prelims: Van vs. Kape
 DESCRIPTION:Prelims starts Sat Jan 30 4:00 PM PST\nWatch: Paramount+\n\nLan
- ce Gibson Jr. (10-2-0) vs Michael Johnson (25-20-0) · Lightweight\nMarc-A
- ndre Barriault (18-11-0) vs Tresean Gore (8-4-0) · Middleweight\nGable St
- eveson (4-1-0) vs Terrance Chatman (5-2-0)\nTanner Boser (23-11-1) vs Jos
- é Montanha (7-1-0)\n\nUpdates:\nOct 24: Added Carlos Prates (24-7-0) vs M
- ichael Morales (19-0-0) · Welterweight (Main Card)\nNov 20: Added Serhiy 
- Sidey (12-2-0) vs Louis Lee Scott (10-0-0) · Bantamweight (Early Prelims)
- \nNov 20: Added Cam Nelson (8-1-0) vs Sean Clancy Jr. (9-0-0) · Welterwei
- ght (Early Prelims)\nNov 20: Added Lance Gibson Jr. (10-2-0) vs Michael Jo
- hnson (25-20-0) · Lightweight (Prelims)\nNov 22: Added Tresean Gore (8-4-
- 0) vs Marc-Andre Barriault (18-11-0) · Middleweight (Prelims)\nNov 23: Ad
- ded Julien LeBlanc (10-4-0) vs Vlasto Čepo (14-4-0) · Middleweight (Earl
- y Prelims)\nNov 23: Added Gable Steveson (4-1-0) vs Terrance Chatman (5-2-
- 0) (Prelims)\nNov 23: Added Tanner Boser (23-11-1) vs José Montanha (7-1-
- 0) (Prelims)\n\nFull card: https://www.espn.com/mma/fightcenter/_/id/60006
- 2191/league/ufc\nTimes and bouts can change\; this calendar refreshes ever
- y few hours.
+ ce Gibson Jr. (10-2-0) vs Michael Johnson (25-20-0) · Lightweight\nTanner
+  Boser (23-11-1) vs José Montanha (7-1-0) · Heavyweight\nMarc-Andre Barr
+ iault (18-11-0) vs Tresean Gore (8-4-0) · Middleweight\nGable Steveson (4
+ -1-0) vs Terrance Chatman (5-2-0) · Heavyweight\n\nUpdates:\nOct 24: Adde
+ d Carlos Prates (24-7-0) vs Michael Morales (19-0-0) · Welterweight (Main
+  Card)\nNov 20: Added Serhiy Sidey (12-2-0) vs Louis Lee Scott (10-0-0) ·
+  Bantamweight (Early Prelims)\nNov 20: Added Cam Nelson (8-1-0) vs Sean Cl
+ ancy Jr. (9-0-0) · Welterweight (Early Prelims)\nNov 20: Added Lance Gibs
+ on Jr. (10-2-0) vs Michael Johnson (25-20-0) · Lightweight (Prelims)\nNov
+  22: Added Tresean Gore (8-4-0) vs Marc-Andre Barriault (18-11-0) · Middl
+ eweight (Prelims)\nNov 23: Added Julien LeBlanc (10-4-0) vs Vlasto Čepo (
+ 14-4-0) · Middleweight (Early Prelims)\nNov 23: Added Gable Steveson (4-1
+ -0) vs Terrance Chatman (5-2-0) (Prelims)\nNov 23: Added Tanner Boser (23-
+ 11-1) vs José Montanha (7-1-0) (Prelims)\n\nFull card: https://www.espn.c
+ om/mma/fightcenter/_/id/600062191/league/ufc\nTimes and bouts can change\;
+  this calendar refreshes every few hours.
 LOCATION:Scotiabank Arena\, Toronto\, ON
 URL:https://www.espn.com/mma/fightcenter/_/id/600062191/league/ufc
 CATEGORIES:UFC\,Prelims
@@ -658,28 +627,28 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-600062420-prelims@ufc-calendar
-DTSTAMP:20261121T021203Z
-LAST-MODIFIED:20261121T021203Z
-SEQUENCE:1
+DTSTAMP:20261201T160148Z
+LAST-MODIFIED:20261201T160148Z
+SEQUENCE:2
 DTSTART:20270206T190000Z
 DTEND:20270206T220000Z
 SUMMARY:UFC Fight Night Prelims: Salkilld vs. Saint Denis
 DESCRIPTION:Prelims starts Sat Feb 6 11:00 AM PST\nWatch: Paramount+\n\nJin
  iushiyue (13-4-0) vs Takaya Suzuki (8-1-0) · Flyweight\nMeng Bo (23-8-0) 
- vs Bo Hyun Park (0-1-0) · W Strawweight\nJonathan Micallef (10-1-0) vs Sa
- m Patterson (15-3-1) · Welterweight\n\nUpdates:\nNov 1: Added Bogdan Gusk
- ov (18-4-1) vs Robert Whittaker (28-9-0) · Light Heavyweight (Main Card)\
- nNov 3: Added Kaan Ofli (15-4-1) vs Joanderson Brito (20-5-1) · Featherwe
- ight (Main Card)\nNov 3: Added Marwan Rahiki (9-1-0) vs JooSang Yoo (9-2-0
- ) · Featherweight (Main Card)\nNov 11: Added Jiniushiyue (13-4-0) vs Taka
- ya Suzuki (8-1-0) · Flyweight (Prelims)\nNov 11: Added Meng Bo (23-8-0) v
- s Bo Hyun Park (0-1-0) · W Strawweight (Prelims)\nNov 11: Added George Ma
- ngos (7-1-0) vs Dagiisuren Chagnaadorj (11-2-0) · Featherweight (Main Car
- d)\nNov 11: Added Rabindra Dhant (10-1-0) vs Ryo Tajima (12-3-0) · Bantam
- weight (Main Card)\nNov 20: Added Jonathan Micallef (10-1-0) vs Sam Patter
- son (15-3-1) · Welterweight (Prelims)\n\nFull card: https://www.espn.com/
- mma/fightcenter/_/id/600062420/league/ufc\nTimes and bouts can change\; th
- is calendar refreshes every few hours.
+ vs Bo Hyun Park (10-3-0) · W Strawweight\nJonathan Micallef (10-1-0) vs S
+ am Patterson (15-3-1) · Welterweight\n\nUpdates:\nNov 1: Added Bogdan Gus
+ kov (18-4-1) vs Robert Whittaker (28-9-0) · Light Heavyweight (Main Card)
+ \nNov 3: Added Kaan Ofli (15-4-1) vs Joanderson Brito (20-5-1) · Featherw
+ eight (Main Card)\nNov 3: Added Marwan Rahiki (9-1-0) vs JooSang Yoo (9-2-
+ 0) · Featherweight (Main Card)\nNov 11: Added Jiniushiyue (13-4-0) vs Tak
+ aya Suzuki (8-1-0) · Flyweight (Prelims)\nNov 11: Added Meng Bo (23-8-0) 
+ vs Bo Hyun Park (0-1-0) · W Strawweight (Prelims)\nNov 11: Added George M
+ angos (7-1-0) vs Dagiisuren Chagnaadorj (11-2-0) · Featherweight (Main Ca
+ rd)\nNov 11: Added Rabindra Dhant (10-1-0) vs Ryo Tajima (12-3-0) · Banta
+ mweight (Main Card)\nNov 20: Added Jonathan Micallef (10-1-0) vs Sam Patte
+ rson (15-3-1) · Welterweight (Prelims)\n\nFull card: https://www.espn.com
+ /mma/fightcenter/_/id/600062420/league/ufc\nTimes and bouts can change\; t
+ his calendar refreshes every few hours.
 LOCATION:Afterpay Arena\, Sydney\, NSW
 URL:https://www.espn.com/mma/fightcenter/_/id/600062420/league/ufc
 CATEGORIES:UFC\,Prelims
