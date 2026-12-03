@@ -494,9 +494,9 @@
           "kind": "main",
           "line": "Levan Chokheli (15-3-0) vs Islam Dulatov (12-1-0) \u00b7 Welterweight"
         },
-        "israel adesanya vs shara magomedov": {
+        "israel adesanya vs roman kopylov": {
           "kind": "main",
-          "line": "Israel Adesanya (24-6-0) vs Shara Magomedov (17-1-0) \u00b7 Middleweight"
+          "line": "Israel Adesanya (24-6-0) vs Roman Kopylov (16-5-0) \u00b7 Middleweight"
         },
         "ivan gnizditskiy vs uran satybaldiev": {
           "kind": "prelims",
@@ -517,14 +517,14 @@
       },
       "last_start": "2026-12-05T18:00:00+00:00",
       "log": [
-        "Nov 21: Moved to Prelims: Levan Chokheli (15-3-0) vs Islam Dulatov (12-1-0) \u00b7 Welterweight",
-        "Nov 21: Added Luke Riley (14-0-0) vs Gabriel Santos (12-2-0) \u00b7 Featherweight (Main Card)",
         "Nov 23: Moved to Main Card: Levan Chokheli (15-3-0) vs Islam Dulatov (12-1-0) \u00b7 Welterweight",
         "Nov 24: Added Mateusz R\u0119becki (21-5-0) vs Elves Brener (17-6-0) \u00b7 Lightweight (Prelims)",
         "Nov 28: Moved to Prelims: Luke Riley (14-0-0) vs Gabriel Santos (12-2-0) \u00b7 Featherweight",
         "Nov 29: Moved to Main Card: Luke Riley (14-0-0) vs Gabriel Santos (12-2-0) \u00b7 Featherweight",
         "Nov 29: Removed Serghei Spivac (18-7-0) vs Mario Pinto (13-0-0) \u00b7 Heavyweight",
-        "Dec 1: Added Anvarbek Daniyalbekov (8-0-0) vs Robert Bryczek (18-8-0) \u00b7 Middleweight (Prelims)"
+        "Dec 1: Added Anvarbek Daniyalbekov (8-0-0) vs Robert Bryczek (18-8-0) \u00b7 Middleweight (Prelims)",
+        "Dec 3: Added Israel Adesanya (24-6-0) vs Roman Kopylov (16-5-0) \u00b7 Middleweight (Main Card)",
+        "Dec 3: Removed Israel Adesanya (24-6-0) vs Shara Magomedov (17-1-0) \u00b7 Middleweight"
       ],
       "starts": {
         "main": "2026-12-05T18:00:00+00:00",
@@ -707,14 +707,14 @@
       "seq": 1
     },
     "ufc-600062700-main@ufc-calendar": {
-      "hash": "75664067351b167ef996dcf0ef24b1d310d2cb46383b2cf9bceb2524ae6c9275",
-      "modified": "20261201T160148Z",
-      "seq": 9
+      "hash": "7b2d402bc5ebced05dfcc3bd0581283191e67c82475fd3a6fb336228dc102b9d",
+      "modified": "20261203T171701Z",
+      "seq": 10
     },
     "ufc-600062700-prelims@ufc-calendar": {
-      "hash": "92d88323f2f2aa0b01fe5f45bbd77e4b6480e650c56e43af317e087474b24744",
-      "modified": "20261201T160148Z",
-      "seq": 8
+      "hash": "6085e0a3f1caf041ec0cd88e85ab8cb3a24796ab9240f2b2742421dfecb6f7ef",
+      "modified": "20261203T171701Z",
+      "seq": 9
     },
     "ufc-600062900-main@ufc-calendar": {
       "hash": "57aeaa0897978e8bcfb352d865c9dde0bf6509f812cc8c7cb22b763737541199",

@@ -249,12 +249,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-600062700-prelims@ufc-calendar
-DTSTAMP:20261201T160148Z
-LAST-MODIFIED:20261201T160148Z
-SEQUENCE:8
+DTSTAMP:20261203T171701Z
+LAST-MODIFIED:20261203T171701Z
+SEQUENCE:9
 DTSTART:20261205T150000Z
 DTEND:20261205T180000Z
-SUMMARY:UFC Fight Night Prelims: Adesanya vs Magomedov
+SUMMARY:UFC Fight Night Prelims: Adesanya vs Kopylov
 DESCRIPTION:Prelims starts Sat Dec 5 7:00 AM PST\nWatch: Paramount+\n\nUran
   Satybaldiev (9-1-0) vs Ivan Gnizditskiy (7-0-0) · Light Heavyweight\nAbd
  ul Hussein (16-2-0) vs Hecher Sosa (15-1-0) · Bantamweight\nMateusz Rębe
@@ -263,19 +263,19 @@ DESCRIPTION:Prelims starts Sat Dec 5 7:00 AM PST\nWatch: Paramount+\n\nUran
  -9-2) vs Jafel Filho (17-5-0) · Flyweight\nPavel Andrusca (9-0-0) vs Mehe
  mmedeli Osmanli (13-2-0) · Bantamweight\nMarco Tulio (14-3-0) vs JunYong 
  Park (19-7-0) · Middleweight\nAnvarbek Daniyalbekov (8-0-0) vs Robert Bry
- czek (18-8-0) · Middleweight\n\nUpdates:\nNov 21: Moved to Prelims: Levan
-  Chokheli (15-3-0) vs Islam Dulatov (12-1-0) · Welterweight\nNov 21: Adde
- d Luke Riley (14-0-0) vs Gabriel Santos (12-2-0) · Featherweight (Main Ca
- rd)\nNov 23: Moved to Main Card: Levan Chokheli (15-3-0) vs Islam Dulatov 
- (12-1-0) · Welterweight\nNov 24: Added Mateusz Rębecki (21-5-0) vs Elves
-  Brener (17-6-0) · Lightweight (Prelims)\nNov 28: Moved to Prelims: Luke 
- Riley (14-0-0) vs Gabriel Santos (12-2-0) · Featherweight\nNov 29: Moved 
- to Main Card: Luke Riley (14-0-0) vs Gabriel Santos (12-2-0) · Featherwei
- ght\nNov 29: Removed Serghei Spivac (18-7-0) vs Mario Pinto (13-0-0) · He
- avyweight\nDec 1: Added Anvarbek Daniyalbekov (8-0-0) vs Robert Bryczek (1
- 8-8-0) · Middleweight (Prelims)\n\nFull card: https://www.espn.com/mma/fi
- ghtcenter/_/id/600062700/league/ufc\nTimes and bouts can change\; this cal
- endar refreshes every few hours.
+ czek (18-8-0) · Middleweight\n\nUpdates:\nNov 23: Moved to Main Card: Lev
+ an Chokheli (15-3-0) vs Islam Dulatov (12-1-0) · Welterweight\nNov 24: Ad
+ ded Mateusz Rębecki (21-5-0) vs Elves Brener (17-6-0) · Lightweight (Pre
+ lims)\nNov 28: Moved to Prelims: Luke Riley (14-0-0) vs Gabriel Santos (12
+ -2-0) · Featherweight\nNov 29: Moved to Main Card: Luke Riley (14-0-0) vs
+  Gabriel Santos (12-2-0) · Featherweight\nNov 29: Removed Serghei Spivac 
+ (18-7-0) vs Mario Pinto (13-0-0) · Heavyweight\nDec 1: Added Anvarbek Dan
+ iyalbekov (8-0-0) vs Robert Bryczek (18-8-0) · Middleweight (Prelims)\nDe
+ c 3: Added Israel Adesanya (24-6-0) vs Roman Kopylov (16-5-0) · Middlewei
+ ght (Main Card)\nDec 3: Removed Israel Adesanya (24-6-0) vs Shara Magomedo
+ v (17-1-0) · Middleweight\n\nFull card: https://www.espn.com/mma/fightcen
+ ter/_/id/600062700/league/ufc\nTimes and bouts can change\; this calendar 
+ refreshes every few hours.
 LOCATION:ANB Arena\, Riyadh\, Saudi Arabia
 URL:https://www.espn.com/mma/fightcenter/_/id/600062700/league/ufc
 CATEGORIES:UFC\,Prelims
@@ -284,31 +284,31 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-600062700-main@ufc-calendar
-DTSTAMP:20261201T160148Z
-LAST-MODIFIED:20261201T160148Z
-SEQUENCE:9
+DTSTAMP:20261203T171701Z
+LAST-MODIFIED:20261203T171701Z
+SEQUENCE:10
 DTSTART:20261205T180000Z
 DTEND:20261205T210000Z
-SUMMARY:UFC Fight Night Main Card: Adesanya vs Magomedov
+SUMMARY:UFC Fight Night Main Card: Adesanya vs Kopylov
 DESCRIPTION:Main Card starts Sat Dec 5 10:00 AM PST\nWatch: Paramount+\n\nI
- srael Adesanya (24-6-0) vs Shara Magomedov (17-1-0) · Middleweight\nIan M
- achado Garry (17-2-0) vs Yaroslav Amosov (30-1-0) · Welterweight\nLuke Ri
- ley (14-0-0) vs Gabriel Santos (12-2-0) · Featherweight\nLevan Chokheli (
- 15-3-0) vs Islam Dulatov (12-1-0) · Welterweight\nMairon Santos (18-1-0) 
- vs Akbar Abdullaev (14-0-0) · Lightweight\nMagomed Tuchalov (7-0-0) vs Io
- n Cutelaba (20-12-1) · Light Heavyweight\n\nUpdates:\nNov 21: Moved to Pr
- elims: Levan Chokheli (15-3-0) vs Islam Dulatov (12-1-0) · Welterweight\n
- Nov 21: Added Luke Riley (14-0-0) vs Gabriel Santos (12-2-0) · Featherwei
- ght (Main Card)\nNov 23: Moved to Main Card: Levan Chokheli (15-3-0) vs Is
- lam Dulatov (12-1-0) · Welterweight\nNov 24: Added Mateusz Rębecki (21-5
- -0) vs Elves Brener (17-6-0) · Lightweight (Prelims)\nNov 28: Moved to Pr
- elims: Luke Riley (14-0-0) vs Gabriel Santos (12-2-0) · Featherweight\nNo
- v 29: Moved to Main Card: Luke Riley (14-0-0) vs Gabriel Santos (12-2-0) 
- · Featherweight\nNov 29: Removed Serghei Spivac (18-7-0) vs Mario Pinto (
- 13-0-0) · Heavyweight\nDec 1: Added Anvarbek Daniyalbekov (8-0-0) vs Robe
- rt Bryczek (18-8-0) · Middleweight (Prelims)\n\nFull card: https://www.es
- pn.com/mma/fightcenter/_/id/600062700/league/ufc\nTimes and bouts can chan
- ge\; this calendar refreshes every few hours.
+ srael Adesanya (24-6-0) vs Roman Kopylov (16-5-0) · Middleweight\nIan Mac
+ hado Garry (17-2-0) vs Yaroslav Amosov (30-1-0) · Welterweight\nLuke Rile
+ y (14-0-0) vs Gabriel Santos (12-2-0) · Featherweight\nLevan Chokheli (15
+ -3-0) vs Islam Dulatov (12-1-0) · Welterweight\nMairon Santos (18-1-0) vs
+  Akbar Abdullaev (14-0-0) · Lightweight\nMagomed Tuchalov (7-0-0) vs Ion 
+ Cutelaba (20-12-1) · Light Heavyweight\n\nUpdates:\nNov 23: Moved to Main
+  Card: Levan Chokheli (15-3-0) vs Islam Dulatov (12-1-0) · Welterweight\n
+ Nov 24: Added Mateusz Rębecki (21-5-0) vs Elves Brener (17-6-0) · Lightw
+ eight (Prelims)\nNov 28: Moved to Prelims: Luke Riley (14-0-0) vs Gabriel 
+ Santos (12-2-0) · Featherweight\nNov 29: Moved to Main Card: Luke Riley (
+ 14-0-0) vs Gabriel Santos (12-2-0) · Featherweight\nNov 29: Removed Sergh
+ ei Spivac (18-7-0) vs Mario Pinto (13-0-0) · Heavyweight\nDec 1: Added An
+ varbek Daniyalbekov (8-0-0) vs Robert Bryczek (18-8-0) · Middleweight (Pr
+ elims)\nDec 3: Added Israel Adesanya (24-6-0) vs Roman Kopylov (16-5-0) ·
+  Middleweight (Main Card)\nDec 3: Removed Israel Adesanya (24-6-0) vs Shar
+ a Magomedov (17-1-0) · Middleweight\n\nFull card: https://www.espn.com/mm
+ a/fightcenter/_/id/600062700/league/ufc\nTimes and bouts can change\; this
+  calendar refreshes every few hours.
 LOCATION:ANB Arena\, Riyadh\, Saudi Arabia
 URL:https://www.espn.com/mma/fightcenter/_/id/600062700/league/ufc
 CATEGORIES:UFC\,Main Card
