@@ -317,28 +317,26 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-600061401-early@ufc-calendar
-DTSTAMP:20261201T160148Z
-LAST-MODIFIED:20261201T160148Z
-SEQUENCE:3
-DTSTART:20261212T220000Z
+DTSTAMP:20261204T093952Z
+LAST-MODIFIED:20261204T093952Z
+SEQUENCE:4
+DTSTART:20261212T210000Z
 DTEND:20261212T230000Z
 SUMMARY:UFC 335 Early Prelims: Oliveira vs. Lopes
-DESCRIPTION:Early Prelims starts Sat Dec 12 2:00 PM PST\nWatch: Paramount+\
+DESCRIPTION:Early Prelims starts Sat Dec 12 1:00 PM PST\nWatch: Paramount+\
  n\nJacqueline Cavalcanti (10-2-0) vs Michelle Montague (8-0-0) · W Bantam
- weight\nRoque Conceição (12-3-0) vs Nilson Rojas (9-1-0) · Flyweight\nC
- hase Hooper (17-5-1) vs Chris Padilla (18-6-1) · Lightweight\nChris Gutie
- rrez (22-7-2) vs Cody Haddon (9-1-0) · Bantamweight\n\nUpdates:\nNov 20: 
- Added Damian Pinas (11-1-0) vs Baisangur Susurkaev (12-0-0) · Middleweigh
- t (Main Card)\nNov 25: Prelims start moved to Sat Dec 12 3:00 PM PST\nNov 
- 27: Added Roque Conceição (12-3-0) vs Nilson Rojas (9-1-0) · Flyweight 
- (Early Prelims)\nNov 27: Added Jacqueline Cavalcanti (10-2-0) vs Michelle 
- Montague (8-0-0) · W Bantamweight (Early Prelims)\nNov 28: Prelims start 
- moved to Sat Dec 12 4:00 PM PST\nNov 29: Prelims start moved to Sat Dec 12
-  3:00 PM PST\nDec 1: Added Chase Hooper (17-5-1) vs Chris Padilla (18-6-1)
-  · Lightweight (Early Prelims)\nDec 1: Added Chris Gutierrez (22-7-2) vs 
- Cody Haddon (9-1-0) · Bantamweight (Early Prelims)\n\nFull card: https://
- www.espn.com/mma/fightcenter/_/id/600061401/league/ufc\nTimes and bouts ca
- n change\; this calendar refreshes every few hours.
+ weight\nRoque Conceição (12-3-0) vs Nilson Rojas (9-1-0) · Flyweight\n\
+ nUpdates:\nNov 28: Prelims start moved to Sat Dec 12 4:00 PM PST\nNov 29: 
+ Prelims start moved to Sat Dec 12 3:00 PM PST\nDec 1: Added Chase Hooper (
+ 17-5-1) vs Chris Padilla (18-6-1) · Lightweight (Early Prelims)\nDec 1: A
+ dded Chris Gutierrez (22-7-2) vs Cody Haddon (9-1-0) · Bantamweight (Earl
+ y Prelims)\nDec 4: Moved to Prelims: Chase Hooper (17-5-1) vs Chris Padill
+ a (18-6-1) · Lightweight\nDec 4: Moved to Prelims: Chris Gutierrez (22-7-
+ 2) vs Cody Haddon (9-1-0) · Bantamweight\nDec 4: Removed Damian Pinas (11
+ -1-0) vs Baisangur Susurkaev (12-0-0) · Middleweight\nDec 4: Early Prelim
+ s start moved to Sat Dec 12 1:00 PM PST\n\nFull card: https://www.espn.com
+ /mma/fightcenter/_/id/600061401/league/ufc\nTimes and bouts can change\; t
+ his calendar refreshes every few hours.
 LOCATION:T-Mobile Arena\, Las Vegas\, NV
 URL:https://www.espn.com/mma/fightcenter/_/id/600061401/league/ufc
 CATEGORIES:UFC\,Early Prelims
@@ -347,25 +345,27 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-600061401-prelims@ufc-calendar
-DTSTAMP:20261201T160148Z
-LAST-MODIFIED:20261201T160148Z
-SEQUENCE:9
+DTSTAMP:20261204T093952Z
+LAST-MODIFIED:20261204T093952Z
+SEQUENCE:10
 DTSTART:20261212T230000Z
 DTEND:20261213T020000Z
 SUMMARY:UFC 335 Prelims: Oliveira vs. Lopes
-DESCRIPTION:Prelims starts Sat Dec 12 3:00 PM PST\nWatch: Paramount+\n\nQue
- ntin Pasley (4-0-0) vs Junior Tafa (7-6-0) · Light Heavyweight\n\nUpdates
- :\nNov 20: Added Damian Pinas (11-1-0) vs Baisangur Susurkaev (12-0-0) · 
- Middleweight (Main Card)\nNov 25: Prelims start moved to Sat Dec 12 3:00 P
- M PST\nNov 27: Added Roque Conceição (12-3-0) vs Nilson Rojas (9-1-0) ·
-  Flyweight (Early Prelims)\nNov 27: Added Jacqueline Cavalcanti (10-2-0) v
- s Michelle Montague (8-0-0) · W Bantamweight (Early Prelims)\nNov 28: Pre
- lims start moved to Sat Dec 12 4:00 PM PST\nNov 29: Prelims start moved to
-  Sat Dec 12 3:00 PM PST\nDec 1: Added Chase Hooper (17-5-1) vs Chris Padil
- la (18-6-1) · Lightweight (Early Prelims)\nDec 1: Added Chris Gutierrez (
- 22-7-2) vs Cody Haddon (9-1-0) · Bantamweight (Early Prelims)\n\nFull car
- d: https://www.espn.com/mma/fightcenter/_/id/600061401/league/ufc\nTimes a
- nd bouts can change\; this calendar refreshes every few hours.
+DESCRIPTION:Prelims starts Sat Dec 12 3:00 PM PST\nWatch: Paramount+\n\nCha
+ se Hooper (17-5-1) vs Chris Padilla (18-6-1) · Lightweight\nChris Gutierr
+ ez (22-7-2) vs Cody Haddon (9-1-0) · Bantamweight\nQuentin Pasley (4-0-0)
+  vs Junior Tafa (7-6-0) · Light Heavyweight\n\nUpdates:\nNov 28: Prelims 
+ start moved to Sat Dec 12 4:00 PM PST\nNov 29: Prelims start moved to Sat 
+ Dec 12 3:00 PM PST\nDec 1: Added Chase Hooper (17-5-1) vs Chris Padilla (1
+ 8-6-1) · Lightweight (Early Prelims)\nDec 1: Added Chris Gutierrez (22-7-
+ 2) vs Cody Haddon (9-1-0) · Bantamweight (Early Prelims)\nDec 4: Moved to
+  Prelims: Chase Hooper (17-5-1) vs Chris Padilla (18-6-1) · Lightweight\n
+ Dec 4: Moved to Prelims: Chris Gutierrez (22-7-2) vs Cody Haddon (9-1-0) 
+ · Bantamweight\nDec 4: Removed Damian Pinas (11-1-0) vs Baisangur Susurka
+ ev (12-0-0) · Middleweight\nDec 4: Early Prelims start moved to Sat Dec 1
+ 2 1:00 PM PST\n\nFull card: https://www.espn.com/mma/fightcenter/_/id/6000
+ 61401/league/ufc\nTimes and bouts can change\; this calendar refreshes eve
+ ry few hours.
 LOCATION:T-Mobile Arena\, Las Vegas\, NV
 URL:https://www.espn.com/mma/fightcenter/_/id/600061401/league/ufc
 CATEGORIES:UFC\,Prelims
@@ -374,29 +374,28 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-600061401-main@ufc-calendar
-DTSTAMP:20261201T160148Z
-LAST-MODIFIED:20261201T160148Z
-SEQUENCE:10
+DTSTAMP:20261204T093952Z
+LAST-MODIFIED:20261204T093952Z
+SEQUENCE:11
 DTSTART:20261213T020000Z
 DTEND:20261213T050000Z
 SUMMARY:UFC 335 Main Card: Oliveira vs. Lopes
 DESCRIPTION:Main Card starts Sat Dec 12 6:00 PM PST\nWatch: Paramount+\n\nC
  harles Oliveira (37-11-0) vs Diego Lopes (28-8-0) · Lightweight\nAlex Per
  eira (13-4-0) vs Sergei Pavlovich (21-3-0) · Heavyweight\nBrandon Moreno 
- (24-10-2) vs Charles Johnson (20-9-0) · Flyweight\nDamian Pinas (11-1-0) 
- vs Baisangur Susurkaev (12-0-0) · Middleweight\nKyler Phillips (12-5-0) v
- s Ethyn Ewing (10-2-0) · Bantamweight\n\nUpdates:\nNov 20: Added Damian P
- inas (11-1-0) vs Baisangur Susurkaev (12-0-0) · Middleweight (Main Card)\
- nNov 25: Prelims start moved to Sat Dec 12 3:00 PM PST\nNov 27: Added Roqu
- e Conceição (12-3-0) vs Nilson Rojas (9-1-0) · Flyweight (Early Prelims
- )\nNov 27: Added Jacqueline Cavalcanti (10-2-0) vs Michelle Montague (8-0-
- 0) · W Bantamweight (Early Prelims)\nNov 28: Prelims start moved to Sat D
- ec 12 4:00 PM PST\nNov 29: Prelims start moved to Sat Dec 12 3:00 PM PST\n
- Dec 1: Added Chase Hooper (17-5-1) vs Chris Padilla (18-6-1) · Lightweigh
- t (Early Prelims)\nDec 1: Added Chris Gutierrez (22-7-2) vs Cody Haddon (9
- -1-0) · Bantamweight (Early Prelims)\n\nFull card: https://www.espn.com/m
- ma/fightcenter/_/id/600061401/league/ufc\nTimes and bouts can change\; thi
- s calendar refreshes every few hours.
+ (24-10-2) vs Charles Johnson (20-9-0) · Flyweight\nKyler Phillips (12-5-0
+ ) vs Ethyn Ewing (10-2-0) · Bantamweight\n\nUpdates:\nNov 28: Prelims sta
+ rt moved to Sat Dec 12 4:00 PM PST\nNov 29: Prelims start moved to Sat Dec
+  12 3:00 PM PST\nDec 1: Added Chase Hooper (17-5-1) vs Chris Padilla (18-6
+ -1) · Lightweight (Early Prelims)\nDec 1: Added Chris Gutierrez (22-7-2) 
+ vs Cody Haddon (9-1-0) · Bantamweight (Early Prelims)\nDec 4: Moved to Pr
+ elims: Chase Hooper (17-5-1) vs Chris Padilla (18-6-1) · Lightweight\nDec
+  4: Moved to Prelims: Chris Gutierrez (22-7-2) vs Cody Haddon (9-1-0) · B
+ antamweight\nDec 4: Removed Damian Pinas (11-1-0) vs Baisangur Susurkaev (
+ 12-0-0) · Middleweight\nDec 4: Early Prelims start moved to Sat Dec 12 1:
+ 00 PM PST\n\nFull card: https://www.espn.com/mma/fightcenter/_/id/60006140
+ 1/league/ufc\nTimes and bouts can change\; this calendar refreshes every f
+ ew hours.
 LOCATION:T-Mobile Arena\, Las Vegas\, NV
 URL:https://www.espn.com/mma/fightcenter/_/id/600061401/league/ufc
 CATEGORIES:UFC\,Main Card

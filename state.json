@@ -153,10 +153,6 @@
           "kind": "main",
           "line": "Alex Pereira (13-4-0) vs Sergei Pavlovich (21-3-0) \u00b7 Heavyweight"
         },
-        "baisangur susurkaev vs damian pinas": {
-          "kind": "main",
-          "line": "Damian Pinas (11-1-0) vs Baisangur Susurkaev (12-0-0) \u00b7 Middleweight"
-        },
         "brandon moreno vs charles johnson": {
           "kind": "main",
           "line": "Brandon Moreno (24-10-2) vs Charles Johnson (20-9-0) \u00b7 Flyweight"
@@ -166,11 +162,11 @@
           "line": "Charles Oliveira (37-11-0) vs Diego Lopes (28-8-0) \u00b7 Lightweight"
         },
         "chase hooper vs chris padilla": {
-          "kind": "early",
+          "kind": "prelims",
           "line": "Chase Hooper (17-5-1) vs Chris Padilla (18-6-1) \u00b7 Lightweight"
         },
         "chris gutierrez vs cody haddon": {
-          "kind": "early",
+          "kind": "prelims",
           "line": "Chris Gutierrez (22-7-2) vs Cody Haddon (9-1-0) \u00b7 Bantamweight"
         },
         "ethyn ewing vs kyler phillips": {
@@ -192,17 +188,17 @@
       },
       "last_start": "2026-12-13T02:00:00+00:00",
       "log": [
-        "Nov 20: Added Damian Pinas (11-1-0) vs Baisangur Susurkaev (12-0-0) \u00b7 Middleweight (Main Card)",
-        "Nov 25: Prelims start moved to Sat Dec 12 3:00 PM PST",
-        "Nov 27: Added Roque Concei\u00e7\u00e3o (12-3-0) vs Nilson Rojas (9-1-0) \u00b7 Flyweight (Early Prelims)",
-        "Nov 27: Added Jacqueline Cavalcanti (10-2-0) vs Michelle Montague (8-0-0) \u00b7 W Bantamweight (Early Prelims)",
         "Nov 28: Prelims start moved to Sat Dec 12 4:00 PM PST",
         "Nov 29: Prelims start moved to Sat Dec 12 3:00 PM PST",
         "Dec 1: Added Chase Hooper (17-5-1) vs Chris Padilla (18-6-1) \u00b7 Lightweight (Early Prelims)",
-        "Dec 1: Added Chris Gutierrez (22-7-2) vs Cody Haddon (9-1-0) \u00b7 Bantamweight (Early Prelims)"
+        "Dec 1: Added Chris Gutierrez (22-7-2) vs Cody Haddon (9-1-0) \u00b7 Bantamweight (Early Prelims)",
+        "Dec 4: Moved to Prelims: Chase Hooper (17-5-1) vs Chris Padilla (18-6-1) \u00b7 Lightweight",
+        "Dec 4: Moved to Prelims: Chris Gutierrez (22-7-2) vs Cody Haddon (9-1-0) \u00b7 Bantamweight",
+        "Dec 4: Removed Damian Pinas (11-1-0) vs Baisangur Susurkaev (12-0-0) \u00b7 Middleweight",
+        "Dec 4: Early Prelims start moved to Sat Dec 12 1:00 PM PST"
       ],
       "starts": {
-        "early": "2026-12-12T22:00:00+00:00",
+        "early": "2026-12-12T21:00:00+00:00",
         "main": "2026-12-13T02:00:00+00:00",
         "prelims": "2026-12-12T23:00:00+00:00"
       }
@@ -647,19 +643,19 @@
       "seq": 7
     },
     "ufc-600061401-early@ufc-calendar": {
-      "hash": "a0d6700d2574ba5bfd8661cf18aff7b42453605cc33b3b8d571190fbf41046da",
-      "modified": "20261201T160148Z",
-      "seq": 3
+      "hash": "c8c5a44c46b6ec95e42edacbe1f9856bfdaefb57340702bd43be988dfa3e2a8c",
+      "modified": "20261204T093952Z",
+      "seq": 4
     },
     "ufc-600061401-main@ufc-calendar": {
-      "hash": "0c31b00d75383d181406c7bfe4016ea2bdf9c2bbbc5b03cb7d32dd763cc7edb8",
-      "modified": "20261201T160148Z",
-      "seq": 10
+      "hash": "9f94e3cfa2ad92389bc7e4c54e4f91094a6d382f567c09c006a733d978105a6f",
+      "modified": "20261204T093952Z",
+      "seq": 11
     },
     "ufc-600061401-prelims@ufc-calendar": {
-      "hash": "9a0551f0867e627394e7ea40a38b30a0db5ef273f4b3a995d0c11f550e500794",
-      "modified": "20261201T160148Z",
-      "seq": 9
+      "hash": "c9dbb6b7ea66cd362f82c02f615a23228bfca36419b957f8434325c53b7af60e",
+      "modified": "20261204T093952Z",
+      "seq": 10
     },
     "ufc-600061665-main@ufc-calendar": {
       "hash": "e5792265d9ee3148a980f904fd040b794020b683c685881c381f03ad1dc3dd79",
