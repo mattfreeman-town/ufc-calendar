@@ -249,9 +249,9 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-600062700-prelims@ufc-calendar
-DTSTAMP:20261203T171701Z
-LAST-MODIFIED:20261203T171701Z
-SEQUENCE:9
+DTSTAMP:20261204T204718Z
+LAST-MODIFIED:20261204T204718Z
+SEQUENCE:10
 DTSTART:20261205T150000Z
 DTEND:20261205T180000Z
 SUMMARY:UFC Fight Night Prelims: Adesanya vs Kopylov
@@ -262,20 +262,20 @@ DESCRIPTION:Prelims starts Sat Dec 5 7:00 AM PST\nWatch: Paramount+\n\nUran
  (8-1-0) vs Matthieu Letho Duclos (11-3-0) · Middleweight\nBruno Silva (15
  -9-2) vs Jafel Filho (17-5-0) · Flyweight\nPavel Andrusca (9-0-0) vs Mehe
  mmedeli Osmanli (13-2-0) · Bantamweight\nMarco Tulio (14-3-0) vs JunYong 
- Park (19-7-0) · Middleweight\nAnvarbek Daniyalbekov (8-0-0) vs Robert Bry
- czek (18-8-0) · Middleweight\n\nUpdates:\nNov 23: Moved to Main Card: Lev
- an Chokheli (15-3-0) vs Islam Dulatov (12-1-0) · Welterweight\nNov 24: Ad
- ded Mateusz Rębecki (21-5-0) vs Elves Brener (17-6-0) · Lightweight (Pre
- lims)\nNov 28: Moved to Prelims: Luke Riley (14-0-0) vs Gabriel Santos (12
- -2-0) · Featherweight\nNov 29: Moved to Main Card: Luke Riley (14-0-0) vs
-  Gabriel Santos (12-2-0) · Featherweight\nNov 29: Removed Serghei Spivac 
- (18-7-0) vs Mario Pinto (13-0-0) · Heavyweight\nDec 1: Added Anvarbek Dan
- iyalbekov (8-0-0) vs Robert Bryczek (18-8-0) · Middleweight (Prelims)\nDe
- c 3: Added Israel Adesanya (24-6-0) vs Roman Kopylov (16-5-0) · Middlewei
- ght (Main Card)\nDec 3: Removed Israel Adesanya (24-6-0) vs Shara Magomedo
- v (17-1-0) · Middleweight\n\nFull card: https://www.espn.com/mma/fightcen
- ter/_/id/600062700/league/ufc\nTimes and bouts can change\; this calendar 
- refreshes every few hours.
+ Park (19-7-0) · Middleweight\nAnvarbek Daniyalbekov (14-1-0) vs Robert Br
+ yczek (18-8-0) · Middleweight\n\nUpdates:\nNov 23: Moved to Main Card: Le
+ van Chokheli (15-3-0) vs Islam Dulatov (12-1-0) · Welterweight\nNov 24: A
+ dded Mateusz Rębecki (21-5-0) vs Elves Brener (17-6-0) · Lightweight (Pr
+ elims)\nNov 28: Moved to Prelims: Luke Riley (14-0-0) vs Gabriel Santos (1
+ 2-2-0) · Featherweight\nNov 29: Moved to Main Card: Luke Riley (14-0-0) v
+ s Gabriel Santos (12-2-0) · Featherweight\nNov 29: Removed Serghei Spivac
+  (18-7-0) vs Mario Pinto (13-0-0) · Heavyweight\nDec 1: Added Anvarbek Da
+ niyalbekov (8-0-0) vs Robert Bryczek (18-8-0) · Middleweight (Prelims)\nD
+ ec 3: Added Israel Adesanya (24-6-0) vs Roman Kopylov (16-5-0) · Middlewe
+ ight (Main Card)\nDec 3: Removed Israel Adesanya (24-6-0) vs Shara Magomed
+ ov (17-1-0) · Middleweight\n\nFull card: https://www.espn.com/mma/fightce
+ nter/_/id/600062700/league/ufc\nTimes and bouts can change\; this calendar
+  refreshes every few hours.
 LOCATION:ANB Arena\, Riyadh\, Saudi Arabia
 URL:https://www.espn.com/mma/fightcenter/_/id/600062700/league/ufc
 CATEGORIES:UFC\,Prelims
