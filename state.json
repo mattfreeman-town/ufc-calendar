@@ -165,6 +165,10 @@
           "kind": "prelims",
           "line": "Chase Hooper (17-5-1) vs Chris Padilla (18-6-1) \u00b7 Lightweight"
         },
+        "chris ewert vs damian pinas": {
+          "kind": "main",
+          "line": "Damian Pinas (11-1-0) vs Chris Ewert (7-1-0) \u00b7 Middleweight"
+        },
         "chris gutierrez vs cody haddon": {
           "kind": "prelims",
           "line": "Chris Gutierrez (22-7-2) vs Cody Haddon (9-1-0) \u00b7 Bantamweight"
@@ -178,7 +182,7 @@
           "line": "Jacqueline Cavalcanti (10-2-0) vs Michelle Montague (8-0-0) \u00b7 W Bantamweight"
         },
         "junior tafa vs quentin pasley": {
-          "kind": "prelims",
+          "kind": "early",
           "line": "Quentin Pasley (4-0-0) vs Junior Tafa (7-6-0) \u00b7 Light Heavyweight"
         },
         "nilson rojas vs roque concei\u00e7\u00e3o": {
@@ -188,19 +192,19 @@
       },
       "last_start": "2026-12-13T02:00:00+00:00",
       "log": [
-        "Nov 28: Prelims start moved to Sat Dec 12 4:00 PM PST",
-        "Nov 29: Prelims start moved to Sat Dec 12 3:00 PM PST",
-        "Dec 1: Added Chase Hooper (17-5-1) vs Chris Padilla (18-6-1) \u00b7 Lightweight (Early Prelims)",
-        "Dec 1: Added Chris Gutierrez (22-7-2) vs Cody Haddon (9-1-0) \u00b7 Bantamweight (Early Prelims)",
         "Dec 4: Moved to Prelims: Chase Hooper (17-5-1) vs Chris Padilla (18-6-1) \u00b7 Lightweight",
         "Dec 4: Moved to Prelims: Chris Gutierrez (22-7-2) vs Cody Haddon (9-1-0) \u00b7 Bantamweight",
         "Dec 4: Removed Damian Pinas (11-1-0) vs Baisangur Susurkaev (12-0-0) \u00b7 Middleweight",
-        "Dec 4: Early Prelims start moved to Sat Dec 12 1:00 PM PST"
+        "Dec 4: Early Prelims start moved to Sat Dec 12 1:00 PM PST",
+        "Dec 5: Moved to Early Prelims: Quentin Pasley (4-0-0) vs Junior Tafa (7-6-0) \u00b7 Light Heavyweight",
+        "Dec 5: Added Damian Pinas (11-1-0) vs Chris Ewert (7-1-0) \u00b7 Middleweight (Main Card)",
+        "Dec 5: Early Prelims start moved to Sat Dec 12 2:00 PM PST",
+        "Dec 5: Prelims start moved to Sat Dec 12 4:00 PM PST"
       ],
       "starts": {
-        "early": "2026-12-12T21:00:00+00:00",
+        "early": "2026-12-12T22:00:00+00:00",
         "main": "2026-12-13T02:00:00+00:00",
-        "prelims": "2026-12-12T23:00:00+00:00"
+        "prelims": "2026-12-13T00:00:00+00:00"
       }
     },
     "600061665": {
@@ -456,27 +460,27 @@
       "bouts": {
         "abdul hussein vs hecher sosa": {
           "kind": "prelims",
-          "line": "Abdul Hussein (16-2-0) vs Hecher Sosa (15-1-0) \u00b7 Bantamweight"
+          "line": "Abdul Hussein (17-2-0) vs Hecher Sosa (15-2-0) \u00b7 Bantamweight \u00b7 W: Abdul Hussein"
         },
         "akbar abdullaev vs mairon santos": {
           "kind": "main",
-          "line": "Mairon Santos (18-1-0) vs Akbar Abdullaev (14-0-0) \u00b7 Lightweight"
+          "line": "Mairon Santos (19-1-0) vs Akbar Abdullaev (14-1-0) \u00b7 Lightweight \u00b7 W: Mairon Santos"
         },
         "anvarbek daniyalbekov vs robert bryczek": {
           "kind": "prelims",
-          "line": "Anvarbek Daniyalbekov (14-1-0) vs Robert Bryczek (18-8-0) \u00b7 Middleweight"
+          "line": "Anvarbek Daniyalbekov (15-1-0) vs Robert Bryczek (18-9-0) \u00b7 Middleweight \u00b7 W: Anvarbek Daniyalbekov"
         },
         "bruno silva vs jafel filho": {
           "kind": "prelims",
-          "line": "Bruno Silva (15-9-2) vs Jafel Filho (17-5-0) \u00b7 Flyweight"
+          "line": "Bruno Silva (15-10-2) vs Jafel Filho (18-5-0) \u00b7 Flyweight \u00b7 W: Jafel Filho"
         },
         "elves brener vs mateusz r\u0119becki": {
           "kind": "prelims",
-          "line": "Mateusz R\u0119becki (21-5-0) vs Elves Brener (17-6-0) \u00b7 Lightweight"
+          "line": "Mateusz R\u0119becki (21-6-0) vs Elves Brener (18-6-0) \u00b7 Lightweight \u00b7 W: Elves Brener"
         },
         "gabriel santos vs luke riley": {
           "kind": "main",
-          "line": "Luke Riley (14-0-0) vs Gabriel Santos (12-2-0) \u00b7 Featherweight"
+          "line": "Luke Riley (15-0-0) vs Gabriel Santos (12-3-0) \u00b7 Featherweight \u00b7 W: Luke Riley"
         },
         "ian machado garry vs yaroslav amosov": {
           "kind": "main",
@@ -484,11 +488,11 @@
         },
         "ion cutelaba vs magomed tuchalov": {
           "kind": "main",
-          "line": "Magomed Tuchalov (7-0-0) vs Ion Cutelaba (20-12-1) \u00b7 Light Heavyweight"
+          "line": "Magomed Tuchalov (8-0-0) vs Ion Cutelaba (20-13-1) \u00b7 Light Heavyweight \u00b7 W: Magomed Tuchalov"
         },
         "islam dulatov vs levan chokheli": {
           "kind": "main",
-          "line": "Levan Chokheli (15-3-0) vs Islam Dulatov (12-1-0) \u00b7 Welterweight"
+          "line": "Levan Chokheli (16-3-0) vs Islam Dulatov (12-2-0) \u00b7 Welterweight \u00b7 W: Levan Chokheli"
         },
         "israel adesanya vs roman kopylov": {
           "kind": "main",
@@ -496,35 +500,35 @@
         },
         "ivan gnizditskiy vs uran satybaldiev": {
           "kind": "prelims",
-          "line": "Uran Satybaldiev (9-1-0) vs Ivan Gnizditskiy (7-0-0) \u00b7 Light Heavyweight"
+          "line": "Uran Satybaldiev (10-1-0) vs Ivan Gnizditskiy (7-1-0) \u00b7 Light Heavyweight \u00b7 W: Uran Satybaldiev"
         },
         "junyong park vs marco tulio": {
           "kind": "prelims",
-          "line": "Marco Tulio (14-3-0) vs JunYong Park (19-7-0) \u00b7 Middleweight"
+          "line": "Marco Tulio (14-4-0) vs JunYong Park (20-7-0) \u00b7 Middleweight \u00b7 W: JunYong Park"
         },
         "matthieu letho duclos vs modestino rodrigues": {
           "kind": "prelims",
-          "line": "Modestino Rodrigues (8-1-0) vs Matthieu Letho Duclos (11-3-0) \u00b7 Middleweight"
+          "line": "Modestino Rodrigues (8-2-0) vs Matthieu Letho Duclos (12-3-0) \u00b7 Middleweight \u00b7 W: Matthieu Letho Duclos"
         },
         "mehemmedeli osmanli vs pavel andrusca": {
           "kind": "prelims",
-          "line": "Pavel Andrusca (9-0-0) vs Mehemmedeli Osmanli (13-2-0) \u00b7 Bantamweight"
+          "line": "Pavel Andrusca (10-0-0) vs Mehemmedeli Osmanli (13-3-0) \u00b7 Bantamweight \u00b7 W: Pavel Andrusca"
         }
       },
       "last_start": "2026-12-05T18:00:00+00:00",
       "log": [
-        "Nov 23: Moved to Main Card: Levan Chokheli (15-3-0) vs Islam Dulatov (12-1-0) \u00b7 Welterweight",
         "Nov 24: Added Mateusz R\u0119becki (21-5-0) vs Elves Brener (17-6-0) \u00b7 Lightweight (Prelims)",
         "Nov 28: Moved to Prelims: Luke Riley (14-0-0) vs Gabriel Santos (12-2-0) \u00b7 Featherweight",
         "Nov 29: Moved to Main Card: Luke Riley (14-0-0) vs Gabriel Santos (12-2-0) \u00b7 Featherweight",
         "Nov 29: Removed Serghei Spivac (18-7-0) vs Mario Pinto (13-0-0) \u00b7 Heavyweight",
         "Dec 1: Added Anvarbek Daniyalbekov (8-0-0) vs Robert Bryczek (18-8-0) \u00b7 Middleweight (Prelims)",
         "Dec 3: Added Israel Adesanya (24-6-0) vs Roman Kopylov (16-5-0) \u00b7 Middleweight (Main Card)",
-        "Dec 3: Removed Israel Adesanya (24-6-0) vs Shara Magomedov (17-1-0) \u00b7 Middleweight"
+        "Dec 3: Removed Israel Adesanya (24-6-0) vs Shara Magomedov (17-1-0) \u00b7 Middleweight",
+        "Dec 5: Prelims start moved to Sat Dec 5 6:50 AM PST"
       ],
       "starts": {
         "main": "2026-12-05T18:00:00+00:00",
-        "prelims": "2026-12-05T15:00:00+00:00"
+        "prelims": "2026-12-05T14:50:00+00:00"
       }
     },
     "600062900": {
@@ -643,19 +647,19 @@
       "seq": 7
     },
     "ufc-600061401-early@ufc-calendar": {
-      "hash": "c8c5a44c46b6ec95e42edacbe1f9856bfdaefb57340702bd43be988dfa3e2a8c",
-      "modified": "20261204T093952Z",
-      "seq": 4
+      "hash": "0bb0a5f0cb79d3ecf60f1a22bc266205197a640854eadc67cc13652efb1e3c10",
+      "modified": "20261205T202651Z",
+      "seq": 5
     },
     "ufc-600061401-main@ufc-calendar": {
-      "hash": "9f94e3cfa2ad92389bc7e4c54e4f91094a6d382f567c09c006a733d978105a6f",
-      "modified": "20261204T093952Z",
-      "seq": 11
+      "hash": "8ed7f2f56c9eb6da9e705962a024653ed33f571e13dcb407d74efc1eddad9569",
+      "modified": "20261205T202651Z",
+      "seq": 12
     },
     "ufc-600061401-prelims@ufc-calendar": {
-      "hash": "c9dbb6b7ea66cd362f82c02f615a23228bfca36419b957f8434325c53b7af60e",
-      "modified": "20261204T093952Z",
-      "seq": 10
+      "hash": "dc73cddc8ff1795c4364d5436f45e3f9989bf4c01f26a8270ab77ab369cfe867",
+      "modified": "20261205T202651Z",
+      "seq": 11
     },
     "ufc-600061665-main@ufc-calendar": {
       "hash": "e5792265d9ee3148a980f904fd040b794020b683c685881c381f03ad1dc3dd79",
@@ -703,14 +707,14 @@
       "seq": 1
     },
     "ufc-600062700-main@ufc-calendar": {
-      "hash": "7b2d402bc5ebced05dfcc3bd0581283191e67c82475fd3a6fb336228dc102b9d",
-      "modified": "20261203T171701Z",
-      "seq": 10
+      "hash": "56418f8be485f8898b6d099f61a65a40d3d9b056a7b28412fe52535eee8786b0",
+      "modified": "20261205T202651Z",
+      "seq": 11
     },
     "ufc-600062700-prelims@ufc-calendar": {
-      "hash": "71dc205b9e680441cb6002413df0645a8ef570c785aea7412597983fb4ab49bb",
-      "modified": "20261204T204718Z",
-      "seq": 10
+      "hash": "8951c5d99f48e4ca39894fb8dba4cb3d23e622eff8608ba5c7161458af0484ae",
+      "modified": "20261205T202651Z",
+      "seq": 11
     },
     "ufc-600062900-main@ufc-calendar": {
       "hash": "57aeaa0897978e8bcfb352d865c9dde0bf6509f812cc8c7cb22b763737541199",
