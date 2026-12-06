@@ -484,7 +484,7 @@
         },
         "ian machado garry vs yaroslav amosov": {
           "kind": "main",
-          "line": "Ian Machado Garry (17-2-0) vs Yaroslav Amosov (30-1-0) \u00b7 Welterweight"
+          "line": "Ian Machado Garry (18-2-0) vs Yaroslav Amosov (30-2-0) \u00b7 Welterweight \u00b7 W: Ian Machado Garry"
         },
         "ion cutelaba vs magomed tuchalov": {
           "kind": "main",
@@ -496,7 +496,7 @@
         },
         "israel adesanya vs roman kopylov": {
           "kind": "main",
-          "line": "Israel Adesanya (24-6-0) vs Roman Kopylov (16-5-0) \u00b7 Middleweight"
+          "line": "Israel Adesanya (24-7-0) vs Roman Kopylov (17-5-0) \u00b7 Middleweight \u00b7 W: Roman Kopylov"
         },
         "ivan gnizditskiy vs uran satybaldiev": {
           "kind": "prelims",
@@ -707,9 +707,9 @@
       "seq": 1
     },
     "ufc-600062700-main@ufc-calendar": {
-      "hash": "56418f8be485f8898b6d099f61a65a40d3d9b056a7b28412fe52535eee8786b0",
-      "modified": "20261205T202651Z",
-      "seq": 11
+      "hash": "fb5f11eca0383d0bda4a5ad7edc8a912a149f0280d83563ca8e98474379aac21",
+      "modified": "20261206T021912Z",
+      "seq": 12
     },
     "ufc-600062700-prelims@ufc-calendar": {
       "hash": "8951c5d99f48e4ca39894fb8dba4cb3d23e622eff8608ba5c7161458af0484ae",
