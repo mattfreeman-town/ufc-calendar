@@ -114,6 +114,10 @@
           "kind": "main",
           "line": "King Green (36-18-1) vs Jared Gordon (21-10-0) \u00b7 Catch Weight"
         },
+        "john yannis vs malcolm wellmaker": {
+          "kind": "early",
+          "line": "Malcolm Wellmaker (10-3-0) vs John Yannis (10-5-0) \u00b7 Featherweight"
+        },
         "junior tafa vs quentin pasley": {
           "kind": "prelims",
           "line": "Quentin Pasley (4-0-0) vs Junior Tafa (7-6-0) \u00b7 Light Heavyweight"
@@ -125,14 +129,14 @@
       },
       "last_start": "2026-12-13T02:00:00+00:00",
       "log": [
-        "Dec 6: Moved to Prelims: Kyler Phillips (12-5-0) vs Ethyn Ewing (10-2-0) \u00b7 Bantamweight",
         "Dec 6: Moved to Prelims: Quentin Pasley (4-0-0) vs Junior Tafa (7-6-0) \u00b7 Light Heavyweight",
         "Dec 6: Early Prelims start moved to Sat Dec 12 1:00 PM PST",
         "Dec 6: Prelims start moved to Sat Dec 12 3:00 PM PST",
         "Dec 7: Added Angela Hill (19-16-0) vs Shanelle Dyer (8-1-0) \u00b7 W Strawweight (Early Prelims)",
         "Dec 7: Added King Green (36-18-1) vs Jared Gordon (21-10-0) \u00b7 Catch Weight (Main Card)",
         "Dec 7: Early Prelims start moved to Sat Dec 12 2:00 PM PST",
-        "Dec 7: Prelims start moved to Sat Dec 12 4:00 PM PST"
+        "Dec 7: Prelims start moved to Sat Dec 12 4:00 PM PST",
+        "Dec 8: Added Malcolm Wellmaker (10-3-0) vs John Yannis (10-5-0) \u00b7 Featherweight (Early Prelims)"
       ],
       "starts": {
         "early": "2026-12-12T22:00:00+00:00",
@@ -281,6 +285,10 @@
           "kind": "main",
           "line": "George Mangos (7-1-0) vs Dagiisuren Chagnaadorj (11-2-0) \u00b7 Featherweight"
         },
+        "jimmy crute vs modestas bukauskas": {
+          "kind": "prelims",
+          "line": "Modestas Bukauskas (21-7-0) vs Jimmy Crute (14-4-2) \u00b7 Light Heavyweight"
+        },
         "jiniushiyue vs takaya suzuki": {
           "kind": "prelims",
           "line": "Jiniushiyue (13-4-0) vs Takaya Suzuki (8-1-0) \u00b7 Flyweight"
@@ -297,6 +305,10 @@
           "kind": "main",
           "line": "Marwan Rahiki (9-1-0) vs JooSang Yoo (9-2-0) \u00b7 Featherweight"
         },
+        "josiane nunes vs nina milo\u0161evi\u0107": {
+          "kind": "prelims",
+          "line": "Nina Milo\u0161evi\u0107 (10-1-0) vs Josiane Nunes (10-4-0) \u00b7 W Bantamweight"
+        },
         "rabindra dhant vs ryo tajima": {
           "kind": "main",
           "line": "Rabindra Dhant (10-1-0) vs Ryo Tajima (12-3-0) \u00b7 Bantamweight"
@@ -304,14 +316,14 @@
       },
       "last_start": "2027-02-06T22:00:00+00:00",
       "log": [
-        "Nov 1: Added Bogdan Guskov (18-4-1) vs Robert Whittaker (28-9-0) \u00b7 Light Heavyweight (Main Card)",
-        "Nov 3: Added Kaan Ofli (15-4-1) vs Joanderson Brito (20-5-1) \u00b7 Featherweight (Main Card)",
         "Nov 3: Added Marwan Rahiki (9-1-0) vs JooSang Yoo (9-2-0) \u00b7 Featherweight (Main Card)",
         "Nov 11: Added Jiniushiyue (13-4-0) vs Takaya Suzuki (8-1-0) \u00b7 Flyweight (Prelims)",
         "Nov 11: Added Meng Bo (23-8-0) vs Bo Hyun Park (0-1-0) \u00b7 W Strawweight (Prelims)",
         "Nov 11: Added George Mangos (7-1-0) vs Dagiisuren Chagnaadorj (11-2-0) \u00b7 Featherweight (Main Card)",
         "Nov 11: Added Rabindra Dhant (10-1-0) vs Ryo Tajima (12-3-0) \u00b7 Bantamweight (Main Card)",
-        "Nov 20: Added Jonathan Micallef (10-1-0) vs Sam Patterson (15-3-1) \u00b7 Welterweight (Prelims)"
+        "Nov 20: Added Jonathan Micallef (10-1-0) vs Sam Patterson (15-3-1) \u00b7 Welterweight (Prelims)",
+        "Dec 8: Added Nina Milo\u0161evi\u0107 (10-1-0) vs Josiane Nunes (10-4-0) \u00b7 W Bantamweight (Prelims)",
+        "Dec 8: Added Modestas Bukauskas (21-7-0) vs Jimmy Crute (14-4-2) \u00b7 Light Heavyweight (Prelims)"
       ],
       "starts": {
         "main": "2027-02-06T22:00:00+00:00",
@@ -570,19 +582,19 @@
       "seq": 7
     },
     "ufc-600061401-early@ufc-calendar": {
-      "hash": "72256c44044be58640ffd02a9058e7135f04da003543359d5214b38c2e40fce0",
-      "modified": "20261208T042202Z",
-      "seq": 7
+      "hash": "24cd8d08ff6a7a5be85838c4ff92540a9a72f941ac65a77b37a00e9fe33da9df",
+      "modified": "20261208T181837Z",
+      "seq": 8
     },
     "ufc-600061401-main@ufc-calendar": {
-      "hash": "ef94279565ceb0a9abaad1723b1419e27722cd12af631034ad10b309e5e09896",
-      "modified": "20261208T042202Z",
-      "seq": 14
+      "hash": "3aff4f065d0d8f974ac4290c2942025c51c20026a0bab602efa665ae25dd32e1",
+      "modified": "20261208T181837Z",
+      "seq": 15
     },
     "ufc-600061401-prelims@ufc-calendar": {
-      "hash": "d0e3baff7c107e8b026b2a2809b40fb8375e5d2d87eafe8a4599d56ecf3967ea",
-      "modified": "20261208T042202Z",
-      "seq": 13
+      "hash": "4aa3e1c343b9800f5da2a497ee135f78ac9898e1b50ca73fe177fb5e6cd64e94",
+      "modified": "20261208T181837Z",
+      "seq": 14
     },
     "ufc-600061665-main@ufc-calendar": {
       "hash": "e5792265d9ee3148a980f904fd040b794020b683c685881c381f03ad1dc3dd79",
@@ -610,14 +622,14 @@
       "seq": 4
     },
     "ufc-600062420-main@ufc-calendar": {
-      "hash": "2b586afe8d0ba6e5a565b3fc7a904123bc937185fe99743f30ae912c04c787dc",
-      "modified": "20261121T021203Z",
-      "seq": 5
+      "hash": "345bf4d0ddea0161b4148609af3507e578834a47d696e701272860635d853c88",
+      "modified": "20261208T181837Z",
+      "seq": 6
     },
     "ufc-600062420-prelims@ufc-calendar": {
-      "hash": "499d328cf7044c3460d5ad79da76e71251d4cdacbfe8ce4cf69dab513116d4ec",
-      "modified": "20261201T160148Z",
-      "seq": 2
+      "hash": "ecc505ab4170b65164817c9a97711f4b05df45ae49feed33a4dc47fcd0dfa9b9",
+      "modified": "20261208T181837Z",
+      "seq": 3
     },
     "ufc-600062421-main@ufc-calendar": {
       "hash": "d50f32dfbd231f4eb699f5dcea3a7725956a2c0527f2df21d19daf5e47e14b38",
