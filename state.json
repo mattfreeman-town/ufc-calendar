@@ -1,80 +1,5 @@
 {
   "events": {
-    "600061268": {
-      "bouts": {
-        "andre petroski vs mantas kondratavi\u010dius": {
-          "kind": "prelims",
-          "line": "Mantas Kondratavi\u010dius (9-2-0) vs Andre Petroski (14-6-0) \u00b7 Middleweight \u00b7 W: Andre Petroski"
-        },
-        "austin bashi vs carlos calderon": {
-          "kind": "prelims",
-          "line": "Austin Bashi (15-2-0) vs Carlos Calderon (11-5-0) \u00b7 Featherweight \u00b7 W: Austin Bashi"
-        },
-        "billy elekana vs lucas fernando": {
-          "kind": "main",
-          "line": "Billy Elekana (10-3-0) vs Lucas Fernando (15-3-0) \u00b7 Light Heavyweight \u00b7 W: Lucas Fernando"
-        },
-        "davey grant vs elijah smith": {
-          "kind": "main",
-          "line": "Davey Grant (18-9-0) vs Elijah Smith (11-1-0) \u00b7 Bantamweight \u00b7 W: Elijah Smith"
-        },
-        "gabriel loren\u00e7o vs thomas petersen": {
-          "kind": "prelims",
-          "line": "Gabriel Loren\u00e7o (8-2-0) vs Thomas Petersen (12-5-0) \u00b7 Heavyweight \u00b7 W: Thomas Petersen"
-        },
-        "gabriella fernandes vs karine silva": {
-          "kind": "prelims",
-          "line": "Karine Silva (20-7-0) vs Gabriella Fernandes (11-5-0) \u00b7 W Flyweight \u00b7 W: Karine Silva"
-        },
-        "johnny walker vs waldo cortes acosta": {
-          "kind": "main",
-          "line": "Waldo Cortes Acosta (17-5-0) vs Johnny Walker (24-10-0) \u00b7 Heavyweight \u00b7 W: Johnny Walker"
-        },
-        "jonny parsons vs jos\u00e9 souza": {
-          "kind": "prelims",
-          "line": "Jonny Parsons (9-4-0) vs Jos\u00e9 Souza (10-1-0) \u00b7 Welterweight \u00b7 W: Jos\u00e9 Souza"
-        },
-        "jose delano vs murtazali magomedov": {
-          "kind": "prelims",
-          "line": "Jose Delano (17-4-0) vs Murtazali Magomedov (12-0-0) \u00b7 Featherweight \u00b7 W: Murtazali Magomedov"
-        },
-        "keiichiro nakamura vs ollie schmid": {
-          "kind": "prelims",
-          "line": "Keiichiro Nakamura (8-2-0) vs Ollie Schmid (5-3-0) \u00b7 Featherweight \u00b7 W: Ollie Schmid"
-        },
-        "marcos degli vs mitch raposo": {
-          "kind": "main",
-          "line": "Mitch Raposo (12-3-0) vs Marcos Degli (15-4-0) \u00b7 Flyweight \u00b7 W: Mitch Raposo"
-        },
-        "nina milo\u0161evi\u0107 vs priscila cachoeira": {
-          "kind": "main",
-          "line": "Priscila Cachoeira (13-10-0) vs Nina Milo\u0161evi\u0107 (10-1-0) \u00b7 W Bantamweight \u00b7 W: Nina Milo\u0161evi\u0107"
-        },
-        "seokhyeon ko vs wellington turman": {
-          "kind": "prelims",
-          "line": "Seokhyeon Ko (14-3-0) vs Wellington Turman (18-9-0) \u00b7 Welterweight \u00b7 W: Seokhyeon Ko"
-        },
-        "tatiana suarez vs virna jandiroba": {
-          "kind": "main",
-          "line": "Tatiana Suarez (14-1-0) vs Virna Jandiroba (23-5-0) \u00b7 W Strawweight \u00b7 W: Tatiana Suarez"
-        }
-      },
-      "last_start": "2026-11-08T01:00:00+00:00",
-      "log": [
-        "Nov 2: Added Jonny Parsons (9-3-0) vs Jos\u00e9 Souza (9-1-0) \u00b7 Welterweight (Prelims)",
-        "Nov 2: Removed Jonny Parsons (9-3-0) vs Jose Henrique (9-1-0) \u00b7 Welterweight",
-        "Nov 3: Moved to Prelims: Mantas Kondratavi\u010dius (9-1-0) vs Andre Petroski (13-7-0) \u00b7 Middleweight",
-        "Nov 3: Moved to Prelims: Seokhyeon Ko (13-3-0) vs Wellington Turman (18-8-0) \u00b7 Welterweight",
-        "Nov 3: Moved to Main Card: Priscila Cachoeira (13-9-0) vs Nina Milo\u0161evi\u0107 (9-1-0) \u00b7 W Bantamweight",
-        "Nov 3: Moved to Main Card: Mitch Raposo (11-3-0) vs Marcos Degli (15-3-0) \u00b7 Flyweight",
-        "Nov 4: Added Austin Bashi (14-2-0) vs Carlos Calderon (11-4-0) \u00b7 Featherweight (Prelims)",
-        "Nov 4: Removed Austin Bashi (14-2-0) vs Lucas Brennan (11-3-0) \u00b7 Featherweight"
-      ],
-      "starts": {
-        "main": "2026-11-08T01:00:00+00:00",
-        "prelims": "2026-11-07T22:00:00+00:00"
-      }
-    },
     "600061400": {
       "bouts": {
         "alatengheili vs juan diaz": {
@@ -153,6 +78,10 @@
           "kind": "main",
           "line": "Alex Pereira (13-4-0) vs Sergei Pavlovich (21-3-0) \u00b7 Heavyweight"
         },
+        "angela hill vs shanelle dyer": {
+          "kind": "early",
+          "line": "Angela Hill (19-16-0) vs Shanelle Dyer (8-1-0) \u00b7 W Strawweight"
+        },
         "brandon moreno vs charles johnson": {
           "kind": "main",
           "line": "Brandon Moreno (24-10-2) vs Charles Johnson (20-9-0) \u00b7 Flyweight"
@@ -167,7 +96,7 @@
         },
         "chris ewert vs damian pinas": {
           "kind": "main",
-          "line": "Damian Pinas (11-1-0) vs Chris Ewert (7-1-0) \u00b7 Light Heavyweight"
+          "line": "Damian Pinas (11-1-0) vs Chris Ewert (9-2-0) \u00b7 Light Heavyweight"
         },
         "chris gutierrez vs cody haddon": {
           "kind": "prelims",
@@ -181,6 +110,10 @@
           "kind": "early",
           "line": "Jacqueline Cavalcanti (10-2-0) vs Michelle Montague (8-0-0) \u00b7 W Bantamweight"
         },
+        "jared gordon vs king green": {
+          "kind": "main",
+          "line": "King Green (36-18-1) vs Jared Gordon (21-10-0) \u00b7 Catch Weight"
+        },
         "junior tafa vs quentin pasley": {
           "kind": "prelims",
           "line": "Quentin Pasley (4-0-0) vs Junior Tafa (7-6-0) \u00b7 Light Heavyweight"
@@ -192,19 +125,19 @@
       },
       "last_start": "2026-12-13T02:00:00+00:00",
       "log": [
-        "Dec 5: Moved to Early Prelims: Quentin Pasley (4-0-0) vs Junior Tafa (7-6-0) \u00b7 Light Heavyweight",
-        "Dec 5: Added Damian Pinas (11-1-0) vs Chris Ewert (7-1-0) \u00b7 Middleweight (Main Card)",
-        "Dec 5: Early Prelims start moved to Sat Dec 12 2:00 PM PST",
-        "Dec 5: Prelims start moved to Sat Dec 12 4:00 PM PST",
         "Dec 6: Moved to Prelims: Kyler Phillips (12-5-0) vs Ethyn Ewing (10-2-0) \u00b7 Bantamweight",
         "Dec 6: Moved to Prelims: Quentin Pasley (4-0-0) vs Junior Tafa (7-6-0) \u00b7 Light Heavyweight",
         "Dec 6: Early Prelims start moved to Sat Dec 12 1:00 PM PST",
-        "Dec 6: Prelims start moved to Sat Dec 12 3:00 PM PST"
+        "Dec 6: Prelims start moved to Sat Dec 12 3:00 PM PST",
+        "Dec 7: Added Angela Hill (19-16-0) vs Shanelle Dyer (8-1-0) \u00b7 W Strawweight (Early Prelims)",
+        "Dec 7: Added King Green (36-18-1) vs Jared Gordon (21-10-0) \u00b7 Catch Weight (Main Card)",
+        "Dec 7: Early Prelims start moved to Sat Dec 12 2:00 PM PST",
+        "Dec 7: Prelims start moved to Sat Dec 12 4:00 PM PST"
       ],
       "starts": {
-        "early": "2026-12-12T21:00:00+00:00",
+        "early": "2026-12-12T22:00:00+00:00",
         "main": "2026-12-13T02:00:00+00:00",
-        "prelims": "2026-12-12T23:00:00+00:00"
+        "prelims": "2026-12-13T00:00:00+00:00"
       }
     },
     "600061665": {
@@ -621,16 +554,6 @@
     }
   },
   "vevents": {
-    "ufc-600061268-main@ufc-calendar": {
-      "hash": "8fbb9aa1b22198c41a4300d16c274cc1907eaa0d2083eb13c706b606bb161bcb",
-      "modified": "20261108T101700Z",
-      "seq": 8
-    },
-    "ufc-600061268-prelims@ufc-calendar": {
-      "hash": "a4dfe0fc055e022a77137e9ddda617e787cadcba22ba3b89d8183461d4534b24",
-      "modified": "20261108T101700Z",
-      "seq": 9
-    },
     "ufc-600061400-early@ufc-calendar": {
       "hash": "468e686fc7cefb01baa5434988147c7a558d47813ad7ce5a2d17cc807a9234c9",
       "modified": "20261115T062554Z",
@@ -647,19 +570,19 @@
       "seq": 7
     },
     "ufc-600061401-early@ufc-calendar": {
-      "hash": "f8c6485a962367840ea286fb96760e1bbf6707578ec4d89237a1614b0eb7c8a9",
-      "modified": "20261206T202807Z",
-      "seq": 6
+      "hash": "72256c44044be58640ffd02a9058e7135f04da003543359d5214b38c2e40fce0",
+      "modified": "20261208T042202Z",
+      "seq": 7
     },
     "ufc-600061401-main@ufc-calendar": {
-      "hash": "36e3dc9658a218503a253a54f582f99bb7043ee475616848a431ce7bc96c5888",
-      "modified": "20261206T202807Z",
-      "seq": 13
+      "hash": "ef94279565ceb0a9abaad1723b1419e27722cd12af631034ad10b309e5e09896",
+      "modified": "20261208T042202Z",
+      "seq": 14
     },
     "ufc-600061401-prelims@ufc-calendar": {
-      "hash": "08a9677be705c928c37f975cfa4c10b9b7a4e19cd67c7a59ab7a0f79199da78f",
-      "modified": "20261206T202807Z",
-      "seq": 12
+      "hash": "d0e3baff7c107e8b026b2a2809b40fb8375e5d2d87eafe8a4599d56ecf3967ea",
+      "modified": "20261208T042202Z",
+      "seq": 13
     },
     "ufc-600061665-main@ufc-calendar": {
       "hash": "e5792265d9ee3148a980f904fd040b794020b683c685881c381f03ad1dc3dd79",
