@@ -623,18 +623,57 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ufc-600062901-prelims@ufc-calendar
+DTSTAMP:20261210T093240Z
+LAST-MODIFIED:20261210T093240Z
+SEQUENCE:0
+DTSTART:20270213T200000Z
+DTEND:20270213T220000Z
+SUMMARY:UFC Fight Night Prelims: Pyfer vs. Nickal
+DESCRIPTION:Prelims starts Sat Feb 13 12:00 PM PST\nWatch: Paramount+\n\nCe
+ zary Oleksiejczuk (17-3-0) vs Ryan Loder (8-3-0) · Middleweight\n\nUpdate
+ s:\nNov 28: Main Card start moved to Sat Feb 13 2:00 PM PST\nDec 10: Added
+  Cezary Oleksiejczuk (17-3-0) vs Ryan Loder (8-3-0) · Middleweight (Preli
+ ms)\nDec 10: Added Cody Garbrandt (15-8-0) vs Carlos Vera (12-4-0) · Bant
+ amweight (Main Card)\nDec 10: Added Jovan Leka (14-2-0) vs Thomas Petersen
+  (12-5-0) · Heavyweight (Main Card)\nDec 10: Added Taner Trembley (7-1-0)
+  vs Manolo Zecchini (11-5-0) · Featherweight (Main Card)\nDec 10: Added M
+ itch Raposo (12-3-0) vs Alex Perez (26-11-0) · Flyweight (Main Card)\nDec
+  10: Added Sean King III (7-0-0) vs Ollie Schmid (5-3-0) · Featherweight 
+ (Main Card)\n\nFull card: https://www.espn.com/mma/fightcenter/_/id/600062
+ 901/league/ufc\nTimes and bouts can change\; this calendar refreshes every
+  few hours.
+LOCATION:Rocket Arena\, Cleveland\, OH
+URL:https://www.espn.com/mma/fightcenter/_/id/600062901/league/ufc
+CATEGORIES:UFC\,Prelims
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ufc-600062901-main@ufc-calendar
-DTSTAMP:20261129T072236Z
-LAST-MODIFIED:20261129T072236Z
-SEQUENCE:1
+DTSTAMP:20261210T093240Z
+LAST-MODIFIED:20261210T093240Z
+SEQUENCE:2
 DTSTART:20270213T220000Z
 DTEND:20270214T010000Z
 SUMMARY:UFC Fight Night Main Card: Pyfer vs. Nickal
 DESCRIPTION:Main Card starts Sat Feb 13 2:00 PM PST\nWatch: Paramount+\n\nJ
- oe Pyfer (16-3-0) vs Bo Nickal (9-1-0) · Middleweight\n\nUpdates:\nNov 28
- : Main Card start moved to Sat Feb 13 2:00 PM PST\n\nFull card: https://ww
- w.espn.com/mma/fightcenter/_/id/600062901/league/ufc\nTimes and bouts can 
- change\; this calendar refreshes every few hours.
+ oe Pyfer (16-3-0) vs Bo Nickal (9-1-0) · Middleweight\nCody Garbrandt (15
+ -8-0) vs Carlos Vera (12-4-0) · Bantamweight\nJovan Leka (14-2-0) vs Thom
+ as Petersen (12-5-0) · Heavyweight\nTaner Trembley (7-1-0) vs Manolo Zecc
+ hini (11-5-0) · Featherweight\nMitch Raposo (12-3-0) vs Alex Perez (26-11
+ -0) · Flyweight\nSean King III (7-0-0) vs Ollie Schmid (5-3-0) · Feather
+ weight\n\nUpdates:\nNov 28: Main Card start moved to Sat Feb 13 2:00 PM PS
+ T\nDec 10: Added Cezary Oleksiejczuk (17-3-0) vs Ryan Loder (8-3-0) · Mid
+ dleweight (Prelims)\nDec 10: Added Cody Garbrandt (15-8-0) vs Carlos Vera 
+ (12-4-0) · Bantamweight (Main Card)\nDec 10: Added Jovan Leka (14-2-0) vs
+  Thomas Petersen (12-5-0) · Heavyweight (Main Card)\nDec 10: Added Taner 
+ Trembley (7-1-0) vs Manolo Zecchini (11-5-0) · Featherweight (Main Card)\
+ nDec 10: Added Mitch Raposo (12-3-0) vs Alex Perez (26-11-0) · Flyweight 
+ (Main Card)\nDec 10: Added Sean King III (7-0-0) vs Ollie Schmid (5-3-0) 
+ · Featherweight (Main Card)\n\nFull card: https://www.espn.com/mma/fightc
+ enter/_/id/600062901/league/ufc\nTimes and bouts can change\; this calenda
+ r refreshes every few hours.
 LOCATION:Rocket Arena\, Cleveland\, OH
 URL:https://www.espn.com/mma/fightcenter/_/id/600062901/league/ufc
 CATEGORIES:UFC\,Main Card

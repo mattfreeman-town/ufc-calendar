@@ -541,17 +541,48 @@
     },
     "600062901": {
       "bouts": {
+        "alex perez vs mitch raposo": {
+          "kind": "main",
+          "line": "Mitch Raposo (12-3-0) vs Alex Perez (26-11-0) \u00b7 Flyweight"
+        },
         "bo nickal vs joe pyfer": {
           "kind": "main",
           "line": "Joe Pyfer (16-3-0) vs Bo Nickal (9-1-0) \u00b7 Middleweight"
+        },
+        "carlos vera vs cody garbrandt": {
+          "kind": "main",
+          "line": "Cody Garbrandt (15-8-0) vs Carlos Vera (12-4-0) \u00b7 Bantamweight"
+        },
+        "cezary oleksiejczuk vs ryan loder": {
+          "kind": "prelims",
+          "line": "Cezary Oleksiejczuk (17-3-0) vs Ryan Loder (8-3-0) \u00b7 Middleweight"
+        },
+        "jovan leka vs thomas petersen": {
+          "kind": "main",
+          "line": "Jovan Leka (14-2-0) vs Thomas Petersen (12-5-0) \u00b7 Heavyweight"
+        },
+        "manolo zecchini vs taner trembley": {
+          "kind": "main",
+          "line": "Taner Trembley (7-1-0) vs Manolo Zecchini (11-5-0) \u00b7 Featherweight"
+        },
+        "ollie schmid vs sean king iii": {
+          "kind": "main",
+          "line": "Sean King III (7-0-0) vs Ollie Schmid (5-3-0) \u00b7 Featherweight"
         }
       },
       "last_start": "2027-02-13T22:00:00+00:00",
       "log": [
-        "Nov 28: Main Card start moved to Sat Feb 13 2:00 PM PST"
+        "Nov 28: Main Card start moved to Sat Feb 13 2:00 PM PST",
+        "Dec 10: Added Cezary Oleksiejczuk (17-3-0) vs Ryan Loder (8-3-0) \u00b7 Middleweight (Prelims)",
+        "Dec 10: Added Cody Garbrandt (15-8-0) vs Carlos Vera (12-4-0) \u00b7 Bantamweight (Main Card)",
+        "Dec 10: Added Jovan Leka (14-2-0) vs Thomas Petersen (12-5-0) \u00b7 Heavyweight (Main Card)",
+        "Dec 10: Added Taner Trembley (7-1-0) vs Manolo Zecchini (11-5-0) \u00b7 Featherweight (Main Card)",
+        "Dec 10: Added Mitch Raposo (12-3-0) vs Alex Perez (26-11-0) \u00b7 Flyweight (Main Card)",
+        "Dec 10: Added Sean King III (7-0-0) vs Ollie Schmid (5-3-0) \u00b7 Featherweight (Main Card)"
       ],
       "starts": {
-        "main": "2027-02-13T22:00:00+00:00"
+        "main": "2027-02-13T22:00:00+00:00",
+        "prelims": "2027-02-13T20:00:00+00:00"
       }
     },
     "600062902": {
@@ -662,9 +693,14 @@
       "seq": 0
     },
     "ufc-600062901-main@ufc-calendar": {
-      "hash": "8cb080551f96c4862e633814928e3dc29fba3c0a313c9ac6f4797bdacbdc4b3e",
-      "modified": "20261129T072236Z",
-      "seq": 1
+      "hash": "77a3de47db3f84ef4853941fc99c9cd27dbb45c5d1ca2fdabc7ad8fc8d216ddc",
+      "modified": "20261210T093240Z",
+      "seq": 2
+    },
+    "ufc-600062901-prelims@ufc-calendar": {
+      "hash": "9806096cbff62eea24dae4dd2e84bd4f5beef8911e1e30405845736a739790a1",
+      "modified": "20261210T093240Z",
+      "seq": 0
     },
     "ufc-600062902-card@ufc-calendar": {
       "hash": "4e49660a9ff18473b21eb60b82799d8f3dbcc17094147f84c58f74d3e3b94bf3",
