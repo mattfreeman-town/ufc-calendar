@@ -120,7 +120,7 @@
         },
         "junior tafa vs quentin pasley": {
           "kind": "prelims",
-          "line": "Quentin Pasley (4-0-0) vs Junior Tafa (7-6-0) \u00b7 Light Heavyweight"
+          "line": "Quentin Pasley (4-0-0) vs Junior Tafa (7-6-0) \u00b7 Catch Weight"
         },
         "nilson rojas vs roque concei\u00e7\u00e3o": {
           "kind": "early",
@@ -623,9 +623,9 @@
       "seq": 15
     },
     "ufc-600061401-prelims@ufc-calendar": {
-      "hash": "4aa3e1c343b9800f5da2a497ee135f78ac9898e1b50ca73fe177fb5e6cd64e94",
-      "modified": "20261208T181837Z",
-      "seq": 14
+      "hash": "3aa45b8aae363607c8c3df9d740770d862228ac937bef67835887dba85d41921",
+      "modified": "20261211T232506Z",
+      "seq": 15
     },
     "ufc-600061665-main@ufc-calendar": {
       "hash": "e5792265d9ee3148a980f904fd040b794020b683c685881c381f03ad1dc3dd79",

@@ -278,9 +278,9 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-600061401-prelims@ufc-calendar
-DTSTAMP:20261208T181837Z
-LAST-MODIFIED:20261208T181837Z
-SEQUENCE:14
+DTSTAMP:20261211T232506Z
+LAST-MODIFIED:20261211T232506Z
+SEQUENCE:15
 DTSTART:20261213T000000Z
 DTEND:20261213T020000Z
 SUMMARY:UFC 335 Prelims: Oliveira vs. Lopes
@@ -288,17 +288,17 @@ DESCRIPTION:Prelims starts Sat Dec 12 4:00 PM PST\nWatch: Paramount+\n\nKyl
  er Phillips (12-5-0) vs Ethyn Ewing (10-2-0) · Bantamweight\nChase Hooper
   (17-5-1) vs Chris Padilla (18-6-1) · Lightweight\nChris Gutierrez (22-7-
  2) vs Cody Haddon (9-1-0) · Bantamweight\nQuentin Pasley (4-0-0) vs Junio
- r Tafa (7-6-0) · Light Heavyweight\n\nUpdates:\nDec 6: Moved to Prelims: 
- Quentin Pasley (4-0-0) vs Junior Tafa (7-6-0) · Light Heavyweight\nDec 6:
-  Early Prelims start moved to Sat Dec 12 1:00 PM PST\nDec 6: Prelims start
-  moved to Sat Dec 12 3:00 PM PST\nDec 7: Added Angela Hill (19-16-0) vs Sh
- anelle Dyer (8-1-0) · W Strawweight (Early Prelims)\nDec 7: Added King Gr
- een (36-18-1) vs Jared Gordon (21-10-0) · Catch Weight (Main Card)\nDec 7
- : Early Prelims start moved to Sat Dec 12 2:00 PM PST\nDec 7: Prelims star
- t moved to Sat Dec 12 4:00 PM PST\nDec 8: Added Malcolm Wellmaker (10-3-0)
-  vs John Yannis (10-5-0) · Featherweight (Early Prelims)\n\nFull card: ht
- tps://www.espn.com/mma/fightcenter/_/id/600061401/league/ufc\nTimes and bo
- uts can change\; this calendar refreshes every few hours.
+ r Tafa (7-6-0) · Catch Weight\n\nUpdates:\nDec 6: Moved to Prelims: Quent
+ in Pasley (4-0-0) vs Junior Tafa (7-6-0) · Light Heavyweight\nDec 6: Earl
+ y Prelims start moved to Sat Dec 12 1:00 PM PST\nDec 6: Prelims start move
+ d to Sat Dec 12 3:00 PM PST\nDec 7: Added Angela Hill (19-16-0) vs Shanell
+ e Dyer (8-1-0) · W Strawweight (Early Prelims)\nDec 7: Added King Green (
+ 36-18-1) vs Jared Gordon (21-10-0) · Catch Weight (Main Card)\nDec 7: Ear
+ ly Prelims start moved to Sat Dec 12 2:00 PM PST\nDec 7: Prelims start mov
+ ed to Sat Dec 12 4:00 PM PST\nDec 8: Added Malcolm Wellmaker (10-3-0) vs J
+ ohn Yannis (10-5-0) · Featherweight (Early Prelims)\n\nFull card: https:/
+ /www.espn.com/mma/fightcenter/_/id/600061401/league/ufc\nTimes and bouts c
+ an change\; this calendar refreshes every few hours.
 LOCATION:T-Mobile Arena\, Las Vegas\, NV
 URL:https://www.espn.com/mma/fightcenter/_/id/600061401/league/ufc
 CATEGORIES:UFC\,Prelims
