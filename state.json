@@ -44,7 +44,7 @@
         },
         "jared gordon vs melquizael costa": {
           "kind": "early",
-          "line": "Jared Gordon (21-10-0) vs Melquizael Costa (27-8-0) \u00b7 Lightweight \u00b7 W: Melquizael Costa"
+          "line": "Jared Gordon (22-10-0) vs Melquizael Costa (27-8-0) \u00b7 Lightweight \u00b7 W: Melquizael Costa"
         },
         "jim miller vs terrance mckinney": {
           "kind": "prelims",
@@ -76,19 +76,19 @@
       "bouts": {
         "alex pereira vs sergei pavlovich": {
           "kind": "main",
-          "line": "Alex Pereira (13-4-0) vs Sergei Pavlovich (21-3-0) \u00b7 Heavyweight"
+          "line": "Alex Pereira (14-4-0) vs Sergei Pavlovich (21-4-0) \u00b7 Heavyweight \u00b7 W: Alex Pereira"
         },
         "angela hill vs shanelle dyer": {
           "kind": "early",
-          "line": "Angela Hill (19-16-0) vs Shanelle Dyer (8-1-0) \u00b7 W Strawweight"
+          "line": "Angela Hill (20-16-0) vs Shanelle Dyer (8-2-0) \u00b7 W Strawweight \u00b7 W: Angela Hill"
         },
         "brandon moreno vs charles johnson": {
           "kind": "main",
-          "line": "Brandon Moreno (24-10-2) vs Charles Johnson (20-9-0) \u00b7 Flyweight"
+          "line": "Brandon Moreno (25-10-2) vs Charles Johnson (20-10-0) \u00b7 Flyweight \u00b7 W: Brandon Moreno"
         },
         "charles oliveira vs diego lopes": {
           "kind": "main",
-          "line": "Charles Oliveira (37-11-0) vs Diego Lopes (28-8-0) \u00b7 Lightweight"
+          "line": "Charles Oliveira (37-12-0) vs Diego Lopes (28-8-0) \u00b7 Lightweight \u00b7 W: Diego Lopes"
         },
         "chase hooper vs chris padilla": {
           "kind": "prelims",
@@ -96,35 +96,35 @@
         },
         "chris ewert vs damian pinas": {
           "kind": "main",
-          "line": "Damian Pinas (11-1-0) vs Chris Ewert (9-2-0) \u00b7 Light Heavyweight"
+          "line": "Damian Pinas (12-1-0) vs Chris Ewert (9-3-0) \u00b7 Light Heavyweight \u00b7 W: Damian Pinas"
         },
         "chris gutierrez vs cody haddon": {
           "kind": "prelims",
-          "line": "Chris Gutierrez (22-7-2) vs Cody Haddon (9-1-0) \u00b7 Bantamweight"
+          "line": "Chris Gutierrez (22-8-2) vs Cody Haddon (10-1-0) \u00b7 Bantamweight \u00b7 W: Cody Haddon"
         },
         "ethyn ewing vs kyler phillips": {
           "kind": "prelims",
-          "line": "Kyler Phillips (12-5-0) vs Ethyn Ewing (10-2-0) \u00b7 Bantamweight"
+          "line": "Kyler Phillips (12-6-0) vs Ethyn Ewing (11-2-0) \u00b7 Bantamweight \u00b7 W: Ethyn Ewing"
         },
         "jacqueline cavalcanti vs michelle montague": {
           "kind": "early",
-          "line": "Jacqueline Cavalcanti (10-2-0) vs Michelle Montague (8-0-0) \u00b7 W Bantamweight"
+          "line": "Jacqueline Cavalcanti (10-3-0) vs Michelle Montague (9-0-0) \u00b7 W Bantamweight \u00b7 W: Michelle Montague"
         },
         "jared gordon vs king green": {
           "kind": "main",
-          "line": "King Green (36-18-1) vs Jared Gordon (21-10-0) \u00b7 Catch Weight"
+          "line": "King Green (36-19-1) vs Jared Gordon (22-10-0) \u00b7 Catch Weight \u00b7 W: Jared Gordon"
         },
         "john yannis vs malcolm wellmaker": {
           "kind": "early",
-          "line": "Malcolm Wellmaker (10-3-0) vs John Yannis (10-5-0) \u00b7 Featherweight"
+          "line": "Malcolm Wellmaker (10-4-0) vs John Yannis (11-5-0) \u00b7 Featherweight \u00b7 W: John Yannis"
         },
         "junior tafa vs quentin pasley": {
           "kind": "prelims",
-          "line": "Quentin Pasley (4-0-0) vs Junior Tafa (7-6-0) \u00b7 Catch Weight"
+          "line": "Quentin Pasley (4-1-0) vs Junior Tafa (8-6-0) \u00b7 Catch Weight \u00b7 W: Junior Tafa"
         },
         "nilson rojas vs roque concei\u00e7\u00e3o": {
           "kind": "early",
-          "line": "Roque Concei\u00e7\u00e3o (12-3-0) vs Nilson Rojas (9-1-0) \u00b7 Flyweight"
+          "line": "Roque Concei\u00e7\u00e3o (13-3-0) vs Nilson Rojas (9-2-0) \u00b7 Flyweight \u00b7 W: Roque Concei\u00e7\u00e3o"
         }
       },
       "last_start": "2026-12-13T02:00:00+00:00",
@@ -214,7 +214,7 @@
     "600062191": {
       "bouts": {
         "cam nelson vs sean clancy jr.": {
-          "kind": "early",
+          "kind": "prelims",
           "line": "Cam Nelson (8-1-0) vs Sean Clancy Jr. (9-0-0) \u00b7 Welterweight"
         },
         "carlos prates vs michael morales": {
@@ -222,7 +222,7 @@
           "line": "Carlos Prates (24-7-0) vs Michael Morales (19-0-0) \u00b7 Welterweight"
         },
         "gable steveson vs terrance chatman": {
-          "kind": "prelims",
+          "kind": "main",
           "line": "Gable Steveson (4-1-0) vs Terrance Chatman (5-2-0) \u00b7 Heavyweight"
         },
         "joshua van vs manel kape": {
@@ -234,35 +234,34 @@
           "line": "Tanner Boser (23-11-1) vs Jos\u00e9 Montanha (7-1-0) \u00b7 Heavyweight"
         },
         "julien leblanc vs vlasto \u010depo": {
-          "kind": "early",
+          "kind": "prelims",
           "line": "Julien LeBlanc (10-4-0) vs Vlasto \u010cepo (14-4-0) \u00b7 Middleweight"
         },
         "lance gibson jr. vs michael johnson": {
-          "kind": "prelims",
+          "kind": "main",
           "line": "Lance Gibson Jr. (10-2-0) vs Michael Johnson (25-20-0) \u00b7 Lightweight"
         },
         "louis lee scott vs serhiy sidey": {
-          "kind": "early",
+          "kind": "prelims",
           "line": "Serhiy Sidey (12-2-0) vs Louis Lee Scott (10-0-0) \u00b7 Bantamweight"
         },
         "marc-andre barriault vs tresean gore": {
-          "kind": "prelims",
+          "kind": "main",
           "line": "Marc-Andre Barriault (18-11-0) vs Tresean Gore (8-4-0) \u00b7 Middleweight"
         }
       },
       "last_start": "2027-01-31T02:00:00+00:00",
       "log": [
-        "Oct 24: Added Carlos Prates (24-7-0) vs Michael Morales (19-0-0) \u00b7 Welterweight (Main Card)",
-        "Nov 20: Added Serhiy Sidey (12-2-0) vs Louis Lee Scott (10-0-0) \u00b7 Bantamweight (Early Prelims)",
-        "Nov 20: Added Cam Nelson (8-1-0) vs Sean Clancy Jr. (9-0-0) \u00b7 Welterweight (Early Prelims)",
-        "Nov 20: Added Lance Gibson Jr. (10-2-0) vs Michael Johnson (25-20-0) \u00b7 Lightweight (Prelims)",
-        "Nov 22: Added Tresean Gore (8-4-0) vs Marc-Andre Barriault (18-11-0) \u00b7 Middleweight (Prelims)",
-        "Nov 23: Added Julien LeBlanc (10-4-0) vs Vlasto \u010cepo (14-4-0) \u00b7 Middleweight (Early Prelims)",
         "Nov 23: Added Gable Steveson (4-1-0) vs Terrance Chatman (5-2-0) (Prelims)",
-        "Nov 23: Added Tanner Boser (23-11-1) vs Jos\u00e9 Montanha (7-1-0) (Prelims)"
+        "Nov 23: Added Tanner Boser (23-11-1) vs Jos\u00e9 Montanha (7-1-0) (Prelims)",
+        "Dec 12: Moved to Prelims: Serhiy Sidey (12-2-0) vs Louis Lee Scott (10-0-0) \u00b7 Bantamweight",
+        "Dec 12: Moved to Prelims: Cam Nelson (8-1-0) vs Sean Clancy Jr. (9-0-0) \u00b7 Welterweight",
+        "Dec 12: Moved to Prelims: Julien LeBlanc (10-4-0) vs Vlasto \u010cepo (14-4-0) \u00b7 Middleweight",
+        "Dec 12: Moved to Main Card: Gable Steveson (4-1-0) vs Terrance Chatman (5-2-0) \u00b7 Heavyweight",
+        "Dec 12: Moved to Main Card: Lance Gibson Jr. (10-2-0) vs Michael Johnson (25-20-0) \u00b7 Lightweight",
+        "Dec 12: Moved to Main Card: Marc-Andre Barriault (18-11-0) vs Tresean Gore (8-4-0) \u00b7 Middleweight"
       ],
       "starts": {
-        "early": "2027-01-30T22:00:00+00:00",
         "main": "2027-01-31T02:00:00+00:00",
         "prelims": "2027-01-31T00:00:00+00:00"
       }
@@ -500,7 +499,7 @@
         },
         "gabriel bonfim vs sean brady": {
           "kind": "main",
-          "line": "Gabriel Bonfim (20-1-0) vs Sean Brady (19-2-0) \u00b7 Welterweight"
+          "line": "Sean Brady (19-2-0) vs Gabriel Bonfim (20-1-0) \u00b7 Welterweight"
         },
         "jamall emmers vs ramiro jimenez": {
           "kind": "prelims",
@@ -570,37 +569,65 @@
           "line": "Sean King III (7-0-0) vs Ollie Schmid (5-3-0) \u00b7 Featherweight"
         }
       },
-      "last_start": "2027-02-13T22:00:00+00:00",
+      "last_start": "2027-02-14T01:00:00+00:00",
       "log": [
-        "Nov 28: Main Card start moved to Sat Feb 13 2:00 PM PST",
         "Dec 10: Added Cezary Oleksiejczuk (17-3-0) vs Ryan Loder (8-3-0) \u00b7 Middleweight (Prelims)",
         "Dec 10: Added Cody Garbrandt (15-8-0) vs Carlos Vera (12-4-0) \u00b7 Bantamweight (Main Card)",
         "Dec 10: Added Jovan Leka (14-2-0) vs Thomas Petersen (12-5-0) \u00b7 Heavyweight (Main Card)",
         "Dec 10: Added Taner Trembley (7-1-0) vs Manolo Zecchini (11-5-0) \u00b7 Featherweight (Main Card)",
         "Dec 10: Added Mitch Raposo (12-3-0) vs Alex Perez (26-11-0) \u00b7 Flyweight (Main Card)",
-        "Dec 10: Added Sean King III (7-0-0) vs Ollie Schmid (5-3-0) \u00b7 Featherweight (Main Card)"
+        "Dec 10: Added Sean King III (7-0-0) vs Ollie Schmid (5-3-0) \u00b7 Featherweight (Main Card)",
+        "Dec 12: Prelims start moved to Sat Feb 13 2:00 PM PST",
+        "Dec 12: Main Card start moved to Sat Feb 13 5:00 PM PST"
       ],
       "starts": {
-        "main": "2027-02-13T22:00:00+00:00",
-        "prelims": "2027-02-13T20:00:00+00:00"
+        "main": "2027-02-14T01:00:00+00:00",
+        "prelims": "2027-02-13T22:00:00+00:00"
       }
     },
     "600062902": {
-      "bouts": {},
-      "last_start": "2027-02-20T22:00:00+00:00",
+      "bouts": {
+        "jorge masvidal vs mike perry": {
+          "kind": "main",
+          "line": "Jorge Masvidal (35-17-0) vs Mike Perry (15-8-0) \u00b7 Welterweight"
+        },
+        "nassourdine imavov vs sean strickland": {
+          "kind": "main",
+          "line": "Sean Strickland (31-7-0) vs Nassourdine Imavov (17-4-0) \u00b7 Middleweight"
+        }
+      },
+      "last_start": "2027-02-21T02:00:00+00:00",
       "log": [
-        "Nov 28: Card start moved to Sat Feb 20 2:00 PM PST"
+        "Nov 28: Card start moved to Sat Feb 20 2:00 PM PST",
+        "Dec 12: Added Sean Strickland (31-7-0) vs Nassourdine Imavov (17-4-0) \u00b7 Middleweight (Main Card)",
+        "Dec 12: Added Jorge Masvidal (35-17-0) vs Mike Perry (15-8-0) \u00b7 Welterweight (Main Card)"
       ],
       "starts": {
-        "card": "2027-02-20T22:00:00+00:00"
+        "main": "2027-02-21T02:00:00+00:00"
+      }
+    },
+    "600063620": {
+      "bouts": {},
+      "last_start": "2027-02-27T22:00:00+00:00",
+      "log": [],
+      "starts": {
+        "card": "2027-02-27T22:00:00+00:00"
+      }
+    },
+    "600063640": {
+      "bouts": {},
+      "last_start": "2027-03-27T12:00:00+00:00",
+      "log": [],
+      "starts": {
+        "card": "2027-03-27T12:00:00+00:00"
       }
     }
   },
   "vevents": {
     "ufc-600061400-early@ufc-calendar": {
-      "hash": "468e686fc7cefb01baa5434988147c7a558d47813ad7ce5a2d17cc807a9234c9",
-      "modified": "20261115T062554Z",
-      "seq": 7
+      "hash": "59e1951eca8d9065cfeddfc1ed7500c50cbf328e335fd07f5bd3e6e4fe17d343",
+      "modified": "20261213T055656Z",
+      "seq": 8
     },
     "ufc-600061400-main@ufc-calendar": {
       "hash": "d7c499161ace5b1fbdefdf0af2b2572ecd657d4283d10f2cba79707adeee5808",
@@ -613,19 +640,19 @@
       "seq": 7
     },
     "ufc-600061401-early@ufc-calendar": {
-      "hash": "24cd8d08ff6a7a5be85838c4ff92540a9a72f941ac65a77b37a00e9fe33da9df",
-      "modified": "20261208T181837Z",
-      "seq": 8
+      "hash": "6cd83bb72a7ce09527ee958ecc0ef11b4f7db31a5a4a42f43052f9c877f5e5f0",
+      "modified": "20261213T055656Z",
+      "seq": 9
     },
     "ufc-600061401-main@ufc-calendar": {
-      "hash": "3aff4f065d0d8f974ac4290c2942025c51c20026a0bab602efa665ae25dd32e1",
-      "modified": "20261208T181837Z",
-      "seq": 15
+      "hash": "e5d6d6ccb2ec0d966a97f6bf0ce50746dc7852cfc9878e2b37303d7668b4bdf6",
+      "modified": "20261213T055656Z",
+      "seq": 16
     },
     "ufc-600061401-prelims@ufc-calendar": {
-      "hash": "3aa45b8aae363607c8c3df9d740770d862228ac937bef67835887dba85d41921",
-      "modified": "20261211T232506Z",
-      "seq": 15
+      "hash": "104119aa3f1d09be9c29b14b7d3b75e6803aacd9ea3e7f2148da585f47b53df2",
+      "modified": "20261213T055656Z",
+      "seq": 16
     },
     "ufc-600061665-main@ufc-calendar": {
       "hash": "e5792265d9ee3148a980f904fd040b794020b683c685881c381f03ad1dc3dd79",
@@ -637,20 +664,15 @@
       "modified": "20261121T191221Z",
       "seq": 11
     },
-    "ufc-600062191-early@ufc-calendar": {
-      "hash": "fa13544b52070274b940ec8af499e20b1ed56be22b831ba9b5047e1fbdf871ff",
-      "modified": "20261124T021152Z",
-      "seq": 2
-    },
     "ufc-600062191-main@ufc-calendar": {
-      "hash": "9d22098fb2401cbd89faad5577454f3594358e355a129c805a85ff3dcea9be26",
-      "modified": "20261124T021152Z",
-      "seq": 3
+      "hash": "7bb339880c5184ab01422ff2efa37966fddf2b1020433734e4ab932b95e7fc16",
+      "modified": "20261213T055656Z",
+      "seq": 4
     },
     "ufc-600062191-prelims@ufc-calendar": {
-      "hash": "8b3116ae44d8c857782802a06c13bc759e7de6a431b7c43d4b7803899ed8bd6a",
-      "modified": "20261201T160148Z",
-      "seq": 4
+      "hash": "279a7a86bc06167fa9a12742cf67d4081c002f1b87202584039cda0fbdcba299",
+      "modified": "20261213T055656Z",
+      "seq": 5
     },
     "ufc-600062420-main@ufc-calendar": {
       "hash": "345bf4d0ddea0161b4148609af3507e578834a47d696e701272860635d853c88",
@@ -663,9 +685,9 @@
       "seq": 3
     },
     "ufc-600062421-main@ufc-calendar": {
-      "hash": "d50f32dfbd231f4eb699f5dcea3a7725956a2c0527f2df21d19daf5e47e14b38",
-      "modified": "20261120T113411Z",
-      "seq": 2
+      "hash": "ad9de8104da255dc9eeed4e5a606b2abc14d0ce20550d73a8e3abd7e1867fd82",
+      "modified": "20261213T055656Z",
+      "seq": 3
     },
     "ufc-600062421-prelims@ufc-calendar": {
       "hash": "c034a55c1ef296f38d9131afbc063c960aaf2e3e6633999f0b9a2501e3765bdf",
@@ -683,29 +705,39 @@
       "seq": 11
     },
     "ufc-600062900-main@ufc-calendar": {
-      "hash": "57aeaa0897978e8bcfb352d865c9dde0bf6509f812cc8c7cb22b763737541199",
-      "modified": "20261130T081502Z",
-      "seq": 3
+      "hash": "8cf7975f2a6e7e34c9e6e9c93a0e225bb6a3db63a60777b2eefc6eec2b096c93",
+      "modified": "20261213T055656Z",
+      "seq": 4
     },
     "ufc-600062900-prelims@ufc-calendar": {
-      "hash": "3c747de2d8d4bb78182c3e58f95d837f3e80fc58a5806795a10b77835b3d79bb",
-      "modified": "20261130T081502Z",
-      "seq": 0
+      "hash": "5373571aa1a9fe63cdded16390484db711da4267acfb0f0f638addaa592bbcb3",
+      "modified": "20261213T055656Z",
+      "seq": 1
     },
     "ufc-600062901-main@ufc-calendar": {
-      "hash": "77a3de47db3f84ef4853941fc99c9cd27dbb45c5d1ca2fdabc7ad8fc8d216ddc",
-      "modified": "20261210T093240Z",
-      "seq": 2
+      "hash": "159a0a2fd60c0dc681831c1876f3bc0bce45ec4549281e9d0d3c61e2d4c372bb",
+      "modified": "20261213T055656Z",
+      "seq": 3
     },
     "ufc-600062901-prelims@ufc-calendar": {
-      "hash": "9806096cbff62eea24dae4dd2e84bd4f5beef8911e1e30405845736a739790a1",
-      "modified": "20261210T093240Z",
+      "hash": "09fc211791e620c76a53ff8a6e4797139ac2e10bd6ecaf07e4f6773c401095d7",
+      "modified": "20261213T055656Z",
+      "seq": 1
+    },
+    "ufc-600062902-main@ufc-calendar": {
+      "hash": "98f99bf66870dc3112cb1fd94c0b20a2715e10f29a459a712b248db4cadfc79a",
+      "modified": "20261213T055656Z",
       "seq": 0
     },
-    "ufc-600062902-card@ufc-calendar": {
-      "hash": "4e49660a9ff18473b21eb60b82799d8f3dbcc17094147f84c58f74d3e3b94bf3",
-      "modified": "20261129T072236Z",
-      "seq": 1
+    "ufc-600063620-card@ufc-calendar": {
+      "hash": "8a85e2409f22ebb61c6e2df12ff66e96b3ea39db50a93a8d4d4628a2015e45a9",
+      "modified": "20261213T055656Z",
+      "seq": 0
+    },
+    "ufc-600063640-card@ufc-calendar": {
+      "hash": "f3a2035fe65acec9397c62445bdf7b25835e7764fb6a8c9353f558774403e9d9",
+      "modified": "20261213T055656Z",
+      "seq": 0
     }
   }
 }
