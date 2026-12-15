@@ -1,77 +1,5 @@
 {
   "events": {
-    "600061400": {
-      "bouts": {
-        "alatengheili vs juan diaz": {
-          "kind": "early",
-          "line": "Alatengheili (18-11-2) vs Juan Diaz (17-1-1) \u00b7 Bantamweight \u00b7 W: Juan Diaz"
-        },
-        "amanda nunes vs kayla harrison": {
-          "kind": "main",
-          "line": "Kayla Harrison (20-1-0) vs Amanda Nunes (23-6-0) \u00b7 W Bantamweight \u00b7 W: Kayla Harrison"
-        },
-        "bia mesquita vs macy chiasson": {
-          "kind": "early",
-          "line": "Macy Chiasson (11-7-0) vs Bia Mesquita (9-0-0) \u00b7 W Bantamweight \u00b7 W: Bia Mesquita"
-        },
-        "bilal hasan vs luis gurule": {
-          "kind": "main",
-          "line": "Bilal Hasan (10-1-0) vs Luis Gurule (12-4-0) \u00b7 Flyweight \u00b7 W: Luis Gurule"
-        },
-        "caio borralho vs yousri belgaroui": {
-          "kind": "main",
-          "line": "Caio Borralho (19-2-0) vs Yousri Belgaroui (11-4-0) \u00b7 Middleweight \u00b7 W: Caio Borralho"
-        },
-        "cesar almeida vs donte johnson": {
-          "kind": "prelims",
-          "line": "Donte Johnson (9-1-0) vs Cesar Almeida (8-3-0) \u00b7 Catch Weight \u00b7 W: Cesar Almeida"
-        },
-        "charles radtke vs stephen thompson": {
-          "kind": "prelims",
-          "line": "Stephen Thompson (18-9-1) vs Charles Radtke (12-6-0) \u00b7 Welterweight \u00b7 W: Stephen Thompson"
-        },
-        "chris duncan vs drew dober": {
-          "kind": "prelims",
-          "line": "Drew Dober (29-16-0) vs Chris Duncan (16-3-0) \u00b7 Lightweight \u00b7 W: Chris Duncan"
-        },
-        "ciryl gane vs josh hokit": {
-          "kind": "main",
-          "line": "Ciryl Gane (15-2-0) vs Josh Hokit (10-1-0) \u00b7 Heavyweight \u00b7 W: Ciryl Gane"
-        },
-        "evan elder vs samuel sanches": {
-          "kind": "early",
-          "line": "Evan Elder (11-2-0) vs Samuel Sanches (11-2-0) \u00b7 Lightweight \u00b7 W: Evan Elder"
-        },
-        "jared gordon vs melquizael costa": {
-          "kind": "early",
-          "line": "Jared Gordon (22-10-0) vs Melquizael Costa (27-8-0) \u00b7 Lightweight \u00b7 W: Melquizael Costa"
-        },
-        "jim miller vs terrance mckinney": {
-          "kind": "prelims",
-          "line": "Jim Miller (39-20-0) vs Terrance McKinney (19-9-0) \u00b7 Lightweight \u00b7 W: Terrance McKinney"
-        },
-        "kevin holland vs uro\u0161 medi\u0107": {
-          "kind": "main",
-          "line": "Uro\u0161 Medi\u0107 (14-3-1) vs Kevin Holland (29-15-1) \u00b7 Welterweight"
-        }
-      },
-      "last_start": "2026-11-15T02:00:00+00:00",
-      "log": [
-        "Oct 25: Added Donte Johnson (9-0-0) vs Cesar Almeida (7-3-0) \u00b7 Middleweight (Early Prelims)",
-        "Oct 25: Added Jared Gordon (21-9-0) vs Melquizael Costa (26-8-0) \u00b7 Lightweight (Early Prelims)",
-        "Oct 25: Removed Donte Johnson (9-0-0) vs Baisangur Susurkaev (12-0-0) \u00b7 Middleweight",
-        "Oct 27: Added Evan Elder (10-2-0) vs Samuel Sanches (11-1-0) \u00b7 Lightweight (Early Prelims)",
-        "Oct 27: Moved to Prelims: Donte Johnson (9-0-0) vs Cesar Almeida (7-3-0) \u00b7 Middleweight",
-        "Nov 5: Removed Nazim Sadykhov (11-3-1) vs Jefferson Nascimento (13-1-0) \u00b7 Lightweight",
-        "Nov 10: Removed Adrian Ya\u00f1ez (18-6-1) vs Juan Diaz (16-1-1) \u00b7 Bantamweight",
-        "Nov 10: Added Juan Diaz (16-1-1) vs Alatengheili (18-10-2) \u00b7 Bantamweight (Early Prelims)"
-      ],
-      "starts": {
-        "early": "2026-11-14T22:00:00+00:00",
-        "main": "2026-11-15T02:00:00+00:00",
-        "prelims": "2026-11-15T00:00:00+00:00"
-      }
-    },
     "600061401": {
       "bouts": {
         "alex pereira vs sergei pavlovich": {
@@ -624,21 +552,6 @@
     }
   },
   "vevents": {
-    "ufc-600061400-early@ufc-calendar": {
-      "hash": "59e1951eca8d9065cfeddfc1ed7500c50cbf328e335fd07f5bd3e6e4fe17d343",
-      "modified": "20261213T055656Z",
-      "seq": 8
-    },
-    "ufc-600061400-main@ufc-calendar": {
-      "hash": "d7c499161ace5b1fbdefdf0af2b2572ecd657d4283d10f2cba79707adeee5808",
-      "modified": "20261115T062554Z",
-      "seq": 6
-    },
-    "ufc-600061400-prelims@ufc-calendar": {
-      "hash": "de473883b077d3ec9271919d27bd17da58b744b5bd6efab1a1a91731fea41a42",
-      "modified": "20261115T062554Z",
-      "seq": 7
-    },
     "ufc-600061401-early@ufc-calendar": {
       "hash": "6cd83bb72a7ce09527ee958ecc0ef11b4f7db31a5a4a42f43052f9c877f5e5f0",
       "modified": "20261213T055656Z",
