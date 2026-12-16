@@ -427,7 +427,7 @@
         },
         "gabriel bonfim vs sean brady": {
           "kind": "main",
-          "line": "Sean Brady (19-2-0) vs Gabriel Bonfim (20-1-0) \u00b7 Welterweight"
+          "line": "Gabriel Bonfim (20-1-0) vs Sean Brady (19-2-0) \u00b7 Welterweight"
         },
         "jamall emmers vs ramiro jimenez": {
           "kind": "prelims",
@@ -489,8 +489,12 @@
           "line": "Jovan Leka (14-2-0) vs Thomas Petersen (12-5-0) \u00b7 Heavyweight"
         },
         "manolo zecchini vs taner trembley": {
-          "kind": "main",
+          "kind": "prelims",
           "line": "Taner Trembley (7-1-0) vs Manolo Zecchini (11-5-0) \u00b7 Featherweight"
+        },
+        "manon fiorot vs wang cong": {
+          "kind": "main",
+          "line": "Manon Fiorot (13-3-0) vs Wang Cong (10-2-0) \u00b7 W Flyweight"
         },
         "ollie schmid vs sean king iii": {
           "kind": "main",
@@ -499,14 +503,14 @@
       },
       "last_start": "2027-02-14T01:00:00+00:00",
       "log": [
-        "Dec 10: Added Cezary Oleksiejczuk (17-3-0) vs Ryan Loder (8-3-0) \u00b7 Middleweight (Prelims)",
-        "Dec 10: Added Cody Garbrandt (15-8-0) vs Carlos Vera (12-4-0) \u00b7 Bantamweight (Main Card)",
         "Dec 10: Added Jovan Leka (14-2-0) vs Thomas Petersen (12-5-0) \u00b7 Heavyweight (Main Card)",
         "Dec 10: Added Taner Trembley (7-1-0) vs Manolo Zecchini (11-5-0) \u00b7 Featherweight (Main Card)",
         "Dec 10: Added Mitch Raposo (12-3-0) vs Alex Perez (26-11-0) \u00b7 Flyweight (Main Card)",
         "Dec 10: Added Sean King III (7-0-0) vs Ollie Schmid (5-3-0) \u00b7 Featherweight (Main Card)",
         "Dec 12: Prelims start moved to Sat Feb 13 2:00 PM PST",
-        "Dec 12: Main Card start moved to Sat Feb 13 5:00 PM PST"
+        "Dec 12: Main Card start moved to Sat Feb 13 5:00 PM PST",
+        "Dec 15: Moved to Prelims: Taner Trembley (7-1-0) vs Manolo Zecchini (11-5-0) \u00b7 Featherweight",
+        "Dec 15: Added Manon Fiorot (13-3-0) vs Wang Cong (10-2-0) \u00b7 W Flyweight (Main Card)"
       ],
       "starts": {
         "main": "2027-02-14T01:00:00+00:00",
@@ -515,6 +519,10 @@
     },
     "600062902": {
       "bouts": {
+        "charles jourdain vs rob font": {
+          "kind": "main",
+          "line": "Charles Jourdain (18-9-1) vs Rob Font (22-10-0) \u00b7 Bantamweight"
+        },
         "jorge masvidal vs mike perry": {
           "kind": "main",
           "line": "Jorge Masvidal (35-17-0) vs Mike Perry (15-8-0) \u00b7 Welterweight"
@@ -528,7 +536,8 @@
       "log": [
         "Nov 28: Card start moved to Sat Feb 20 2:00 PM PST",
         "Dec 12: Added Sean Strickland (31-7-0) vs Nassourdine Imavov (17-4-0) \u00b7 Middleweight (Main Card)",
-        "Dec 12: Added Jorge Masvidal (35-17-0) vs Mike Perry (15-8-0) \u00b7 Welterweight (Main Card)"
+        "Dec 12: Added Jorge Masvidal (35-17-0) vs Mike Perry (15-8-0) \u00b7 Welterweight (Main Card)",
+        "Dec 15: Added Charles Jourdain (18-9-1) vs Rob Font (22-10-0) \u00b7 Bantamweight (Main Card)"
       ],
       "starts": {
         "main": "2027-02-21T02:00:00+00:00"
@@ -618,9 +627,9 @@
       "seq": 11
     },
     "ufc-600062900-main@ufc-calendar": {
-      "hash": "8cf7975f2a6e7e34c9e6e9c93a0e225bb6a3db63a60777b2eefc6eec2b096c93",
-      "modified": "20261213T055656Z",
-      "seq": 4
+      "hash": "6d748830b1a7b31c09459557d020275742893d397baa0991cecaedca804f8aa5",
+      "modified": "20261216T055529Z",
+      "seq": 5
     },
     "ufc-600062900-prelims@ufc-calendar": {
       "hash": "5373571aa1a9fe63cdded16390484db711da4267acfb0f0f638addaa592bbcb3",
@@ -628,19 +637,19 @@
       "seq": 1
     },
     "ufc-600062901-main@ufc-calendar": {
-      "hash": "159a0a2fd60c0dc681831c1876f3bc0bce45ec4549281e9d0d3c61e2d4c372bb",
-      "modified": "20261213T055656Z",
-      "seq": 3
+      "hash": "ce09e7af75d87f5d57ce33f19a99663f0e5eeec58bcc3df5cd00b06b6bef0b55",
+      "modified": "20261216T055529Z",
+      "seq": 4
     },
     "ufc-600062901-prelims@ufc-calendar": {
-      "hash": "09fc211791e620c76a53ff8a6e4797139ac2e10bd6ecaf07e4f6773c401095d7",
-      "modified": "20261213T055656Z",
-      "seq": 1
+      "hash": "5e3b4dfeff7bdab56d30313422c23cdbb0509793241cf69a3b5f509d91070190",
+      "modified": "20261216T055529Z",
+      "seq": 2
     },
     "ufc-600062902-main@ufc-calendar": {
-      "hash": "98f99bf66870dc3112cb1fd94c0b20a2715e10f29a459a712b248db4cadfc79a",
-      "modified": "20261213T055656Z",
-      "seq": 0
+      "hash": "8ac1f2f672107696b82c49dfefdef5eaec0135d8c0d0a9303959d8311f4d39d5",
+      "modified": "20261216T055529Z",
+      "seq": 1
     },
     "ufc-600063620-card@ufc-calendar": {
       "hash": "8a85e2409f22ebb61c6e2df12ff66e96b3ea39db50a93a8d4d4628a2015e45a9",

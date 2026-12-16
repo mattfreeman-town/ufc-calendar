@@ -344,14 +344,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-600062900-main@ufc-calendar
-DTSTAMP:20261213T055656Z
-LAST-MODIFIED:20261213T055656Z
-SEQUENCE:4
+DTSTAMP:20261216T055529Z
+LAST-MODIFIED:20261216T055529Z
+SEQUENCE:5
 DTSTART:20270124T010000Z
 DTEND:20270124T040000Z
 SUMMARY:UFC Fight Night Main Card: Brady vs. Bonfim
-DESCRIPTION:Main Card starts Sat Jan 23 5:00 PM PST\nWatch: Paramount+\n\nS
- ean Brady (19-2-0) vs Gabriel Bonfim (20-1-0) · Welterweight\nPat Sabatin
+DESCRIPTION:Main Card starts Sat Jan 23 5:00 PM PST\nWatch: Paramount+\n\nG
+ abriel Bonfim (20-1-0) vs Sean Brady (19-2-0) · Welterweight\nPat Sabatin
  i (22-5-0) vs Vinicius Oliveira (24-4-0) · Featherweight\nNeil Magny (32-
  15-0) vs Daniil Donchenko (16-2-0) · Welterweight\nAzamat Bekoev (20-5-0)
   vs Eric McConico (11-5-1) · Middleweight\nYadier del Valle (11-1-0) vs E
@@ -504,25 +504,26 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-600062901-prelims@ufc-calendar
-DTSTAMP:20261213T055656Z
-LAST-MODIFIED:20261213T055656Z
-SEQUENCE:1
+DTSTAMP:20261216T055529Z
+LAST-MODIFIED:20261216T055529Z
+SEQUENCE:2
 DTSTART:20270213T220000Z
 DTEND:20270214T010000Z
 SUMMARY:UFC Fight Night Prelims: Pyfer vs. Nickal
 DESCRIPTION:Prelims starts Sat Feb 13 2:00 PM PST\nWatch: Paramount+\n\nCez
- ary Oleksiejczuk (17-3-0) vs Ryan Loder (8-3-0) · Middleweight\n\nUpdates
- :\nDec 10: Added Cezary Oleksiejczuk (17-3-0) vs Ryan Loder (8-3-0) · Mid
- dleweight (Prelims)\nDec 10: Added Cody Garbrandt (15-8-0) vs Carlos Vera 
- (12-4-0) · Bantamweight (Main Card)\nDec 10: Added Jovan Leka (14-2-0) vs
-  Thomas Petersen (12-5-0) · Heavyweight (Main Card)\nDec 10: Added Taner 
- Trembley (7-1-0) vs Manolo Zecchini (11-5-0) · Featherweight (Main Card)\
- nDec 10: Added Mitch Raposo (12-3-0) vs Alex Perez (26-11-0) · Flyweight 
- (Main Card)\nDec 10: Added Sean King III (7-0-0) vs Ollie Schmid (5-3-0) 
- · Featherweight (Main Card)\nDec 12: Prelims start moved to Sat Feb 13 2:
- 00 PM PST\nDec 12: Main Card start moved to Sat Feb 13 5:00 PM PST\n\nFull
-  card: https://www.espn.com/mma/fightcenter/_/id/600062901/league/ufc\nTim
- es and bouts can change\; this calendar refreshes every few hours.
+ ary Oleksiejczuk (17-3-0) vs Ryan Loder (8-3-0) · Middleweight\nTaner Tre
+ mbley (7-1-0) vs Manolo Zecchini (11-5-0) · Featherweight\n\nUpdates:\nDe
+ c 10: Added Jovan Leka (14-2-0) vs Thomas Petersen (12-5-0) · Heavyweight
+  (Main Card)\nDec 10: Added Taner Trembley (7-1-0) vs Manolo Zecchini (11-
+ 5-0) · Featherweight (Main Card)\nDec 10: Added Mitch Raposo (12-3-0) vs 
+ Alex Perez (26-11-0) · Flyweight (Main Card)\nDec 10: Added Sean King III
+  (7-0-0) vs Ollie Schmid (5-3-0) · Featherweight (Main Card)\nDec 12: Pre
+ lims start moved to Sat Feb 13 2:00 PM PST\nDec 12: Main Card start moved 
+ to Sat Feb 13 5:00 PM PST\nDec 15: Moved to Prelims: Taner Trembley (7-1-0
+ ) vs Manolo Zecchini (11-5-0) · Featherweight\nDec 15: Added Manon Fiorot
+  (13-3-0) vs Wang Cong (10-2-0) · W Flyweight (Main Card)\n\nFull card: h
+ ttps://www.espn.com/mma/fightcenter/_/id/600062901/league/ufc\nTimes and b
+ outs can change\; this calendar refreshes every few hours.
 LOCATION:Rocket Arena\, Cleveland\, OH
 URL:https://www.espn.com/mma/fightcenter/_/id/600062901/league/ufc
 CATEGORIES:UFC\,Prelims
@@ -531,30 +532,29 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-600062901-main@ufc-calendar
-DTSTAMP:20261213T055656Z
-LAST-MODIFIED:20261213T055656Z
-SEQUENCE:3
+DTSTAMP:20261216T055529Z
+LAST-MODIFIED:20261216T055529Z
+SEQUENCE:4
 DTSTART:20270214T010000Z
 DTEND:20270214T040000Z
 SUMMARY:UFC Fight Night Main Card: Pyfer vs. Nickal
 DESCRIPTION:Main Card starts Sat Feb 13 5:00 PM PST\nWatch: Paramount+\n\nJ
  oe Pyfer (16-3-0) vs Bo Nickal (9-1-0) · Middleweight\nCody Garbrandt (15
  -8-0) vs Carlos Vera (12-4-0) · Bantamweight\nJovan Leka (14-2-0) vs Thom
- as Petersen (12-5-0) · Heavyweight\nTaner Trembley (7-1-0) vs Manolo Zecc
- hini (11-5-0) · Featherweight\nMitch Raposo (12-3-0) vs Alex Perez (26-11
- -0) · Flyweight\nSean King III (7-0-0) vs Ollie Schmid (5-3-0) · Feather
- weight\n\nUpdates:\nDec 10: Added Cezary Oleksiejczuk (17-3-0) vs Ryan Lod
- er (8-3-0) · Middleweight (Prelims)\nDec 10: Added Cody Garbrandt (15-8-0
- ) vs Carlos Vera (12-4-0) · Bantamweight (Main Card)\nDec 10: Added Jovan
-  Leka (14-2-0) vs Thomas Petersen (12-5-0) · Heavyweight (Main Card)\nDec
-  10: Added Taner Trembley (7-1-0) vs Manolo Zecchini (11-5-0) · Featherwe
- ight (Main Card)\nDec 10: Added Mitch Raposo (12-3-0) vs Alex Perez (26-11
- -0) · Flyweight (Main Card)\nDec 10: Added Sean King III (7-0-0) vs Ollie
-  Schmid (5-3-0) · Featherweight (Main Card)\nDec 12: Prelims start moved 
- to Sat Feb 13 2:00 PM PST\nDec 12: Main Card start moved to Sat Feb 13 5:0
- 0 PM PST\n\nFull card: https://www.espn.com/mma/fightcenter/_/id/600062901
- /league/ufc\nTimes and bouts can change\; this calendar refreshes every fe
- w hours.
+ as Petersen (12-5-0) · Heavyweight\nManon Fiorot (13-3-0) vs Wang Cong (1
+ 0-2-0) · W Flyweight\nMitch Raposo (12-3-0) vs Alex Perez (26-11-0) · Fl
+ yweight\nSean King III (7-0-0) vs Ollie Schmid (5-3-0) · Featherweight\n\
+ nUpdates:\nDec 10: Added Jovan Leka (14-2-0) vs Thomas Petersen (12-5-0) 
+ · Heavyweight (Main Card)\nDec 10: Added Taner Trembley (7-1-0) vs Manolo
+  Zecchini (11-5-0) · Featherweight (Main Card)\nDec 10: Added Mitch Rapos
+ o (12-3-0) vs Alex Perez (26-11-0) · Flyweight (Main Card)\nDec 10: Added
+  Sean King III (7-0-0) vs Ollie Schmid (5-3-0) · Featherweight (Main Card
+ )\nDec 12: Prelims start moved to Sat Feb 13 2:00 PM PST\nDec 12: Main Car
+ d start moved to Sat Feb 13 5:00 PM PST\nDec 15: Moved to Prelims: Taner T
+ rembley (7-1-0) vs Manolo Zecchini (11-5-0) · Featherweight\nDec 15: Adde
+ d Manon Fiorot (13-3-0) vs Wang Cong (10-2-0) · W Flyweight (Main Card)\n
+ \nFull card: https://www.espn.com/mma/fightcenter/_/id/600062901/league/uf
+ c\nTimes and bouts can change\; this calendar refreshes every few hours.
 LOCATION:Rocket Arena\, Cleveland\, OH
 URL:https://www.espn.com/mma/fightcenter/_/id/600062901/league/ufc
 CATEGORIES:UFC\,Main Card
@@ -563,21 +563,23 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-600062902-main@ufc-calendar
-DTSTAMP:20261213T055656Z
-LAST-MODIFIED:20261213T055656Z
-SEQUENCE:0
+DTSTAMP:20261216T055529Z
+LAST-MODIFIED:20261216T055529Z
+SEQUENCE:1
 DTSTART:20270221T020000Z
 DTEND:20270221T050000Z
 SUMMARY:UFC 337 Main Card: Strickland vs. Imavov 2
 DESCRIPTION:Main Card starts Sat Feb 20 6:00 PM PST\nWatch: Paramount+\n\nS
  ean Strickland (31-7-0) vs Nassourdine Imavov (17-4-0) · Middleweight\nJo
- rge Masvidal (35-17-0) vs Mike Perry (15-8-0) · Welterweight\n\nUpdates:\
- nNov 28: Card start moved to Sat Feb 20 2:00 PM PST\nDec 12: Added Sean St
- rickland (31-7-0) vs Nassourdine Imavov (17-4-0) · Middleweight (Main Car
- d)\nDec 12: Added Jorge Masvidal (35-17-0) vs Mike Perry (15-8-0) · Welte
- rweight (Main Card)\n\nFull card: https://www.espn.com/mma/fightcenter/_/i
- d/600062902/league/ufc\nTimes and bouts can change\; this calendar refresh
- es every few hours.
+ rge Masvidal (35-17-0) vs Mike Perry (15-8-0) · Welterweight\nCharles Jou
+ rdain (18-9-1) vs Rob Font (22-10-0) · Bantamweight\n\nUpdates:\nNov 28: 
+ Card start moved to Sat Feb 20 2:00 PM PST\nDec 12: Added Sean Strickland 
+ (31-7-0) vs Nassourdine Imavov (17-4-0) · Middleweight (Main Card)\nDec 1
+ 2: Added Jorge Masvidal (35-17-0) vs Mike Perry (15-8-0) · Welterweight (
+ Main Card)\nDec 15: Added Charles Jourdain (18-9-1) vs Rob Font (22-10-0) 
+ · Bantamweight (Main Card)\n\nFull card: https://www.espn.com/mma/fightce
+ nter/_/id/600062902/league/ufc\nTimes and bouts can change\; this calendar
+  refreshes every few hours.
 LOCATION:Kia Center\, Orlando\, FL
 URL:https://www.espn.com/mma/fightcenter/_/id/600062902/league/ufc
 CATEGORIES:UFC\,Main Card
