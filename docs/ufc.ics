@@ -504,15 +504,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-600062901-prelims@ufc-calendar
-DTSTAMP:20261216T055529Z
-LAST-MODIFIED:20261216T055529Z
-SEQUENCE:2
+DTSTAMP:20261217T054825Z
+LAST-MODIFIED:20261217T054825Z
+SEQUENCE:3
 DTSTART:20270213T220000Z
 DTEND:20270214T010000Z
 SUMMARY:UFC Fight Night Prelims: Pyfer vs. Nickal
-DESCRIPTION:Prelims starts Sat Feb 13 2:00 PM PST\nWatch: Paramount+\n\nCez
- ary Oleksiejczuk (17-3-0) vs Ryan Loder (8-3-0) · Middleweight\nTaner Tre
- mbley (7-1-0) vs Manolo Zecchini (11-5-0) · Featherweight\n\nUpdates:\nDe
+DESCRIPTION:Prelims starts Sat Feb 13 2:00 PM PST\nWatch: Paramount+\n\nTan
+ er Trembley (7-1-0) vs Manolo Zecchini (11-5-0) · Featherweight\nCezary O
+ leksiejczuk (17-3-0) vs Ryan Loder (8-3-0) · Middleweight\n\nUpdates:\nDe
  c 10: Added Jovan Leka (14-2-0) vs Thomas Petersen (12-5-0) · Heavyweight
   (Main Card)\nDec 10: Added Taner Trembley (7-1-0) vs Manolo Zecchini (11-
  5-0) · Featherweight (Main Card)\nDec 10: Added Mitch Raposo (12-3-0) vs 
