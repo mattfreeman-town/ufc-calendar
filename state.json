@@ -608,6 +608,14 @@
       "starts": {
         "card": "2027-03-27T12:00:00+00:00"
       }
+    },
+    "600063764": {
+      "bouts": {},
+      "last_start": "2027-03-20T17:00:00+00:00",
+      "log": [],
+      "starts": {
+        "card": "2027-03-20T17:00:00+00:00"
+      }
     }
   },
   "vevents": {
@@ -719,6 +727,11 @@
     "ufc-600063640-card@ufc-calendar": {
       "hash": "f3a2035fe65acec9397c62445bdf7b25835e7764fb6a8c9353f558774403e9d9",
       "modified": "20261213T055656Z",
+      "seq": 0
+    },
+    "ufc-600063764-card@ufc-calendar": {
+      "hash": "ef57905024f90e0f1d335c4aeefb387c5c5c55f04bad89fe24f7b2e84c4fe4e5",
+      "modified": "20261218T174237Z",
       "seq": 0
     }
   }

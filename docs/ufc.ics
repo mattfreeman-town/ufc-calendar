@@ -675,6 +675,24 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ufc-600063764-card@ufc-calendar
+DTSTAMP:20261218T174237Z
+LAST-MODIFIED:20261218T174237Z
+SEQUENCE:0
+DTSTART:20270320T170000Z
+DTEND:20270320T210000Z
+SUMMARY:UFC Fight Night: London (card TBA)
+DESCRIPTION:Card starts Sat Mar 20 10:00 AM PDT\n\nFights not announced yet
+ . This entry fills in as bouts are booked.\n\nFull card: https://www.espn.
+ com/mma/fightcenter/_/id/600063764/league/ufc\nTimes and bouts can change\
+ ; this calendar refreshes every few hours.
+LOCATION:The O2\, London\, England
+URL:https://www.espn.com/mma/fightcenter/_/id/600063764/league/ufc
+CATEGORIES:UFC\,Card
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ufc-600063640-card@ufc-calendar
 DTSTAMP:20261213T055656Z
 LAST-MODIFIED:20261213T055656Z
