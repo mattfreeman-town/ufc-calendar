@@ -311,9 +311,9 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-600062900-prelims@ufc-calendar
-DTSTAMP:20261213T055656Z
-LAST-MODIFIED:20261213T055656Z
-SEQUENCE:1
+DTSTAMP:20261218T003152Z
+LAST-MODIFIED:20261218T003152Z
+SEQUENCE:2
 DTSTART:20270123T220000Z
 DTEND:20270124T010000Z
 SUMMARY:UFC Fight Night Prelims: Brady vs. Bonfim
@@ -323,19 +323,20 @@ DESCRIPTION:Prelims starts Sat Jan 23 2:00 PM PST\nWatch: Paramount+\n\nTre
  amiro Jimenez (11-0-0) · Featherweight\nAnna Melisano (6-2-0) vs Marina S
  pasić (7-2-0) · W Strawweight\nTy Miller (8-0-0) vs Christopher Alvidrez
   (7-1-0) · Welterweight\nSmilla Sundell (3-0-0) vs Melissa Mullins (7-3-0
- ) · W Bantamweight\n\nUpdates:\nNov 30: Added Jamall Emmers (23-8-0) vs R
- amiro Jimenez (11-0-0) · Featherweight (Prelims)\nNov 30: Added Anna Meli
- sano (6-2-0) vs Marina Spasić (7-2-0) · W Strawweight (Prelims)\nNov 30:
-  Added Ty Miller (8-0-0) vs Christopher Alvidrez (7-1-0) · Welterweight (
- Prelims)\nNov 30: Added Smilla Sundell (3-0-0) vs Melissa Mullins (7-3-0) 
- · W Bantamweight (Prelims)\nNov 30: Added Pat Sabatini (22-5-0) vs Vinici
- us Oliveira (24-4-0) · Featherweight (Main Card)\nNov 30: Added Neil Magn
- y (32-15-0) vs Daniil Donchenko (16-2-0) · Welterweight (Main Card)\nNov 
- 30: Added Azamat Bekoev (20-5-0) vs Eric McConico (11-5-1) · Middleweight
-  (Main Card)\nNov 30: Added Yadier del Valle (11-1-0) vs Ezra Elliott (8-0
- -0) · Featherweight (Main Card)\n\nFull card: https://www.espn.com/mma/fi
- ghtcenter/_/id/600062900/league/ufc\nTimes and bouts can change\; this cal
- endar refreshes every few hours.
+ ) · W Bantamweight\nDamian Piwowarczyk (12-4-0) vs Felipe Franco (11-3-0)
+  · Light Heavyweight\n\nUpdates:\nNov 30: Added Anna Melisano (6-2-0) vs 
+ Marina Spasić (7-2-0) · W Strawweight (Prelims)\nNov 30: Added Ty Miller
+  (8-0-0) vs Christopher Alvidrez (7-1-0) · Welterweight (Prelims)\nNov 30
+ : Added Smilla Sundell (3-0-0) vs Melissa Mullins (7-3-0) · W Bantamweigh
+ t (Prelims)\nNov 30: Added Pat Sabatini (22-5-0) vs Vinicius Oliveira (24-
+ 4-0) · Featherweight (Main Card)\nNov 30: Added Neil Magny (32-15-0) vs D
+ aniil Donchenko (16-2-0) · Welterweight (Main Card)\nNov 30: Added Azamat
+  Bekoev (20-5-0) vs Eric McConico (11-5-1) · Middleweight (Main Card)\nNo
+ v 30: Added Yadier del Valle (11-1-0) vs Ezra Elliott (8-0-0) · Featherwe
+ ight (Main Card)\nDec 17: Added Damian Piwowarczyk (12-4-0) vs Felipe Fran
+ co (11-3-0) · Light Heavyweight (Prelims)\n\nFull card: https://www.espn.
+ com/mma/fightcenter/_/id/600062900/league/ufc\nTimes and bouts can change\
+ ; this calendar refreshes every few hours.
 LOCATION:Meta APEX\, Las Vegas\, NV
 URL:https://www.espn.com/mma/fightcenter/_/id/600062900/league/ufc
 CATEGORIES:UFC\,Prelims
@@ -344,9 +345,9 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-600062900-main@ufc-calendar
-DTSTAMP:20261216T055529Z
-LAST-MODIFIED:20261216T055529Z
-SEQUENCE:5
+DTSTAMP:20261218T003152Z
+LAST-MODIFIED:20261218T003152Z
+SEQUENCE:6
 DTSTART:20270124T010000Z
 DTEND:20270124T040000Z
 SUMMARY:UFC Fight Night Main Card: Brady vs. Bonfim
@@ -355,19 +356,19 @@ DESCRIPTION:Main Card starts Sat Jan 23 5:00 PM PST\nWatch: Paramount+\n\nG
  i (22-5-0) vs Vinicius Oliveira (24-4-0) · Featherweight\nNeil Magny (32-
  15-0) vs Daniil Donchenko (16-2-0) · Welterweight\nAzamat Bekoev (20-5-0)
   vs Eric McConico (11-5-1) · Middleweight\nYadier del Valle (11-1-0) vs E
- zra Elliott (8-0-0) · Featherweight\n\nUpdates:\nNov 30: Added Jamall Emm
- ers (23-8-0) vs Ramiro Jimenez (11-0-0) · Featherweight (Prelims)\nNov 30
- : Added Anna Melisano (6-2-0) vs Marina Spasić (7-2-0) · W Strawweight (
- Prelims)\nNov 30: Added Ty Miller (8-0-0) vs Christopher Alvidrez (7-1-0) 
- · Welterweight (Prelims)\nNov 30: Added Smilla Sundell (3-0-0) vs Melissa
-  Mullins (7-3-0) · W Bantamweight (Prelims)\nNov 30: Added Pat Sabatini (
- 22-5-0) vs Vinicius Oliveira (24-4-0) · Featherweight (Main Card)\nNov 30
- : Added Neil Magny (32-15-0) vs Daniil Donchenko (16-2-0) · Welterweight 
- (Main Card)\nNov 30: Added Azamat Bekoev (20-5-0) vs Eric McConico (11-5-1
- ) · Middleweight (Main Card)\nNov 30: Added Yadier del Valle (11-1-0) vs 
- Ezra Elliott (8-0-0) · Featherweight (Main Card)\n\nFull card: https://ww
- w.espn.com/mma/fightcenter/_/id/600062900/league/ufc\nTimes and bouts can 
- change\; this calendar refreshes every few hours.
+ zra Elliott (8-0-0) · Featherweight\n\nUpdates:\nNov 30: Added Anna Melis
+ ano (6-2-0) vs Marina Spasić (7-2-0) · W Strawweight (Prelims)\nNov 30: 
+ Added Ty Miller (8-0-0) vs Christopher Alvidrez (7-1-0) · Welterweight (P
+ relims)\nNov 30: Added Smilla Sundell (3-0-0) vs Melissa Mullins (7-3-0) 
+ · W Bantamweight (Prelims)\nNov 30: Added Pat Sabatini (22-5-0) vs Vinici
+ us Oliveira (24-4-0) · Featherweight (Main Card)\nNov 30: Added Neil Magn
+ y (32-15-0) vs Daniil Donchenko (16-2-0) · Welterweight (Main Card)\nNov 
+ 30: Added Azamat Bekoev (20-5-0) vs Eric McConico (11-5-1) · Middleweight
+  (Main Card)\nNov 30: Added Yadier del Valle (11-1-0) vs Ezra Elliott (8-0
+ -0) · Featherweight (Main Card)\nDec 17: Added Damian Piwowarczyk (12-4-0
+ ) vs Felipe Franco (11-3-0) · Light Heavyweight (Prelims)\n\nFull card: h
+ ttps://www.espn.com/mma/fightcenter/_/id/600062900/league/ufc\nTimes and b
+ outs can change\; this calendar refreshes every few hours.
 LOCATION:Meta APEX\, Las Vegas\, NV
 URL:https://www.espn.com/mma/fightcenter/_/id/600062900/league/ufc
 CATEGORIES:UFC\,Main Card
@@ -439,9 +440,9 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-600062420-prelims@ufc-calendar
-DTSTAMP:20261208T181837Z
-LAST-MODIFIED:20261208T181837Z
-SEQUENCE:3
+DTSTAMP:20261218T003152Z
+LAST-MODIFIED:20261218T003152Z
+SEQUENCE:4
 DTSTART:20270206T190000Z
 DTEND:20270206T220000Z
 SUMMARY:UFC Fight Night Prelims: Salkilld vs. Saint Denis
@@ -450,19 +451,21 @@ DESCRIPTION:Prelims starts Sat Feb 6 11:00 AM PST\nWatch: Paramount+\n\nJin
  vs Bo Hyun Park (10-3-0) · W Strawweight\nJonathan Micallef (10-1-0) vs S
  am Patterson (15-3-1) · Welterweight\nNina Milošević (10-1-0) vs Josian
  e Nunes (10-4-0) · W Bantamweight\nModestas Bukauskas (21-7-0) vs Jimmy C
- rute (14-4-2) · Light Heavyweight\n\nUpdates:\nNov 3: Added Marwan Rahiki
-  (9-1-0) vs JooSang Yoo (9-2-0) · Featherweight (Main Card)\nNov 11: Adde
- d Jiniushiyue (13-4-0) vs Takaya Suzuki (8-1-0) · Flyweight (Prelims)\nNo
- v 11: Added Meng Bo (23-8-0) vs Bo Hyun Park (0-1-0) · W Strawweight (Pre
- lims)\nNov 11: Added George Mangos (7-1-0) vs Dagiisuren Chagnaadorj (11-2
- -0) · Featherweight (Main Card)\nNov 11: Added Rabindra Dhant (10-1-0) vs
-  Ryo Tajima (12-3-0) · Bantamweight (Main Card)\nNov 20: Added Jonathan M
- icallef (10-1-0) vs Sam Patterson (15-3-1) · Welterweight (Prelims)\nDec 
- 8: Added Nina Milošević (10-1-0) vs Josiane Nunes (10-4-0) · W Bantamwe
- ight (Prelims)\nDec 8: Added Modestas Bukauskas (21-7-0) vs Jimmy Crute (1
- 4-4-2) · Light Heavyweight (Prelims)\n\nFull card: https://www.espn.com/m
- ma/fightcenter/_/id/600062420/league/ufc\nTimes and bouts can change\; thi
- s calendar refreshes every few hours.
+ rute (14-4-2) · Light Heavyweight\nBen Johnston (5-2-0) vs Preston LaGran
+ ge (7-1-0) · Middleweight\nCam Rowston (15-4-0) vs Ismail Naurdiev (26-8-
+ 0) · Middleweight\n\nUpdates:\nNov 11: Added Meng Bo (23-8-0) vs Bo Hyun 
+ Park (0-1-0) · W Strawweight (Prelims)\nNov 11: Added George Mangos (7-1-
+ 0) vs Dagiisuren Chagnaadorj (11-2-0) · Featherweight (Main Card)\nNov 11
+ : Added Rabindra Dhant (10-1-0) vs Ryo Tajima (12-3-0) · Bantamweight (Ma
+ in Card)\nNov 20: Added Jonathan Micallef (10-1-0) vs Sam Patterson (15-3-
+ 1) · Welterweight (Prelims)\nDec 8: Added Nina Milošević (10-1-0) vs Jo
+ siane Nunes (10-4-0) · W Bantamweight (Prelims)\nDec 8: Added Modestas Bu
+ kauskas (21-7-0) vs Jimmy Crute (14-4-2) · Light Heavyweight (Prelims)\nD
+ ec 17: Added Ben Johnston (5-2-0) vs Preston LaGrange (7-1-0) · Middlewei
+ ght (Prelims)\nDec 17: Added Cam Rowston (15-4-0) vs Ismail Naurdiev (26-8
+ -0) · Middleweight (Prelims)\n\nFull card: https://www.espn.com/mma/fight
+ center/_/id/600062420/league/ufc\nTimes and bouts can change\; this calend
+ ar refreshes every few hours.
 LOCATION:Afterpay Arena\, Sydney\, NSW
 URL:https://www.espn.com/mma/fightcenter/_/id/600062420/league/ufc
 CATEGORIES:UFC\,Prelims
@@ -471,9 +474,9 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-600062420-main@ufc-calendar
-DTSTAMP:20261208T181837Z
-LAST-MODIFIED:20261208T181837Z
-SEQUENCE:6
+DTSTAMP:20261218T003152Z
+LAST-MODIFIED:20261218T003152Z
+SEQUENCE:7
 DTSTART:20270206T220000Z
 DTEND:20270207T010000Z
 SUMMARY:UFC Fight Night Main Card: Salkilld vs. Saint Denis
@@ -483,19 +486,19 @@ DESCRIPTION:Main Card starts Sat Feb 6 2:00 PM PST\nWatch: Paramount+\n\nQu
  rwan Rahiki (9-1-0) vs JooSang Yoo (9-2-0) · Featherweight\nKaan Ofli (15
  -4-1) vs Joanderson Brito (20-5-1) · Featherweight\nGeorge Mangos (7-1-0)
   vs Dagiisuren Chagnaadorj (11-2-0) · Featherweight\nRabindra Dhant (10-1
- -0) vs Ryo Tajima (12-3-0) · Bantamweight\n\nUpdates:\nNov 3: Added Marwa
- n Rahiki (9-1-0) vs JooSang Yoo (9-2-0) · Featherweight (Main Card)\nNov 
- 11: Added Jiniushiyue (13-4-0) vs Takaya Suzuki (8-1-0) · Flyweight (Prel
- ims)\nNov 11: Added Meng Bo (23-8-0) vs Bo Hyun Park (0-1-0) · W Strawwei
- ght (Prelims)\nNov 11: Added George Mangos (7-1-0) vs Dagiisuren Chagnaado
- rj (11-2-0) · Featherweight (Main Card)\nNov 11: Added Rabindra Dhant (10
- -1-0) vs Ryo Tajima (12-3-0) · Bantamweight (Main Card)\nNov 20: Added Jo
- nathan Micallef (10-1-0) vs Sam Patterson (15-3-1) · Welterweight (Prelim
- s)\nDec 8: Added Nina Milošević (10-1-0) vs Josiane Nunes (10-4-0) · W 
- Bantamweight (Prelims)\nDec 8: Added Modestas Bukauskas (21-7-0) vs Jimmy 
- Crute (14-4-2) · Light Heavyweight (Prelims)\n\nFull card: https://www.es
- pn.com/mma/fightcenter/_/id/600062420/league/ufc\nTimes and bouts can chan
- ge\; this calendar refreshes every few hours.
+ -0) vs Ryo Tajima (12-3-0) · Bantamweight\n\nUpdates:\nNov 11: Added Meng
+  Bo (23-8-0) vs Bo Hyun Park (0-1-0) · W Strawweight (Prelims)\nNov 11: A
+ dded George Mangos (7-1-0) vs Dagiisuren Chagnaadorj (11-2-0) · Featherwe
+ ight (Main Card)\nNov 11: Added Rabindra Dhant (10-1-0) vs Ryo Tajima (12-
+ 3-0) · Bantamweight (Main Card)\nNov 20: Added Jonathan Micallef (10-1-0)
+  vs Sam Patterson (15-3-1) · Welterweight (Prelims)\nDec 8: Added Nina Mi
+ lošević (10-1-0) vs Josiane Nunes (10-4-0) · W Bantamweight (Prelims)\n
+ Dec 8: Added Modestas Bukauskas (21-7-0) vs Jimmy Crute (14-4-2) · Light 
+ Heavyweight (Prelims)\nDec 17: Added Ben Johnston (5-2-0) vs Preston LaGra
+ nge (7-1-0) · Middleweight (Prelims)\nDec 17: Added Cam Rowston (15-4-0) 
+ vs Ismail Naurdiev (26-8-0) · Middleweight (Prelims)\n\nFull card: https:
+ //www.espn.com/mma/fightcenter/_/id/600062420/league/ufc\nTimes and bouts 
+ can change\; this calendar refreshes every few hours.
 LOCATION:Afterpay Arena\, Sydney\, NSW
 URL:https://www.espn.com/mma/fightcenter/_/id/600062420/league/ufc
 CATEGORIES:UFC\,Main Card
@@ -562,24 +565,91 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ufc-600062902-early@ufc-calendar
+DTSTAMP:20261218T003152Z
+LAST-MODIFIED:20261218T003152Z
+SEQUENCE:0
+DTSTART:20270220T220000Z
+DTEND:20270221T000000Z
+SUMMARY:UFC 337 Early Prelims: Strickland vs. Imavov 2
+DESCRIPTION:Early Prelims starts Sat Feb 20 2:00 PM PST\nWatch: Paramount+\
+ n\nBilly Quarantillo (18-8-0) vs Adam Livingston (8-1-0) · Lightweight\nM
+ ike Davis (12-4-0) vs Richie Miranda (13-2-0) · Lightweight\n\nUpdates:\n
+ Dec 17: Added Billy Quarantillo (18-8-0) vs Adam Livingston (8-1-0) · Lig
+ htweight (Early Prelims)\nDec 17: Added Mike Davis (12-4-0) vs Richie Mira
+ nda (13-2-0) · Lightweight (Early Prelims)\nDec 17: Added Maycee Barber (
+ 15-3-0) vs Carli Judice (7-2-0) · W Flyweight (Prelims)\nDec 17: Added Ry
+ an Gandra (11-1-0) vs Brunno Ferreira (15-5-0) · Middleweight (Prelims)\n
+ Dec 17: Added Jessica Andrade (26-15-0) vs Tina Black (16-4-0) · W Straww
+ eight (Prelims)\nDec 17: Added Luis Hernandez (9-0-0) vs Mickey Gall (7-8-
+ 0) · Middleweight (Prelims)\nDec 17: Added Caio Borralho (19-2-0) vs Greg
+ ory Rodrigues (20-6-0) · Middleweight (Main Card)\nDec 17: Added Anthony 
+ Wint (9-0-0) vs Allen Frye Jr. (7-1-0) · Heavyweight (Main Card)\n\nFull 
+ card: https://www.espn.com/mma/fightcenter/_/id/600062902/league/ufc\nTime
+ s and bouts can change\; this calendar refreshes every few hours.
+LOCATION:Kia Center\, Orlando\, FL
+URL:https://www.espn.com/mma/fightcenter/_/id/600062902/league/ufc
+CATEGORIES:UFC\,Early Prelims
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ufc-600062902-prelims@ufc-calendar
+DTSTAMP:20261218T003152Z
+LAST-MODIFIED:20261218T003152Z
+SEQUENCE:0
+DTSTART:20270221T000000Z
+DTEND:20270221T020000Z
+SUMMARY:UFC 337 Prelims: Strickland vs. Imavov 2
+DESCRIPTION:Prelims starts Sat Feb 20 4:00 PM PST\nWatch: Paramount+\n\nMay
+ cee Barber (15-3-0) vs Carli Judice (7-2-0) · W Flyweight\nRyan Gandra (1
+ 1-1-0) vs Brunno Ferreira (15-5-0) · Middleweight\nJessica Andrade (26-15
+ -0) vs Tina Black (16-4-0) · W Strawweight\nLuis Hernandez (9-0-0) vs Mic
+ key Gall (7-8-0) · Middleweight\n\nUpdates:\nDec 17: Added Billy Quaranti
+ llo (18-8-0) vs Adam Livingston (8-1-0) · Lightweight (Early Prelims)\nDe
+ c 17: Added Mike Davis (12-4-0) vs Richie Miranda (13-2-0) · Lightweight 
+ (Early Prelims)\nDec 17: Added Maycee Barber (15-3-0) vs Carli Judice (7-2
+ -0) · W Flyweight (Prelims)\nDec 17: Added Ryan Gandra (11-1-0) vs Brunno
+  Ferreira (15-5-0) · Middleweight (Prelims)\nDec 17: Added Jessica Andrad
+ e (26-15-0) vs Tina Black (16-4-0) · W Strawweight (Prelims)\nDec 17: Add
+ ed Luis Hernandez (9-0-0) vs Mickey Gall (7-8-0) · Middleweight (Prelims)
+ \nDec 17: Added Caio Borralho (19-2-0) vs Gregory Rodrigues (20-6-0) · Mi
+ ddleweight (Main Card)\nDec 17: Added Anthony Wint (9-0-0) vs Allen Frye J
+ r. (7-1-0) · Heavyweight (Main Card)\n\nFull card: https://www.espn.com/m
+ ma/fightcenter/_/id/600062902/league/ufc\nTimes and bouts can change\; thi
+ s calendar refreshes every few hours.
+LOCATION:Kia Center\, Orlando\, FL
+URL:https://www.espn.com/mma/fightcenter/_/id/600062902/league/ufc
+CATEGORIES:UFC\,Prelims
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ufc-600062902-main@ufc-calendar
-DTSTAMP:20261216T055529Z
-LAST-MODIFIED:20261216T055529Z
-SEQUENCE:1
+DTSTAMP:20261218T003152Z
+LAST-MODIFIED:20261218T003152Z
+SEQUENCE:2
 DTSTART:20270221T020000Z
 DTEND:20270221T050000Z
 SUMMARY:UFC 337 Main Card: Strickland vs. Imavov 2
 DESCRIPTION:Main Card starts Sat Feb 20 6:00 PM PST\nWatch: Paramount+\n\nS
  ean Strickland (31-7-0) vs Nassourdine Imavov (17-4-0) · Middleweight\nJo
  rge Masvidal (35-17-0) vs Mike Perry (15-8-0) · Welterweight\nCharles Jou
- rdain (18-9-1) vs Rob Font (22-10-0) · Bantamweight\n\nUpdates:\nNov 28: 
- Card start moved to Sat Feb 20 2:00 PM PST\nDec 12: Added Sean Strickland 
- (31-7-0) vs Nassourdine Imavov (17-4-0) · Middleweight (Main Card)\nDec 1
- 2: Added Jorge Masvidal (35-17-0) vs Mike Perry (15-8-0) · Welterweight (
- Main Card)\nDec 15: Added Charles Jourdain (18-9-1) vs Rob Font (22-10-0) 
- · Bantamweight (Main Card)\n\nFull card: https://www.espn.com/mma/fightce
- nter/_/id/600062902/league/ufc\nTimes and bouts can change\; this calendar
-  refreshes every few hours.
+ rdain (18-9-1) vs Rob Font (22-10-0) · Bantamweight\nCaio Borralho (19-2-
+ 0) vs Gregory Rodrigues (20-6-0) · Middleweight\nAnthony Wint (9-0-0) vs 
+ Allen Frye Jr. (7-1-0) · Heavyweight\n\nUpdates:\nDec 17: Added Billy Qua
+ rantillo (18-8-0) vs Adam Livingston (8-1-0) · Lightweight (Early Prelims
+ )\nDec 17: Added Mike Davis (12-4-0) vs Richie Miranda (13-2-0) · Lightwe
+ ight (Early Prelims)\nDec 17: Added Maycee Barber (15-3-0) vs Carli Judice
+  (7-2-0) · W Flyweight (Prelims)\nDec 17: Added Ryan Gandra (11-1-0) vs B
+ runno Ferreira (15-5-0) · Middleweight (Prelims)\nDec 17: Added Jessica A
+ ndrade (26-15-0) vs Tina Black (16-4-0) · W Strawweight (Prelims)\nDec 17
+ : Added Luis Hernandez (9-0-0) vs Mickey Gall (7-8-0) · Middleweight (Pre
+ lims)\nDec 17: Added Caio Borralho (19-2-0) vs Gregory Rodrigues (20-6-0) 
+ · Middleweight (Main Card)\nDec 17: Added Anthony Wint (9-0-0) vs Allen F
+ rye Jr. (7-1-0) · Heavyweight (Main Card)\n\nFull card: https://www.espn.
+ com/mma/fightcenter/_/id/600062902/league/ufc\nTimes and bouts can change\
+ ; this calendar refreshes every few hours.
 LOCATION:Kia Center\, Orlando\, FL
 URL:https://www.espn.com/mma/fightcenter/_/id/600062902/league/ufc
 CATEGORIES:UFC\,Main Card

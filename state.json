@@ -196,6 +196,10 @@
     },
     "600062420": {
       "bouts": {
+        "ben johnston vs preston lagrange": {
+          "kind": "prelims",
+          "line": "Ben Johnston (5-2-0) vs Preston LaGrange (7-1-0) \u00b7 Middleweight"
+        },
         "beno\u00eet saint denis vs quillan salkilld": {
           "kind": "main",
           "line": "Quillan Salkilld (13-1-0) vs Beno\u00eet Saint Denis (17-4-0) \u00b7 Lightweight"
@@ -207,6 +211,10 @@
         "bogdan guskov vs robert whittaker": {
           "kind": "main",
           "line": "Bogdan Guskov (18-4-1) vs Robert Whittaker (28-9-0) \u00b7 Light Heavyweight"
+        },
+        "cam rowston vs ismail naurdiev": {
+          "kind": "prelims",
+          "line": "Cam Rowston (15-4-0) vs Ismail Naurdiev (26-8-0) \u00b7 Middleweight"
         },
         "dagiisuren chagnaadorj vs george mangos": {
           "kind": "main",
@@ -243,14 +251,14 @@
       },
       "last_start": "2027-02-06T22:00:00+00:00",
       "log": [
-        "Nov 3: Added Marwan Rahiki (9-1-0) vs JooSang Yoo (9-2-0) \u00b7 Featherweight (Main Card)",
-        "Nov 11: Added Jiniushiyue (13-4-0) vs Takaya Suzuki (8-1-0) \u00b7 Flyweight (Prelims)",
         "Nov 11: Added Meng Bo (23-8-0) vs Bo Hyun Park (0-1-0) \u00b7 W Strawweight (Prelims)",
         "Nov 11: Added George Mangos (7-1-0) vs Dagiisuren Chagnaadorj (11-2-0) \u00b7 Featherweight (Main Card)",
         "Nov 11: Added Rabindra Dhant (10-1-0) vs Ryo Tajima (12-3-0) \u00b7 Bantamweight (Main Card)",
         "Nov 20: Added Jonathan Micallef (10-1-0) vs Sam Patterson (15-3-1) \u00b7 Welterweight (Prelims)",
         "Dec 8: Added Nina Milo\u0161evi\u0107 (10-1-0) vs Josiane Nunes (10-4-0) \u00b7 W Bantamweight (Prelims)",
-        "Dec 8: Added Modestas Bukauskas (21-7-0) vs Jimmy Crute (14-4-2) \u00b7 Light Heavyweight (Prelims)"
+        "Dec 8: Added Modestas Bukauskas (21-7-0) vs Jimmy Crute (14-4-2) \u00b7 Light Heavyweight (Prelims)",
+        "Dec 17: Added Ben Johnston (5-2-0) vs Preston LaGrange (7-1-0) \u00b7 Middleweight (Prelims)",
+        "Dec 17: Added Cam Rowston (15-4-0) vs Ismail Naurdiev (26-8-0) \u00b7 Middleweight (Prelims)"
       ],
       "starts": {
         "main": "2027-02-06T22:00:00+00:00",
@@ -417,6 +425,10 @@
           "kind": "prelims",
           "line": "Ty Miller (8-0-0) vs Christopher Alvidrez (7-1-0) \u00b7 Welterweight"
         },
+        "damian piwowarczyk vs felipe franco": {
+          "kind": "prelims",
+          "line": "Damian Piwowarczyk (12-4-0) vs Felipe Franco (11-3-0) \u00b7 Light Heavyweight"
+        },
         "daniil donchenko vs neil magny": {
           "kind": "main",
           "line": "Neil Magny (32-15-0) vs Daniil Donchenko (16-2-0) \u00b7 Welterweight"
@@ -452,14 +464,14 @@
       },
       "last_start": "2027-01-24T01:00:00+00:00",
       "log": [
-        "Nov 30: Added Jamall Emmers (23-8-0) vs Ramiro Jimenez (11-0-0) \u00b7 Featherweight (Prelims)",
         "Nov 30: Added Anna Melisano (6-2-0) vs Marina Spasi\u0107 (7-2-0) \u00b7 W Strawweight (Prelims)",
         "Nov 30: Added Ty Miller (8-0-0) vs Christopher Alvidrez (7-1-0) \u00b7 Welterweight (Prelims)",
         "Nov 30: Added Smilla Sundell (3-0-0) vs Melissa Mullins (7-3-0) \u00b7 W Bantamweight (Prelims)",
         "Nov 30: Added Pat Sabatini (22-5-0) vs Vinicius Oliveira (24-4-0) \u00b7 Featherweight (Main Card)",
         "Nov 30: Added Neil Magny (32-15-0) vs Daniil Donchenko (16-2-0) \u00b7 Welterweight (Main Card)",
         "Nov 30: Added Azamat Bekoev (20-5-0) vs Eric McConico (11-5-1) \u00b7 Middleweight (Main Card)",
-        "Nov 30: Added Yadier del Valle (11-1-0) vs Ezra Elliott (8-0-0) \u00b7 Featherweight (Main Card)"
+        "Nov 30: Added Yadier del Valle (11-1-0) vs Ezra Elliott (8-0-0) \u00b7 Featherweight (Main Card)",
+        "Dec 17: Added Damian Piwowarczyk (12-4-0) vs Felipe Franco (11-3-0) \u00b7 Light Heavyweight (Prelims)"
       ],
       "starts": {
         "main": "2027-01-24T01:00:00+00:00",
@@ -519,13 +531,45 @@
     },
     "600062902": {
       "bouts": {
+        "adam livingston vs billy quarantillo": {
+          "kind": "early",
+          "line": "Billy Quarantillo (18-8-0) vs Adam Livingston (8-1-0) \u00b7 Lightweight"
+        },
+        "allen frye jr. vs anthony wint": {
+          "kind": "main",
+          "line": "Anthony Wint (9-0-0) vs Allen Frye Jr. (7-1-0) \u00b7 Heavyweight"
+        },
+        "brunno ferreira vs ryan gandra": {
+          "kind": "prelims",
+          "line": "Ryan Gandra (11-1-0) vs Brunno Ferreira (15-5-0) \u00b7 Middleweight"
+        },
+        "caio borralho vs gregory rodrigues": {
+          "kind": "main",
+          "line": "Caio Borralho (19-2-0) vs Gregory Rodrigues (20-6-0) \u00b7 Middleweight"
+        },
+        "carli judice vs maycee barber": {
+          "kind": "prelims",
+          "line": "Maycee Barber (15-3-0) vs Carli Judice (7-2-0) \u00b7 W Flyweight"
+        },
         "charles jourdain vs rob font": {
           "kind": "main",
           "line": "Charles Jourdain (18-9-1) vs Rob Font (22-10-0) \u00b7 Bantamweight"
         },
+        "jessica andrade vs tina black": {
+          "kind": "prelims",
+          "line": "Jessica Andrade (26-15-0) vs Tina Black (16-4-0) \u00b7 W Strawweight"
+        },
         "jorge masvidal vs mike perry": {
           "kind": "main",
           "line": "Jorge Masvidal (35-17-0) vs Mike Perry (15-8-0) \u00b7 Welterweight"
+        },
+        "luis hernandez vs mickey gall": {
+          "kind": "prelims",
+          "line": "Luis Hernandez (9-0-0) vs Mickey Gall (7-8-0) \u00b7 Middleweight"
+        },
+        "mike davis vs richie miranda": {
+          "kind": "early",
+          "line": "Mike Davis (12-4-0) vs Richie Miranda (13-2-0) \u00b7 Lightweight"
         },
         "nassourdine imavov vs sean strickland": {
           "kind": "main",
@@ -534,13 +578,19 @@
       },
       "last_start": "2027-02-21T02:00:00+00:00",
       "log": [
-        "Nov 28: Card start moved to Sat Feb 20 2:00 PM PST",
-        "Dec 12: Added Sean Strickland (31-7-0) vs Nassourdine Imavov (17-4-0) \u00b7 Middleweight (Main Card)",
-        "Dec 12: Added Jorge Masvidal (35-17-0) vs Mike Perry (15-8-0) \u00b7 Welterweight (Main Card)",
-        "Dec 15: Added Charles Jourdain (18-9-1) vs Rob Font (22-10-0) \u00b7 Bantamweight (Main Card)"
+        "Dec 17: Added Billy Quarantillo (18-8-0) vs Adam Livingston (8-1-0) \u00b7 Lightweight (Early Prelims)",
+        "Dec 17: Added Mike Davis (12-4-0) vs Richie Miranda (13-2-0) \u00b7 Lightweight (Early Prelims)",
+        "Dec 17: Added Maycee Barber (15-3-0) vs Carli Judice (7-2-0) \u00b7 W Flyweight (Prelims)",
+        "Dec 17: Added Ryan Gandra (11-1-0) vs Brunno Ferreira (15-5-0) \u00b7 Middleweight (Prelims)",
+        "Dec 17: Added Jessica Andrade (26-15-0) vs Tina Black (16-4-0) \u00b7 W Strawweight (Prelims)",
+        "Dec 17: Added Luis Hernandez (9-0-0) vs Mickey Gall (7-8-0) \u00b7 Middleweight (Prelims)",
+        "Dec 17: Added Caio Borralho (19-2-0) vs Gregory Rodrigues (20-6-0) \u00b7 Middleweight (Main Card)",
+        "Dec 17: Added Anthony Wint (9-0-0) vs Allen Frye Jr. (7-1-0) \u00b7 Heavyweight (Main Card)"
       ],
       "starts": {
-        "main": "2027-02-21T02:00:00+00:00"
+        "early": "2027-02-20T22:00:00+00:00",
+        "main": "2027-02-21T02:00:00+00:00",
+        "prelims": "2027-02-21T00:00:00+00:00"
       }
     },
     "600063620": {
@@ -597,14 +647,14 @@
       "seq": 5
     },
     "ufc-600062420-main@ufc-calendar": {
-      "hash": "345bf4d0ddea0161b4148609af3507e578834a47d696e701272860635d853c88",
-      "modified": "20261208T181837Z",
-      "seq": 6
+      "hash": "e46fd91c9d9aefa4f7e1f8aa7ad5b93feb72b3d08ccb67a2f411681fe122f7d3",
+      "modified": "20261218T003152Z",
+      "seq": 7
     },
     "ufc-600062420-prelims@ufc-calendar": {
-      "hash": "ecc505ab4170b65164817c9a97711f4b05df45ae49feed33a4dc47fcd0dfa9b9",
-      "modified": "20261208T181837Z",
-      "seq": 3
+      "hash": "f1642fc4c483b7e71a7aca95661955c367d40fcb7b3c6529beab0aac0bbed4b1",
+      "modified": "20261218T003152Z",
+      "seq": 4
     },
     "ufc-600062421-main@ufc-calendar": {
       "hash": "ad9de8104da255dc9eeed4e5a606b2abc14d0ce20550d73a8e3abd7e1867fd82",
@@ -627,14 +677,14 @@
       "seq": 11
     },
     "ufc-600062900-main@ufc-calendar": {
-      "hash": "6d748830b1a7b31c09459557d020275742893d397baa0991cecaedca804f8aa5",
-      "modified": "20261216T055529Z",
-      "seq": 5
+      "hash": "6583bf05b3578bfc1df964f9fa08f6d33bd0bc493e1fdc6808bdb3d0838a12d4",
+      "modified": "20261218T003152Z",
+      "seq": 6
     },
     "ufc-600062900-prelims@ufc-calendar": {
-      "hash": "5373571aa1a9fe63cdded16390484db711da4267acfb0f0f638addaa592bbcb3",
-      "modified": "20261213T055656Z",
-      "seq": 1
+      "hash": "8cc39eecdf141e7c2f494f306059f7547973df9a56d3eeacdc0218dc07c7010e",
+      "modified": "20261218T003152Z",
+      "seq": 2
     },
     "ufc-600062901-main@ufc-calendar": {
       "hash": "ce09e7af75d87f5d57ce33f19a99663f0e5eeec58bcc3df5cd00b06b6bef0b55",
@@ -646,10 +696,20 @@
       "modified": "20261217T054825Z",
       "seq": 3
     },
+    "ufc-600062902-early@ufc-calendar": {
+      "hash": "2d43783e8392bc3d2086438be424bc9ad0c4d133d3feb3c97b76fa302149492f",
+      "modified": "20261218T003152Z",
+      "seq": 0
+    },
     "ufc-600062902-main@ufc-calendar": {
-      "hash": "8ac1f2f672107696b82c49dfefdef5eaec0135d8c0d0a9303959d8311f4d39d5",
-      "modified": "20261216T055529Z",
-      "seq": 1
+      "hash": "aa3a7fdc41cd41987a0cc7aadb2b76d647192a740ec61d340c36d71fcb928941",
+      "modified": "20261218T003152Z",
+      "seq": 2
+    },
+    "ufc-600062902-prelims@ufc-calendar": {
+      "hash": "dd7fb716afb871222bbb6ad23b4543576467d6b367c86227094084479790a25b",
+      "modified": "20261218T003152Z",
+      "seq": 0
     },
     "ufc-600063620-card@ufc-calendar": {
       "hash": "8a85e2409f22ebb61c6e2df12ff66e96b3ea39db50a93a8d4d4628a2015e45a9",
