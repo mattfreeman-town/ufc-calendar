@@ -508,6 +508,10 @@
           "kind": "main",
           "line": "Manon Fiorot (13-3-0) vs Wang Cong (10-2-0) \u00b7 W Flyweight"
         },
+        "michal oleksiejczuk vs vicente luque": {
+          "kind": "prelims",
+          "line": "Michal Oleksiejczuk (22-10-0) vs Vicente Luque (24-13-1) \u00b7 Middleweight"
+        },
         "ollie schmid vs sean king iii": {
           "kind": "main",
           "line": "Sean King III (7-0-0) vs Ollie Schmid (5-3-0) \u00b7 Featherweight"
@@ -515,14 +519,14 @@
       },
       "last_start": "2027-02-14T01:00:00+00:00",
       "log": [
-        "Dec 10: Added Jovan Leka (14-2-0) vs Thomas Petersen (12-5-0) \u00b7 Heavyweight (Main Card)",
         "Dec 10: Added Taner Trembley (7-1-0) vs Manolo Zecchini (11-5-0) \u00b7 Featherweight (Main Card)",
         "Dec 10: Added Mitch Raposo (12-3-0) vs Alex Perez (26-11-0) \u00b7 Flyweight (Main Card)",
         "Dec 10: Added Sean King III (7-0-0) vs Ollie Schmid (5-3-0) \u00b7 Featherweight (Main Card)",
         "Dec 12: Prelims start moved to Sat Feb 13 2:00 PM PST",
         "Dec 12: Main Card start moved to Sat Feb 13 5:00 PM PST",
         "Dec 15: Moved to Prelims: Taner Trembley (7-1-0) vs Manolo Zecchini (11-5-0) \u00b7 Featherweight",
-        "Dec 15: Added Manon Fiorot (13-3-0) vs Wang Cong (10-2-0) \u00b7 W Flyweight (Main Card)"
+        "Dec 15: Added Manon Fiorot (13-3-0) vs Wang Cong (10-2-0) \u00b7 W Flyweight (Main Card)",
+        "Dec 19: Added Michal Oleksiejczuk (22-10-0) vs Vicente Luque (24-13-1) \u00b7 Middleweight (Prelims)"
       ],
       "starts": {
         "main": "2027-02-14T01:00:00+00:00",
@@ -695,14 +699,14 @@
       "seq": 2
     },
     "ufc-600062901-main@ufc-calendar": {
-      "hash": "ce09e7af75d87f5d57ce33f19a99663f0e5eeec58bcc3df5cd00b06b6bef0b55",
-      "modified": "20261216T055529Z",
-      "seq": 4
+      "hash": "500d8bf4f23b3a88cb004f102cc97cd633d4299e8a69db873cefead4bbb9571e",
+      "modified": "20261219T211437Z",
+      "seq": 5
     },
     "ufc-600062901-prelims@ufc-calendar": {
-      "hash": "b17059b01f7d5e3937cab3553fbddfd044efb4dbc58daa7a9dee06acbb8eb50a",
-      "modified": "20261217T054825Z",
-      "seq": 3
+      "hash": "e41af9a5b9e9a08b82e4a28192cc17b9dc9ab1623b13406e4fe7557534a2db4e",
+      "modified": "20261219T211437Z",
+      "seq": 4
     },
     "ufc-600062902-early@ufc-calendar": {
       "hash": "2d43783e8392bc3d2086438be424bc9ad0c4d133d3feb3c97b76fa302149492f",
