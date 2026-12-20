@@ -565,7 +565,7 @@
         },
         "jorge masvidal vs mike perry": {
           "kind": "main",
-          "line": "Jorge Masvidal (35-17-0) vs Mike Perry (15-8-0) \u00b7 Welterweight"
+          "line": "Jorge Masvidal (35-17-0) vs Mike Perry (15-9-0) \u00b7 Welterweight"
         },
         "luis hernandez vs mickey gall": {
           "kind": "prelims",
@@ -714,9 +714,9 @@
       "seq": 0
     },
     "ufc-600062902-main@ufc-calendar": {
-      "hash": "aa3a7fdc41cd41987a0cc7aadb2b76d647192a740ec61d340c36d71fcb928941",
-      "modified": "20261218T003152Z",
-      "seq": 2
+      "hash": "67cda4640388f7de34e99411ca3482fde6ef62bec6bc03918579e6b5a481774f",
+      "modified": "20261220T045551Z",
+      "seq": 3
     },
     "ufc-600062902-prelims@ufc-calendar": {
       "hash": "dd7fb716afb871222bbb6ad23b4543576467d6b367c86227094084479790a25b",
