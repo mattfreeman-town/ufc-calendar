@@ -9,46 +9,10 @@ X-WR-CALDESC:UFC events and Dana White's Contender Series\, split by card s
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:ufc-600061665-prelims@ufc-calendar
-DTSTAMP:20261121T191221Z
-LAST-MODIFIED:20261121T191221Z
-SEQUENCE:11
-DTSTART:20261121T150000Z
-DTEND:20261121T180000Z
-SUMMARY:UFC Fight Night Prelims: Procházka vs. Stirling
-DESCRIPTION:Prelims starts Sat Nov 21 7:00 AM PST\nWatch: Paramount+\n\nAle
- ksandre Topuria (7-2-0) vs Santiago Luna (9-1-0) · Bantamweight · W: San
- tiago Luna\nShamil Gaziev (15-4-0) vs Tallison Teixeira (10-2-0) · Heavyw
- eight · W: Tallison Teixeira\nAmir Albazi (18-3-0) vs Alessandro Costa (1
- 7-6-0) · Flyweight · W: Amir Albazi\nJake Matthews (23-9-0) vs Tahir Abd
- ullayev (21-3-0) · Welterweight · W: Tahir Abdullayev\nNikolas Motta (15
- -7-0) vs Dom Mar Fan (10-3-0) · Lightweight · W: Dom Mar Fan\nDiyar Nurg
- ozhay (13-2-0) vs Alik Lorenz (8-3-0) · Light Heavyweight · W: Diyar Nur
- gozhay\nShoaib Yousaf (14-4-0) vs John Mitchell (12-3-0) · Lightweight ·
-  W: John Mitchell\n\nUpdates:\nNov 8: Moved to Prelims: Aleksandre Topuria
-  (7-1-0) vs Santiago Luna (8-1-0) · Bantamweight\nNov 9: Moved to Main Ca
- rd: Aleksandre Topuria (7-1-0) vs Santiago Luna (8-1-0) · Bantamweight\nN
- ov 14: Added Nikolas Motta (15-6-0) vs Dom Mar Fan (9-3-0) · Lightweight 
- (Prelims)\nNov 14: Added Diyar Nurgozhay (12-2-0) vs Alik Lorenz (8-2-0) 
- · Light Heavyweight (Prelims)\nNov 16: Moved to Prelims: Aleksandre Topur
- ia (7-1-0) vs Santiago Luna (8-1-0) · Bantamweight\nNov 17: Moved to Main
-  Card: Aleksandre Topuria (7-1-0) vs Santiago Luna (8-1-0) · Bantamweight
- \nNov 18: Moved to Prelims: Aleksandre Topuria (7-1-0) vs Santiago Luna (8
- -1-0) · Bantamweight\nNov 19: Added Shoaib Yousaf (10-3-0) vs John Mitche
- ll (11-3-0) · Lightweight (Prelims)\n\nFull card: https://www.espn.com/mm
- a/fightcenter/_/id/600061665/league/ufc\nTimes and bouts can change\; this
-  calendar refreshes every few hours.
-LOCATION:ABHA Arena\, Doha\, Qatar
-URL:https://www.espn.com/mma/fightcenter/_/id/600061665/league/ufc
-CATEGORIES:UFC\,Prelims
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ufc-600061665-main@ufc-calendar
-DTSTAMP:20261122T011653Z
-LAST-MODIFIED:20261122T011653Z
-SEQUENCE:11
+DTSTAMP:20261221T151104Z
+LAST-MODIFIED:20261221T151104Z
+SEQUENCE:12
 DTSTART:20261121T180000Z
 DTEND:20261121T210000Z
 SUMMARY:UFC Fight Night Main Card: Procházka vs. Stirling
@@ -59,19 +23,20 @@ DESCRIPTION:Main Card starts Sat Nov 21 10:00 AM PST\nWatch: Paramount+\n\n
  Ortega (16-6-0) · Lightweight · W: Dan Hooker\nKyoji Horiguchi (37-6-0) 
  vs Asu Almabayev (24-4-0) · Flyweight · W: Kyoji Horiguchi\nJared Cannon
  ier (18-11-0) vs Ikram Aliskerov (19-2-0) · Middleweight · W: Ikram Alis
- kerov\n\nUpdates:\nNov 8: Moved to Prelims: Aleksandre Topuria (7-1-0) vs 
- Santiago Luna (8-1-0) · Bantamweight\nNov 9: Moved to Main Card: Aleksand
- re Topuria (7-1-0) vs Santiago Luna (8-1-0) · Bantamweight\nNov 14: Added
-  Nikolas Motta (15-6-0) vs Dom Mar Fan (9-3-0) · Lightweight (Prelims)\nN
- ov 14: Added Diyar Nurgozhay (12-2-0) vs Alik Lorenz (8-2-0) · Light Heav
- yweight (Prelims)\nNov 16: Moved to Prelims: Aleksandre Topuria (7-1-0) vs
-  Santiago Luna (8-1-0) · Bantamweight\nNov 17: Moved to Main Card: Aleksa
- ndre Topuria (7-1-0) vs Santiago Luna (8-1-0) · Bantamweight\nNov 18: Mov
- ed to Prelims: Aleksandre Topuria (7-1-0) vs Santiago Luna (8-1-0) · Bant
- amweight\nNov 19: Added Shoaib Yousaf (10-3-0) vs John Mitchell (11-3-0) 
- · Lightweight (Prelims)\n\nFull card: https://www.espn.com/mma/fightcente
- r/_/id/600061665/league/ufc\nTimes and bouts can change\; this calendar re
- freshes every few hours.
+ kerov\n\nUpdates:\nNov 19: Added Shoaib Yousaf (10-3-0) vs John Mitchell (
+ 11-3-0) · Lightweight (Prelims)\nDec 21: Removed Aleksandre Topuria (7-2-
+ 0) vs Santiago Luna (9-1-0) · Bantamweight · W: Santiago Luna\nDec 21: R
+ emoved Amir Albazi (18-3-0) vs Alessandro Costa (17-6-0) · Flyweight · W
+ : Amir Albazi\nDec 21: Removed Diyar Nurgozhay (13-2-0) vs Alik Lorenz (8-
+ 3-0) · Light Heavyweight · W: Diyar Nurgozhay\nDec 21: Removed Nikolas M
+ otta (15-7-0) vs Dom Mar Fan (10-3-0) · Lightweight · W: Dom Mar Fan\nDe
+ c 21: Removed Jake Matthews (23-9-0) vs Tahir Abdullayev (21-3-0) · Welte
+ rweight · W: Tahir Abdullayev\nDec 21: Removed Shoaib Yousaf (14-4-0) vs 
+ John Mitchell (12-3-0) · Lightweight · W: John Mitchell\nDec 21: Removed
+  Shamil Gaziev (15-4-0) vs Tallison Teixeira (10-2-0) · Heavyweight · W:
+  Tallison Teixeira\n\nFull card: https://www.espn.com/mma/fightcenter/_/id
+ /600061665/league/ufc\nTimes and bouts can change\; this calendar refreshe
+ s every few hours.
 LOCATION:ABHA Arena\, Doha\, Qatar
 URL:https://www.espn.com/mma/fightcenter/_/id/600061665/league/ufc
 CATEGORIES:UFC\,Main Card
