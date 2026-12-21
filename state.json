@@ -72,44 +72,6 @@
         "prelims": "2026-12-13T00:00:00+00:00"
       }
     },
-    "600061665": {
-      "bouts": {
-        "aljamain sterling vs kevin vallejos": {
-          "kind": "main",
-          "line": "Aljamain Sterling (26-6-0) vs Kevin Vallejos (19-1-0) \u00b7 Featherweight \u00b7 W: Kevin Vallejos"
-        },
-        "asu almabayev vs kyoji horiguchi": {
-          "kind": "main",
-          "line": "Kyoji Horiguchi (37-6-0) vs Asu Almabayev (24-4-0) \u00b7 Flyweight \u00b7 W: Kyoji Horiguchi"
-        },
-        "brian ortega vs dan hooker": {
-          "kind": "main",
-          "line": "Dan Hooker (25-15-0) vs Brian Ortega (16-6-0) \u00b7 Lightweight \u00b7 W: Dan Hooker"
-        },
-        "ikram aliskerov vs jared cannonier": {
-          "kind": "main",
-          "line": "Jared Cannonier (18-11-0) vs Ikram Aliskerov (19-2-0) \u00b7 Middleweight \u00b7 W: Ikram Aliskerov"
-        },
-        "ji\u0159\u00ed proch\u00e1zka vs navajo stirling": {
-          "kind": "main",
-          "line": "Ji\u0159\u00ed Proch\u00e1zka (32-7-1) vs Navajo Stirling (12-0-0) \u00b7 Light Heavyweight \u00b7 W: Navajo Stirling"
-        }
-      },
-      "last_start": "2026-11-21T18:00:00+00:00",
-      "log": [
-        "Nov 19: Added Shoaib Yousaf (10-3-0) vs John Mitchell (11-3-0) \u00b7 Lightweight (Prelims)",
-        "Dec 21: Removed Aleksandre Topuria (7-2-0) vs Santiago Luna (9-1-0) \u00b7 Bantamweight \u00b7 W: Santiago Luna",
-        "Dec 21: Removed Amir Albazi (18-3-0) vs Alessandro Costa (17-6-0) \u00b7 Flyweight \u00b7 W: Amir Albazi",
-        "Dec 21: Removed Diyar Nurgozhay (13-2-0) vs Alik Lorenz (8-3-0) \u00b7 Light Heavyweight \u00b7 W: Diyar Nurgozhay",
-        "Dec 21: Removed Nikolas Motta (15-7-0) vs Dom Mar Fan (10-3-0) \u00b7 Lightweight \u00b7 W: Dom Mar Fan",
-        "Dec 21: Removed Jake Matthews (23-9-0) vs Tahir Abdullayev (21-3-0) \u00b7 Welterweight \u00b7 W: Tahir Abdullayev",
-        "Dec 21: Removed Shoaib Yousaf (14-4-0) vs John Mitchell (12-3-0) \u00b7 Lightweight \u00b7 W: John Mitchell",
-        "Dec 21: Removed Shamil Gaziev (15-4-0) vs Tallison Teixeira (10-2-0) \u00b7 Heavyweight \u00b7 W: Tallison Teixeira"
-      ],
-      "starts": {
-        "main": "2026-11-21T18:00:00+00:00"
-      }
-    },
     "600062191": {
       "bouts": {
         "cam nelson vs sean clancy jr.": {
@@ -608,11 +570,6 @@
       "hash": "104119aa3f1d09be9c29b14b7d3b75e6803aacd9ea3e7f2148da585f47b53df2",
       "modified": "20261213T055656Z",
       "seq": 16
-    },
-    "ufc-600061665-main@ufc-calendar": {
-      "hash": "3f17d5cbdfb92b938fa23738d5fc3fcb251f2835a7f7510479e7ccce1e112f37",
-      "modified": "20261221T151104Z",
-      "seq": 12
     },
     "ufc-600062191-main@ufc-calendar": {
       "hash": "7bb339880c5184ab01422ff2efa37966fddf2b1020433734e4ab932b95e7fc16",

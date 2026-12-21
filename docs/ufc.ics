@@ -9,41 +9,6 @@ X-WR-CALDESC:UFC events and Dana White's Contender Series\, split by card s
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:ufc-600061665-main@ufc-calendar
-DTSTAMP:20261221T151104Z
-LAST-MODIFIED:20261221T151104Z
-SEQUENCE:12
-DTSTART:20261121T180000Z
-DTEND:20261121T210000Z
-SUMMARY:UFC Fight Night Main Card: Procházka vs. Stirling
-DESCRIPTION:Main Card starts Sat Nov 21 10:00 AM PST\nWatch: Paramount+\n\n
- Jiří Procházka (32-7-1) vs Navajo Stirling (12-0-0) · Light Heavyweigh
- t · W: Navajo Stirling\nAljamain Sterling (26-6-0) vs Kevin Vallejos (19-
- 1-0) · Featherweight · W: Kevin Vallejos\nDan Hooker (25-15-0) vs Brian 
- Ortega (16-6-0) · Lightweight · W: Dan Hooker\nKyoji Horiguchi (37-6-0) 
- vs Asu Almabayev (24-4-0) · Flyweight · W: Kyoji Horiguchi\nJared Cannon
- ier (18-11-0) vs Ikram Aliskerov (19-2-0) · Middleweight · W: Ikram Alis
- kerov\n\nUpdates:\nNov 19: Added Shoaib Yousaf (10-3-0) vs John Mitchell (
- 11-3-0) · Lightweight (Prelims)\nDec 21: Removed Aleksandre Topuria (7-2-
- 0) vs Santiago Luna (9-1-0) · Bantamweight · W: Santiago Luna\nDec 21: R
- emoved Amir Albazi (18-3-0) vs Alessandro Costa (17-6-0) · Flyweight · W
- : Amir Albazi\nDec 21: Removed Diyar Nurgozhay (13-2-0) vs Alik Lorenz (8-
- 3-0) · Light Heavyweight · W: Diyar Nurgozhay\nDec 21: Removed Nikolas M
- otta (15-7-0) vs Dom Mar Fan (10-3-0) · Lightweight · W: Dom Mar Fan\nDe
- c 21: Removed Jake Matthews (23-9-0) vs Tahir Abdullayev (21-3-0) · Welte
- rweight · W: Tahir Abdullayev\nDec 21: Removed Shoaib Yousaf (14-4-0) vs 
- John Mitchell (12-3-0) · Lightweight · W: John Mitchell\nDec 21: Removed
-  Shamil Gaziev (15-4-0) vs Tallison Teixeira (10-2-0) · Heavyweight · W:
-  Tallison Teixeira\n\nFull card: https://www.espn.com/mma/fightcenter/_/id
- /600061665/league/ufc\nTimes and bouts can change\; this calendar refreshe
- s every few hours.
-LOCATION:ABHA Arena\, Doha\, Qatar
-URL:https://www.espn.com/mma/fightcenter/_/id/600061665/league/ufc
-CATEGORIES:UFC\,Main Card
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ufc-600062700-prelims@ufc-calendar
 DTSTAMP:20261205T202651Z
 LAST-MODIFIED:20261205T202651Z
