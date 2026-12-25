@@ -372,7 +372,7 @@
         },
         "gabriel bonfim vs sean brady": {
           "kind": "main",
-          "line": "Gabriel Bonfim (20-1-0) vs Sean Brady (19-2-0) \u00b7 Welterweight"
+          "line": "Sean Brady (19-2-0) vs Gabriel Bonfim (20-1-0) \u00b7 Welterweight"
         },
         "jamall emmers vs ramiro jimenez": {
           "kind": "prelims",
@@ -612,9 +612,9 @@
       "seq": 11
     },
     "ufc-600062900-main@ufc-calendar": {
-      "hash": "6583bf05b3578bfc1df964f9fa08f6d33bd0bc493e1fdc6808bdb3d0838a12d4",
-      "modified": "20261218T003152Z",
-      "seq": 6
+      "hash": "b1ecd8b7397e63888cc1424d9487b6f45480591a1a8a0b30ab56e589d1fd04c8",
+      "modified": "20261225T011819Z",
+      "seq": 7
     },
     "ufc-600062900-prelims@ufc-calendar": {
       "hash": "8cc39eecdf141e7c2f494f306059f7547973df9a56d3eeacdc0218dc07c7010e",
