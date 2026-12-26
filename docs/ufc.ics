@@ -174,33 +174,32 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-600062421-prelims@ufc-calendar
-DTSTAMP:20261125T082845Z
-LAST-MODIFIED:20261125T082845Z
-SEQUENCE:1
+DTSTAMP:20261226T010859Z
+LAST-MODIFIED:20261226T010859Z
+SEQUENCE:2
 DTSTART:20270116T220000Z
 DTEND:20270117T010000Z
 SUMMARY:UFC Fight Night Prelims: Rodriguez vs. Garcia
-DESCRIPTION:Prelims starts Sat Jan 16 2:00 PM PST\nWatch: Paramount+\n\nKen
- nedy Nzechukwu (14-7-1) vs Elisha Ellison (5-3-0) · Heavyweight\nGilbert 
- Urbina (8-5-0) vs Robert Valentin (13-6-0) · Middleweight\nAlden Coria (1
- 3-4-0) vs Michael Aljarouj (13-4-0) · Flyweight\nDiego Ferreira (20-7-0) 
- vs MarQuel Mederos (12-1-1) · Lightweight\nMagomed Zaynukov (9-0-0) vs Pi
- ero Guaylupo (12-0-0) · Lightweight\nJohn Garza (6-2-0) vs Toshiomi Kazam
- a (11-5-0) · Bantamweight\nSteven Asplund (8-2-0) vs Gokhan Saricam (12-2
- -0) · Heavyweight\nSam Hughes (11-7-0) vs Karolina Kowalkiewicz (16-10-0)
-  · W Strawweight\n\nUpdates:\nNov 20: Added Alden Coria (13-4-0) vs Micha
- el Aljarouj (13-4-0) · Flyweight (Prelims)\nNov 20: Added Diego Ferreira 
- (20-7-0) vs MarQuel Mederos (12-1-1) · Lightweight (Prelims)\nNov 20: Add
- ed Magomed Zaynukov (9-0-0) vs Piero Guaylupo (12-0-0) · Light Heavyweigh
- t (Prelims)\nNov 20: Added John Garza (6-2-0) vs Toshiomi Kazama (11-5-0) 
- · Bantamweight (Prelims)\nNov 20: Added Steven Asplund (8-2-0) vs Gokhan 
- Saricam (12-2-0) · Heavyweight (Prelims)\nNov 20: Added Sam Hughes (11-7-
- 0) vs Karolina Kowalkiewicz (16-10-0) · W Strawweight (Prelims)\nNov 20: 
- Added Geoff Neal (16-8-0) vs Chris Curtis (32-13-0) · Welterweight (Main 
- Card)\nNov 20: Added Ryan Spann (24-12-0) vs Louie Sutherland (11-6-0) · 
- Heavyweight (Main Card)\n\nFull card: https://www.espn.com/mma/fightcenter
- /_/id/600062421/league/ufc\nTimes and bouts can change\; this calendar ref
- reshes every few hours.
+DESCRIPTION:Prelims starts Sat Jan 16 2:00 PM PST\nWatch: Paramount+\n\nSte
+ ven Asplund (8-2-0) vs Gokhan Saricam (12-2-0) · Heavyweight\nGilbert Urb
+ ina (8-5-0) vs Robert Valentin (13-6-0) · Middleweight\nRyan Spann (24-12
+ -0) vs Louie Sutherland (11-6-0) · Heavyweight\nAlden Coria (13-4-0) vs M
+ ichael Aljarouj (13-4-0) · Flyweight\nKennedy Nzechukwu (14-7-1) vs Elish
+ a Ellison (5-3-0) · Heavyweight\nSam Hughes (11-7-0) vs Karolina Kowalkie
+ wicz (16-10-0) · W Strawweight\nJohn Garza (6-2-0) vs Toshiomi Kazama (11
+ -5-0) · Bantamweight\n\nUpdates:\nNov 20: Added John Garza (6-2-0) vs Tos
+ hiomi Kazama (11-5-0) · Bantamweight (Prelims)\nNov 20: Added Steven Aspl
+ und (8-2-0) vs Gokhan Saricam (12-2-0) · Heavyweight (Prelims)\nNov 20: A
+ dded Sam Hughes (11-7-0) vs Karolina Kowalkiewicz (16-10-0) · W Strawweig
+ ht (Prelims)\nNov 20: Added Geoff Neal (16-8-0) vs Chris Curtis (32-13-0) 
+ · Welterweight (Main Card)\nNov 20: Added Ryan Spann (24-12-0) vs Louie S
+ utherland (11-6-0) · Heavyweight (Main Card)\nDec 25: Moved to Prelims: R
+ yan Spann (24-12-0) vs Louie Sutherland (11-6-0) · Heavyweight\nDec 25: M
+ oved to Main Card: Diego Ferreira (20-7-0) vs MarQuel Mederos (12-1-1) · 
+ Lightweight\nDec 25: Moved to Main Card: Magomed Zaynukov (9-0-0) vs Piero
+  Guaylupo (12-0-0) · Lightweight\n\nFull card: https://www.espn.com/mma/f
+ ightcenter/_/id/600062421/league/ufc\nTimes and bouts can change\; this ca
+ lendar refreshes every few hours.
 LOCATION:American Airlines Center\, Dallas\, TX
 URL:https://www.espn.com/mma/fightcenter/_/id/600062421/league/ufc
 CATEGORIES:UFC\,Prelims
@@ -209,30 +208,31 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-600062421-main@ufc-calendar
-DTSTAMP:20261213T055656Z
-LAST-MODIFIED:20261213T055656Z
-SEQUENCE:3
+DTSTAMP:20261226T010859Z
+LAST-MODIFIED:20261226T010859Z
+SEQUENCE:4
 DTSTART:20270117T010000Z
 DTEND:20270117T040000Z
 SUMMARY:UFC Fight Night Main Card: Rodriguez vs. Garcia
 DESCRIPTION:Main Card starts Sat Jan 16 5:00 PM PST\nWatch: Paramount+\n\nY
  air Rodriguez (21-5-0) vs Steve Garcia (19-6-0) · Featherweight\nDaniel R
- odriguez (20-6-0) vs Roberto Soldić (22-4-0) · Welterweight\nGeoff Neal 
- (16-8-0) vs Chris Curtis (32-13-0) · Welterweight\nChidi Njokuani (26-12-
- 0) vs Ignacio Bahamondes (18-7-0) · Welterweight\nRyan Spann (24-12-0) vs
-  Louie Sutherland (11-6-0) · Heavyweight\n\nUpdates:\nNov 20: Added Alden
-  Coria (13-4-0) vs Michael Aljarouj (13-4-0) · Flyweight (Prelims)\nNov 2
- 0: Added Diego Ferreira (20-7-0) vs MarQuel Mederos (12-1-1) · Lightweigh
- t (Prelims)\nNov 20: Added Magomed Zaynukov (9-0-0) vs Piero Guaylupo (12-
- 0-0) · Light Heavyweight (Prelims)\nNov 20: Added John Garza (6-2-0) vs T
- oshiomi Kazama (11-5-0) · Bantamweight (Prelims)\nNov 20: Added Steven As
- plund (8-2-0) vs Gokhan Saricam (12-2-0) · Heavyweight (Prelims)\nNov 20:
-  Added Sam Hughes (11-7-0) vs Karolina Kowalkiewicz (16-10-0) · W Strawwe
- ight (Prelims)\nNov 20: Added Geoff Neal (16-8-0) vs Chris Curtis (32-13-0
- ) · Welterweight (Main Card)\nNov 20: Added Ryan Spann (24-12-0) vs Louie
-  Sutherland (11-6-0) · Heavyweight (Main Card)\n\nFull card: https://www.
- espn.com/mma/fightcenter/_/id/600062421/league/ufc\nTimes and bouts can ch
- ange\; this calendar refreshes every few hours.
+ odriguez (20-6-0) vs Roberto Soldić (22-4-0) · Welterweight\nChidi Njoku
+ ani (26-12-0) vs Ignacio Bahamondes (18-7-0) · Welterweight\nGeoff Neal (
+ 16-8-0) vs Chris Curtis (32-13-0) · Welterweight\nDiego Ferreira (20-7-0)
+  vs MarQuel Mederos (12-1-1) · Lightweight\nMagomed Zaynukov (9-0-0) vs P
+ iero Guaylupo (12-0-0) · Lightweight\n\nUpdates:\nNov 20: Added John Garz
+ a (6-2-0) vs Toshiomi Kazama (11-5-0) · Bantamweight (Prelims)\nNov 20: A
+ dded Steven Asplund (8-2-0) vs Gokhan Saricam (12-2-0) · Heavyweight (Pre
+ lims)\nNov 20: Added Sam Hughes (11-7-0) vs Karolina Kowalkiewicz (16-10-0
+ ) · W Strawweight (Prelims)\nNov 20: Added Geoff Neal (16-8-0) vs Chris C
+ urtis (32-13-0) · Welterweight (Main Card)\nNov 20: Added Ryan Spann (24-
+ 12-0) vs Louie Sutherland (11-6-0) · Heavyweight (Main Card)\nDec 25: Mov
+ ed to Prelims: Ryan Spann (24-12-0) vs Louie Sutherland (11-6-0) · Heavyw
+ eight\nDec 25: Moved to Main Card: Diego Ferreira (20-7-0) vs MarQuel Mede
+ ros (12-1-1) · Lightweight\nDec 25: Moved to Main Card: Magomed Zaynukov 
+ (9-0-0) vs Piero Guaylupo (12-0-0) · Lightweight\n\nFull card: https://ww
+ w.espn.com/mma/fightcenter/_/id/600062421/league/ufc\nTimes and bouts can 
+ change\; this calendar refreshes every few hours.
 LOCATION:American Airlines Center\, Dallas\, TX
 URL:https://www.espn.com/mma/fightcenter/_/id/600062421/league/ufc
 CATEGORIES:UFC\,Main Card
@@ -602,6 +602,23 @@ DESCRIPTION:Card starts Sat Feb 27 2:00 PM PST\n\nFights not announced yet.
   this calendar refreshes every few hours.
 LOCATION:Meta APEX\, Las Vegas\, NV
 URL:https://www.espn.com/mma/fightcenter/_/id/600063620/league/ufc
+CATEGORIES:UFC\,Card
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ufc-600064100-card@ufc-calendar
+DTSTAMP:20261226T010859Z
+LAST-MODIFIED:20261226T010859Z
+SEQUENCE:0
+DTSTART:20270307T010000Z
+DTEND:20270307T050000Z
+SUMMARY:UFC Fight Night: Vegas (card TBA)
+DESCRIPTION:Card starts Sat Mar 6 5:00 PM PST\n\nFights not announced yet. 
+ This entry fills in as bouts are booked.\n\nFull card: https://www.espn.co
+ m/mma/fightcenter/_/id/600064100/league/ufc\nTimes and bouts can change\; 
+ this calendar refreshes every few hours.
+URL:https://www.espn.com/mma/fightcenter/_/id/600064100/league/ufc
 CATEGORIES:UFC\,Card
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT

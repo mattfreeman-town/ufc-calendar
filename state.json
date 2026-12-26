@@ -217,7 +217,7 @@
           "line": "Daniel Rodriguez (20-6-0) vs Roberto Soldi\u0107 (22-4-0) \u00b7 Welterweight"
         },
         "diego ferreira vs marquel mederos": {
-          "kind": "prelims",
+          "kind": "main",
           "line": "Diego Ferreira (20-7-0) vs MarQuel Mederos (12-1-1) \u00b7 Lightweight"
         },
         "elisha ellison vs kennedy nzechukwu": {
@@ -241,11 +241,11 @@
           "line": "Sam Hughes (11-7-0) vs Karolina Kowalkiewicz (16-10-0) \u00b7 W Strawweight"
         },
         "louie sutherland vs ryan spann": {
-          "kind": "main",
+          "kind": "prelims",
           "line": "Ryan Spann (24-12-0) vs Louie Sutherland (11-6-0) \u00b7 Heavyweight"
         },
         "magomed zaynukov vs piero guaylupo": {
-          "kind": "prelims",
+          "kind": "main",
           "line": "Magomed Zaynukov (9-0-0) vs Piero Guaylupo (12-0-0) \u00b7 Lightweight"
         },
         "steve garcia vs yair rodriguez": {
@@ -255,14 +255,14 @@
       },
       "last_start": "2027-01-17T01:00:00+00:00",
       "log": [
-        "Nov 20: Added Alden Coria (13-4-0) vs Michael Aljarouj (13-4-0) \u00b7 Flyweight (Prelims)",
-        "Nov 20: Added Diego Ferreira (20-7-0) vs MarQuel Mederos (12-1-1) \u00b7 Lightweight (Prelims)",
-        "Nov 20: Added Magomed Zaynukov (9-0-0) vs Piero Guaylupo (12-0-0) \u00b7 Light Heavyweight (Prelims)",
         "Nov 20: Added John Garza (6-2-0) vs Toshiomi Kazama (11-5-0) \u00b7 Bantamweight (Prelims)",
         "Nov 20: Added Steven Asplund (8-2-0) vs Gokhan Saricam (12-2-0) \u00b7 Heavyweight (Prelims)",
         "Nov 20: Added Sam Hughes (11-7-0) vs Karolina Kowalkiewicz (16-10-0) \u00b7 W Strawweight (Prelims)",
         "Nov 20: Added Geoff Neal (16-8-0) vs Chris Curtis (32-13-0) \u00b7 Welterweight (Main Card)",
-        "Nov 20: Added Ryan Spann (24-12-0) vs Louie Sutherland (11-6-0) \u00b7 Heavyweight (Main Card)"
+        "Nov 20: Added Ryan Spann (24-12-0) vs Louie Sutherland (11-6-0) \u00b7 Heavyweight (Main Card)",
+        "Dec 25: Moved to Prelims: Ryan Spann (24-12-0) vs Louie Sutherland (11-6-0) \u00b7 Heavyweight",
+        "Dec 25: Moved to Main Card: Diego Ferreira (20-7-0) vs MarQuel Mederos (12-1-1) \u00b7 Lightweight",
+        "Dec 25: Moved to Main Card: Magomed Zaynukov (9-0-0) vs Piero Guaylupo (12-0-0) \u00b7 Lightweight"
       ],
       "starts": {
         "main": "2027-01-17T01:00:00+00:00",
@@ -553,6 +553,14 @@
       "starts": {
         "card": "2027-03-20T17:00:00+00:00"
       }
+    },
+    "600064100": {
+      "bouts": {},
+      "last_start": "2027-03-07T01:00:00+00:00",
+      "log": [],
+      "starts": {
+        "card": "2027-03-07T01:00:00+00:00"
+      }
     }
   },
   "vevents": {
@@ -592,14 +600,14 @@
       "seq": 4
     },
     "ufc-600062421-main@ufc-calendar": {
-      "hash": "ad9de8104da255dc9eeed4e5a606b2abc14d0ce20550d73a8e3abd7e1867fd82",
-      "modified": "20261213T055656Z",
-      "seq": 3
+      "hash": "1d856bd2edfa50101c61503cdc0aa2ef08195c0f02c063c2fafbe91380add486",
+      "modified": "20261226T010859Z",
+      "seq": 4
     },
     "ufc-600062421-prelims@ufc-calendar": {
-      "hash": "c034a55c1ef296f38d9131afbc063c960aaf2e3e6633999f0b9a2501e3765bdf",
-      "modified": "20261125T082845Z",
-      "seq": 1
+      "hash": "d2a9d4c0c6b6a4457af70a1ac1b767bc19ae8d4e5f99891e770a40a21a0b06d7",
+      "modified": "20261226T010859Z",
+      "seq": 2
     },
     "ufc-600062700-main@ufc-calendar": {
       "hash": "fb5f11eca0383d0bda4a5ad7edc8a912a149f0280d83563ca8e98474379aac21",
@@ -659,6 +667,11 @@
     "ufc-600063764-card@ufc-calendar": {
       "hash": "ef57905024f90e0f1d335c4aeefb387c5c5c55f04bad89fe24f7b2e84c4fe4e5",
       "modified": "20261218T174237Z",
+      "seq": 0
+    },
+    "ufc-600064100-card@ufc-calendar": {
+      "hash": "f3603a5746391ee6719783bea191dac2890a9a037e2d68708fa4d12537e96a10",
+      "modified": "20261226T010859Z",
       "seq": 0
     }
   }
