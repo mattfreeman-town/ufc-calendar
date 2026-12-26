@@ -608,16 +608,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-600064100-card@ufc-calendar
-DTSTAMP:20261226T010859Z
-LAST-MODIFIED:20261226T010859Z
-SEQUENCE:0
-DTSTART:20270307T010000Z
-DTEND:20270307T050000Z
+DTSTAMP:20261226T095326Z
+LAST-MODIFIED:20261226T095326Z
+SEQUENCE:1
+DTSTART:20270306T220000Z
+DTEND:20270307T020000Z
 SUMMARY:UFC Fight Night: Vegas (card TBA)
-DESCRIPTION:Card starts Sat Mar 6 5:00 PM PST\n\nFights not announced yet. 
- This entry fills in as bouts are booked.\n\nFull card: https://www.espn.co
- m/mma/fightcenter/_/id/600064100/league/ufc\nTimes and bouts can change\; 
- this calendar refreshes every few hours.
+DESCRIPTION:Card starts Sat Mar 6 2:00 PM PST\n\nFights not announced yet. 
+ This entry fills in as bouts are booked.\n\nUpdates:\nDec 26: Card start m
+ oved to Sat Mar 6 2:00 PM PST\n\nFull card: https://www.espn.com/mma/fight
+ center/_/id/600064100/league/ufc\nTimes and bouts can change\; this calend
+ ar refreshes every few hours.
+LOCATION:Meta APEX\, Las Vegas\, NV
 URL:https://www.espn.com/mma/fightcenter/_/id/600064100/league/ufc
 CATEGORIES:UFC\,Card
 STATUS:TENTATIVE

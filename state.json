@@ -556,10 +556,12 @@
     },
     "600064100": {
       "bouts": {},
-      "last_start": "2027-03-07T01:00:00+00:00",
-      "log": [],
+      "last_start": "2027-03-06T22:00:00+00:00",
+      "log": [
+        "Dec 26: Card start moved to Sat Mar 6 2:00 PM PST"
+      ],
       "starts": {
-        "card": "2027-03-07T01:00:00+00:00"
+        "card": "2027-03-06T22:00:00+00:00"
       }
     }
   },
@@ -670,9 +672,9 @@
       "seq": 0
     },
     "ufc-600064100-card@ufc-calendar": {
-      "hash": "f3603a5746391ee6719783bea191dac2890a9a037e2d68708fa4d12537e96a10",
-      "modified": "20261226T010859Z",
-      "seq": 0
+      "hash": "e0778de98c67c3cc8f1c841c8c8fc7c4b6f624bd9efe53ecbf68ab28adf38943",
+      "modified": "20261226T095326Z",
+      "seq": 1
     }
   }
 }
