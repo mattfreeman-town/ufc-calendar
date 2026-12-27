@@ -220,6 +220,10 @@
           "kind": "main",
           "line": "Diego Ferreira (20-7-0) vs MarQuel Mederos (12-1-1) \u00b7 Lightweight"
         },
+        "douglas da lapa vs jackson mcvey": {
+          "kind": "prelims",
+          "line": "Douglas da Lapa (7-0-0) vs Jackson McVey (8-2-0) \u00b7 Middleweight"
+        },
         "elisha ellison vs kennedy nzechukwu": {
           "kind": "prelims",
           "line": "Kennedy Nzechukwu (14-7-1) vs Elisha Ellison (5-3-0) \u00b7 Heavyweight"
@@ -255,14 +259,14 @@
       },
       "last_start": "2027-01-17T01:00:00+00:00",
       "log": [
-        "Nov 20: Added John Garza (6-2-0) vs Toshiomi Kazama (11-5-0) \u00b7 Bantamweight (Prelims)",
         "Nov 20: Added Steven Asplund (8-2-0) vs Gokhan Saricam (12-2-0) \u00b7 Heavyweight (Prelims)",
         "Nov 20: Added Sam Hughes (11-7-0) vs Karolina Kowalkiewicz (16-10-0) \u00b7 W Strawweight (Prelims)",
         "Nov 20: Added Geoff Neal (16-8-0) vs Chris Curtis (32-13-0) \u00b7 Welterweight (Main Card)",
         "Nov 20: Added Ryan Spann (24-12-0) vs Louie Sutherland (11-6-0) \u00b7 Heavyweight (Main Card)",
         "Dec 25: Moved to Prelims: Ryan Spann (24-12-0) vs Louie Sutherland (11-6-0) \u00b7 Heavyweight",
         "Dec 25: Moved to Main Card: Diego Ferreira (20-7-0) vs MarQuel Mederos (12-1-1) \u00b7 Lightweight",
-        "Dec 25: Moved to Main Card: Magomed Zaynukov (9-0-0) vs Piero Guaylupo (12-0-0) \u00b7 Lightweight"
+        "Dec 25: Moved to Main Card: Magomed Zaynukov (9-0-0) vs Piero Guaylupo (12-0-0) \u00b7 Lightweight",
+        "Dec 26: Added Douglas da Lapa (7-0-0) vs Jackson McVey (8-2-0) \u00b7 Middleweight (Prelims)"
       ],
       "starts": {
         "main": "2027-01-17T01:00:00+00:00",
@@ -358,6 +362,10 @@
           "kind": "prelims",
           "line": "Ty Miller (8-0-0) vs Christopher Alvidrez (7-1-0) \u00b7 Welterweight"
         },
+        "curtis blaydes vs tyrell fortune": {
+          "kind": "main",
+          "line": "Curtis Blaydes (20-6-0) vs Tyrell Fortune (18-4-0) \u00b7 Heavyweight"
+        },
         "damian piwowarczyk vs felipe franco": {
           "kind": "prelims",
           "line": "Damian Piwowarczyk (12-4-0) vs Felipe Franco (11-3-0) \u00b7 Light Heavyweight"
@@ -397,14 +405,14 @@
       },
       "last_start": "2027-01-24T01:00:00+00:00",
       "log": [
-        "Nov 30: Added Anna Melisano (6-2-0) vs Marina Spasi\u0107 (7-2-0) \u00b7 W Strawweight (Prelims)",
         "Nov 30: Added Ty Miller (8-0-0) vs Christopher Alvidrez (7-1-0) \u00b7 Welterweight (Prelims)",
         "Nov 30: Added Smilla Sundell (3-0-0) vs Melissa Mullins (7-3-0) \u00b7 W Bantamweight (Prelims)",
         "Nov 30: Added Pat Sabatini (22-5-0) vs Vinicius Oliveira (24-4-0) \u00b7 Featherweight (Main Card)",
         "Nov 30: Added Neil Magny (32-15-0) vs Daniil Donchenko (16-2-0) \u00b7 Welterweight (Main Card)",
         "Nov 30: Added Azamat Bekoev (20-5-0) vs Eric McConico (11-5-1) \u00b7 Middleweight (Main Card)",
         "Nov 30: Added Yadier del Valle (11-1-0) vs Ezra Elliott (8-0-0) \u00b7 Featherweight (Main Card)",
-        "Dec 17: Added Damian Piwowarczyk (12-4-0) vs Felipe Franco (11-3-0) \u00b7 Light Heavyweight (Prelims)"
+        "Dec 17: Added Damian Piwowarczyk (12-4-0) vs Felipe Franco (11-3-0) \u00b7 Light Heavyweight (Prelims)",
+        "Dec 26: Added Curtis Blaydes (20-6-0) vs Tyrell Fortune (18-4-0) \u00b7 Heavyweight (Main Card)"
       ],
       "starts": {
         "main": "2027-01-24T01:00:00+00:00",
@@ -602,14 +610,14 @@
       "seq": 4
     },
     "ufc-600062421-main@ufc-calendar": {
-      "hash": "1d856bd2edfa50101c61503cdc0aa2ef08195c0f02c063c2fafbe91380add486",
-      "modified": "20261226T010859Z",
-      "seq": 4
+      "hash": "418fd8781957a607c4932fedc6e3383717efdd503533c7a812aa90db5759b223",
+      "modified": "20261227T054034Z",
+      "seq": 5
     },
     "ufc-600062421-prelims@ufc-calendar": {
-      "hash": "d2a9d4c0c6b6a4457af70a1ac1b767bc19ae8d4e5f99891e770a40a21a0b06d7",
-      "modified": "20261226T010859Z",
-      "seq": 2
+      "hash": "4e58c41bdb3aca1b7a8436a2298ba98012a8412cc7c837a8c58707b6c00c246c",
+      "modified": "20261227T054034Z",
+      "seq": 3
     },
     "ufc-600062700-main@ufc-calendar": {
       "hash": "fb5f11eca0383d0bda4a5ad7edc8a912a149f0280d83563ca8e98474379aac21",
@@ -622,14 +630,14 @@
       "seq": 11
     },
     "ufc-600062900-main@ufc-calendar": {
-      "hash": "b1ecd8b7397e63888cc1424d9487b6f45480591a1a8a0b30ab56e589d1fd04c8",
-      "modified": "20261225T011819Z",
-      "seq": 7
+      "hash": "7b84bb348f426c7d149030688e5d151daacef4ca781bc6bd2f3e0cf858fb8a1a",
+      "modified": "20261227T054034Z",
+      "seq": 8
     },
     "ufc-600062900-prelims@ufc-calendar": {
-      "hash": "8cc39eecdf141e7c2f494f306059f7547973df9a56d3eeacdc0218dc07c7010e",
-      "modified": "20261218T003152Z",
-      "seq": 2
+      "hash": "34f09991791f0a93786e21481e0faec43fcd53f1810821575064ed793cb5f881",
+      "modified": "20261227T054034Z",
+      "seq": 3
     },
     "ufc-600062901-main@ufc-calendar": {
       "hash": "500d8bf4f23b3a88cb004f102cc97cd633d4299e8a69db873cefead4bbb9571e",
