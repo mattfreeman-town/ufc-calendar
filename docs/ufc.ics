@@ -591,21 +591,23 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:ufc-600063620-card@ufc-calendar
-DTSTAMP:20261213T055656Z
-LAST-MODIFIED:20261213T055656Z
+UID:ufc-600063620-main@ufc-calendar
+DTSTAMP:20261228T222438Z
+LAST-MODIFIED:20261228T222438Z
 SEQUENCE:0
-DTSTART:20270227T220000Z
-DTEND:20270228T020000Z
-SUMMARY:UFC Fight Night: Vegas (card TBA)
-DESCRIPTION:Card starts Sat Feb 27 2:00 PM PST\n\nFights not announced yet.
-  This entry fills in as bouts are booked.\n\nFull card: https://www.espn.c
- om/mma/fightcenter/_/id/600063620/league/ufc\nTimes and bouts can change\;
-  this calendar refreshes every few hours.
+DTSTART:20270228T010000Z
+DTEND:20270228T040000Z
+SUMMARY:UFC Fight Night Main Card: Fiziev vs. Ribovics
+DESCRIPTION:Main Card starts Sat Feb 27 5:00 PM PST\nWatch: Paramount+\n\nR
+ afael Fiziev (14-5-0) vs Esteban Ribovics (17-3-0) · Lightweight\n\nUpdat
+ es:\nDec 28: Added Rafael Fiziev (14-5-0) vs Esteban Ribovics (17-3-0) · 
+ Lightweight (Main Card)\n\nFull card: https://www.espn.com/mma/fightcenter
+ /_/id/600063620/league/ufc\nTimes and bouts can change\; this calendar ref
+ reshes every few hours.
 LOCATION:Meta APEX\, Las Vegas\, NV
 URL:https://www.espn.com/mma/fightcenter/_/id/600063620/league/ufc
-CATEGORIES:UFC\,Card
-STATUS:TENTATIVE
+CATEGORIES:UFC\,Main Card
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

@@ -539,11 +539,18 @@
       }
     },
     "600063620": {
-      "bouts": {},
-      "last_start": "2027-02-27T22:00:00+00:00",
-      "log": [],
+      "bouts": {
+        "esteban ribovics vs rafael fiziev": {
+          "kind": "main",
+          "line": "Rafael Fiziev (14-5-0) vs Esteban Ribovics (17-3-0) \u00b7 Lightweight"
+        }
+      },
+      "last_start": "2027-02-28T01:00:00+00:00",
+      "log": [
+        "Dec 28: Added Rafael Fiziev (14-5-0) vs Esteban Ribovics (17-3-0) \u00b7 Lightweight (Main Card)"
+      ],
       "starts": {
-        "card": "2027-02-27T22:00:00+00:00"
+        "main": "2027-02-28T01:00:00+00:00"
       }
     },
     "600063640": {
@@ -664,9 +671,9 @@
       "modified": "20261218T003152Z",
       "seq": 0
     },
-    "ufc-600063620-card@ufc-calendar": {
-      "hash": "8a85e2409f22ebb61c6e2df12ff66e96b3ea39db50a93a8d4d4628a2015e45a9",
-      "modified": "20261213T055656Z",
+    "ufc-600063620-main@ufc-calendar": {
+      "hash": "8c46a62ffc67e6cb5d8d7b8d5ec984f3961f4a2e42aee9abfe98476574b88ce8",
+      "modified": "20261228T222438Z",
       "seq": 0
     },
     "ufc-600063640-card@ufc-calendar": {
