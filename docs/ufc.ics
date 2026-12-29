@@ -308,30 +308,56 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ufc-600062191-early@ufc-calendar
+DTSTAMP:20261229T070123Z
+LAST-MODIFIED:20261229T070123Z
+SEQUENCE:0
+DTSTART:20270130T210000Z
+DTEND:20270130T230000Z
+SUMMARY:UFC 336 Early Prelims: Van vs. Kape
+DESCRIPTION:Early Prelims starts Sat Jan 30 1:00 PM PST\nWatch: Paramount+\
+ n\nTanner Boser (23-11-1) vs José Montanha (7-1-0) · Heavyweight\n\nUpda
+ tes:\nDec 12: Moved to Prelims: Cam Nelson (8-1-0) vs Sean Clancy Jr. (9-0
+ -0) · Welterweight\nDec 12: Moved to Prelims: Julien LeBlanc (10-4-0) vs 
+ Vlasto Čepo (14-4-0) · Middleweight\nDec 12: Moved to Main Card: Gable S
+ teveson (4-1-0) vs Terrance Chatman (5-2-0) · Heavyweight\nDec 12: Moved 
+ to Main Card: Lance Gibson Jr. (10-2-0) vs Michael Johnson (25-20-0) · Li
+ ghtweight\nDec 12: Moved to Main Card: Marc-Andre Barriault (18-11-0) vs T
+ resean Gore (8-4-0) · Middleweight\nDec 28: Moved to Early Prelims: Tanne
+ r Boser (23-11-1) vs José Montanha (7-1-0) · Heavyweight\nDec 28: Prelim
+ s start moved to Sat Jan 30 3:00 PM PST\nDec 28: Main Card start moved to 
+ Sat Jan 30 5:00 PM PST\n\nFull card: https://www.espn.com/mma/fightcenter/
+ _/id/600062191/league/ufc\nTimes and bouts can change\; this calendar refr
+ eshes every few hours.
+LOCATION:Scotiabank Arena\, Toronto\, ON
+URL:https://www.espn.com/mma/fightcenter/_/id/600062191/league/ufc
+CATEGORIES:UFC\,Early Prelims
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ufc-600062191-prelims@ufc-calendar
-DTSTAMP:20261213T055656Z
-LAST-MODIFIED:20261213T055656Z
-SEQUENCE:5
-DTSTART:20270131T000000Z
-DTEND:20270131T020000Z
+DTSTAMP:20261229T070123Z
+LAST-MODIFIED:20261229T070123Z
+SEQUENCE:6
+DTSTART:20270130T230000Z
+DTEND:20270131T010000Z
 SUMMARY:UFC 336 Prelims: Van vs. Kape
-DESCRIPTION:Prelims starts Sat Jan 30 4:00 PM PST\nWatch: Paramount+\n\nSer
+DESCRIPTION:Prelims starts Sat Jan 30 3:00 PM PST\nWatch: Paramount+\n\nSer
  hiy Sidey (12-2-0) vs Louis Lee Scott (10-0-0) · Bantamweight\nCam Nelson
-  (8-1-0) vs Sean Clancy Jr. (9-0-0) · Welterweight\nTanner Boser (23-11-1
- ) vs José Montanha (7-1-0) · Heavyweight\nJulien LeBlanc (10-4-0) vs Vla
- sto Čepo (14-4-0) · Middleweight\n\nUpdates:\nNov 23: Added Gable Steves
- on (4-1-0) vs Terrance Chatman (5-2-0) (Prelims)\nNov 23: Added Tanner Bos
- er (23-11-1) vs José Montanha (7-1-0) (Prelims)\nDec 12: Moved to Prelims
- : Serhiy Sidey (12-2-0) vs Louis Lee Scott (10-0-0) · Bantamweight\nDec 1
- 2: Moved to Prelims: Cam Nelson (8-1-0) vs Sean Clancy Jr. (9-0-0) · Welt
- erweight\nDec 12: Moved to Prelims: Julien LeBlanc (10-4-0) vs Vlasto Čep
- o (14-4-0) · Middleweight\nDec 12: Moved to Main Card: Gable Steveson (4-
- 1-0) vs Terrance Chatman (5-2-0) · Heavyweight\nDec 12: Moved to Main Car
- d: Lance Gibson Jr. (10-2-0) vs Michael Johnson (25-20-0) · Lightweight\n
- Dec 12: Moved to Main Card: Marc-Andre Barriault (18-11-0) vs Tresean Gore
-  (8-4-0) · Middleweight\n\nFull card: https://www.espn.com/mma/fightcente
- r/_/id/600062191/league/ufc\nTimes and bouts can change\; this calendar re
- freshes every few hours.
+  (8-1-0) vs Sean Clancy Jr. (9-0-0) · Welterweight\nJulien LeBlanc (10-4-
+ 0) vs Vlasto Čepo (14-4-0) · Middleweight\n\nUpdates:\nDec 12: Moved to 
+ Prelims: Cam Nelson (8-1-0) vs Sean Clancy Jr. (9-0-0) · Welterweight\nDe
+ c 12: Moved to Prelims: Julien LeBlanc (10-4-0) vs Vlasto Čepo (14-4-0) 
+ · Middleweight\nDec 12: Moved to Main Card: Gable Steveson (4-1-0) vs Ter
+ rance Chatman (5-2-0) · Heavyweight\nDec 12: Moved to Main Card: Lance Gi
+ bson Jr. (10-2-0) vs Michael Johnson (25-20-0) · Lightweight\nDec 12: Mov
+ ed to Main Card: Marc-Andre Barriault (18-11-0) vs Tresean Gore (8-4-0) ·
+  Middleweight\nDec 28: Moved to Early Prelims: Tanner Boser (23-11-1) vs J
+ osé Montanha (7-1-0) · Heavyweight\nDec 28: Prelims start moved to Sat J
+ an 30 3:00 PM PST\nDec 28: Main Card start moved to Sat Jan 30 5:00 PM PST
+ \n\nFull card: https://www.espn.com/mma/fightcenter/_/id/600062191/league/
+ ufc\nTimes and bouts can change\; this calendar refreshes every few hours.
 LOCATION:Scotiabank Arena\, Toronto\, ON
 URL:https://www.espn.com/mma/fightcenter/_/id/600062191/league/ufc
 CATEGORIES:UFC\,Prelims
@@ -340,30 +366,29 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-600062191-main@ufc-calendar
-DTSTAMP:20261213T055656Z
-LAST-MODIFIED:20261213T055656Z
-SEQUENCE:4
-DTSTART:20270131T020000Z
-DTEND:20270131T050000Z
+DTSTAMP:20261229T070123Z
+LAST-MODIFIED:20261229T070123Z
+SEQUENCE:5
+DTSTART:20270131T010000Z
+DTEND:20270131T040000Z
 SUMMARY:UFC 336 Main Card: Van vs. Kape
-DESCRIPTION:Main Card starts Sat Jan 30 6:00 PM PST\nWatch: Paramount+\n\nJ
+DESCRIPTION:Main Card starts Sat Jan 30 5:00 PM PST\nWatch: Paramount+\n\nJ
  oshua Van (18-2-0) vs Manel Kape (23-7-0) · Flyweight\nCarlos Prates (24-
  7-0) vs Michael Morales (19-0-0) · Welterweight\nGable Steveson (4-1-0) v
  s Terrance Chatman (5-2-0) · Heavyweight\nLance Gibson Jr. (10-2-0) vs Mi
  chael Johnson (25-20-0) · Lightweight\nMarc-Andre Barriault (18-11-0) vs 
- Tresean Gore (8-4-0) · Middleweight\n\nUpdates:\nNov 23: Added Gable Stev
- eson (4-1-0) vs Terrance Chatman (5-2-0) (Prelims)\nNov 23: Added Tanner B
- oser (23-11-1) vs José Montanha (7-1-0) (Prelims)\nDec 12: Moved to Preli
- ms: Serhiy Sidey (12-2-0) vs Louis Lee Scott (10-0-0) · Bantamweight\nDec
-  12: Moved to Prelims: Cam Nelson (8-1-0) vs Sean Clancy Jr. (9-0-0) · We
- lterweight\nDec 12: Moved to Prelims: Julien LeBlanc (10-4-0) vs Vlasto Č
- epo (14-4-0) · Middleweight\nDec 12: Moved to Main Card: Gable Steveson (
- 4-1-0) vs Terrance Chatman (5-2-0) · Heavyweight\nDec 12: Moved to Main C
- ard: Lance Gibson Jr. (10-2-0) vs Michael Johnson (25-20-0) · Lightweight
- \nDec 12: Moved to Main Card: Marc-Andre Barriault (18-11-0) vs Tresean Go
- re (8-4-0) · Middleweight\n\nFull card: https://www.espn.com/mma/fightcen
- ter/_/id/600062191/league/ufc\nTimes and bouts can change\; this calendar 
- refreshes every few hours.
+ Tresean Gore (8-4-0) · Middleweight\n\nUpdates:\nDec 12: Moved to Prelims
+ : Cam Nelson (8-1-0) vs Sean Clancy Jr. (9-0-0) · Welterweight\nDec 12: M
+ oved to Prelims: Julien LeBlanc (10-4-0) vs Vlasto Čepo (14-4-0) · Middl
+ eweight\nDec 12: Moved to Main Card: Gable Steveson (4-1-0) vs Terrance Ch
+ atman (5-2-0) · Heavyweight\nDec 12: Moved to Main Card: Lance Gibson Jr.
+  (10-2-0) vs Michael Johnson (25-20-0) · Lightweight\nDec 12: Moved to Ma
+ in Card: Marc-Andre Barriault (18-11-0) vs Tresean Gore (8-4-0) · Middlew
+ eight\nDec 28: Moved to Early Prelims: Tanner Boser (23-11-1) vs José Mon
+ tanha (7-1-0) · Heavyweight\nDec 28: Prelims start moved to Sat Jan 30 3:
+ 00 PM PST\nDec 28: Main Card start moved to Sat Jan 30 5:00 PM PST\n\nFull
+  card: https://www.espn.com/mma/fightcenter/_/id/600062191/league/ufc\nTim
+ es and bouts can change\; this calendar refreshes every few hours.
 LOCATION:Scotiabank Arena\, Toronto\, ON
 URL:https://www.espn.com/mma/fightcenter/_/id/600062191/league/ufc
 CATEGORIES:UFC\,Main Card
@@ -500,27 +525,26 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-600062902-early@ufc-calendar
-DTSTAMP:20261218T003152Z
-LAST-MODIFIED:20261218T003152Z
-SEQUENCE:0
-DTSTART:20270220T220000Z
-DTEND:20270221T000000Z
+DTSTAMP:20261229T070123Z
+LAST-MODIFIED:20261229T070123Z
+SEQUENCE:1
+DTSTART:20270220T210000Z
+DTEND:20270220T230000Z
 SUMMARY:UFC 337 Early Prelims: Strickland vs. Imavov 2
-DESCRIPTION:Early Prelims starts Sat Feb 20 2:00 PM PST\nWatch: Paramount+\
+DESCRIPTION:Early Prelims starts Sat Feb 20 1:00 PM PST\nWatch: Paramount+\
  n\nBilly Quarantillo (18-8-0) vs Adam Livingston (8-1-0) · Lightweight\nM
  ike Davis (12-4-0) vs Richie Miranda (13-2-0) · Lightweight\n\nUpdates:\n
- Dec 17: Added Billy Quarantillo (18-8-0) vs Adam Livingston (8-1-0) · Lig
- htweight (Early Prelims)\nDec 17: Added Mike Davis (12-4-0) vs Richie Mira
- nda (13-2-0) · Lightweight (Early Prelims)\nDec 17: Added Maycee Barber (
- 15-3-0) vs Carli Judice (7-2-0) · W Flyweight (Prelims)\nDec 17: Added Ry
- an Gandra (11-1-0) vs Brunno Ferreira (15-5-0) · Middleweight (Prelims)\n
- Dec 17: Added Jessica Andrade (26-15-0) vs Tina Black (16-4-0) · W Straww
- eight (Prelims)\nDec 17: Added Luis Hernandez (9-0-0) vs Mickey Gall (7-8-
- 0) · Middleweight (Prelims)\nDec 17: Added Caio Borralho (19-2-0) vs Greg
- ory Rodrigues (20-6-0) · Middleweight (Main Card)\nDec 17: Added Anthony 
- Wint (9-0-0) vs Allen Frye Jr. (7-1-0) · Heavyweight (Main Card)\n\nFull 
- card: https://www.espn.com/mma/fightcenter/_/id/600062902/league/ufc\nTime
- s and bouts can change\; this calendar refreshes every few hours.
+ Dec 17: Added Ryan Gandra (11-1-0) vs Brunno Ferreira (15-5-0) · Middlewe
+ ight (Prelims)\nDec 17: Added Jessica Andrade (26-15-0) vs Tina Black (16-
+ 4-0) · W Strawweight (Prelims)\nDec 17: Added Luis Hernandez (9-0-0) vs M
+ ickey Gall (7-8-0) · Middleweight (Prelims)\nDec 17: Added Caio Borralho 
+ (19-2-0) vs Gregory Rodrigues (20-6-0) · Middleweight (Main Card)\nDec 17
+ : Added Anthony Wint (9-0-0) vs Allen Frye Jr. (7-1-0) · Heavyweight (Mai
+ n Card)\nDec 28: Early Prelims start moved to Sat Feb 20 1:00 PM PST\nDec 
+ 28: Prelims start moved to Sat Feb 20 3:00 PM PST\nDec 28: Main Card start
+  moved to Sat Feb 20 5:00 PM PST\n\nFull card: https://www.espn.com/mma/fi
+ ghtcenter/_/id/600062902/league/ufc\nTimes and bouts can change\; this cal
+ endar refreshes every few hours.
 LOCATION:Kia Center\, Orlando\, FL
 URL:https://www.espn.com/mma/fightcenter/_/id/600062902/league/ufc
 CATEGORIES:UFC\,Early Prelims
@@ -529,29 +553,28 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-600062902-prelims@ufc-calendar
-DTSTAMP:20261218T003152Z
-LAST-MODIFIED:20261218T003152Z
-SEQUENCE:0
-DTSTART:20270221T000000Z
-DTEND:20270221T020000Z
+DTSTAMP:20261229T070123Z
+LAST-MODIFIED:20261229T070123Z
+SEQUENCE:1
+DTSTART:20270220T230000Z
+DTEND:20270221T010000Z
 SUMMARY:UFC 337 Prelims: Strickland vs. Imavov 2
-DESCRIPTION:Prelims starts Sat Feb 20 4:00 PM PST\nWatch: Paramount+\n\nMay
+DESCRIPTION:Prelims starts Sat Feb 20 3:00 PM PST\nWatch: Paramount+\n\nMay
  cee Barber (15-3-0) vs Carli Judice (7-2-0) · W Flyweight\nRyan Gandra (1
  1-1-0) vs Brunno Ferreira (15-5-0) · Middleweight\nJessica Andrade (26-15
  -0) vs Tina Black (16-4-0) · W Strawweight\nLuis Hernandez (9-0-0) vs Mic
- key Gall (7-8-0) · Middleweight\n\nUpdates:\nDec 17: Added Billy Quaranti
- llo (18-8-0) vs Adam Livingston (8-1-0) · Lightweight (Early Prelims)\nDe
- c 17: Added Mike Davis (12-4-0) vs Richie Miranda (13-2-0) · Lightweight 
- (Early Prelims)\nDec 17: Added Maycee Barber (15-3-0) vs Carli Judice (7-2
- -0) · W Flyweight (Prelims)\nDec 17: Added Ryan Gandra (11-1-0) vs Brunno
-  Ferreira (15-5-0) · Middleweight (Prelims)\nDec 17: Added Jessica Andrad
- e (26-15-0) vs Tina Black (16-4-0) · W Strawweight (Prelims)\nDec 17: Add
- ed Luis Hernandez (9-0-0) vs Mickey Gall (7-8-0) · Middleweight (Prelims)
- \nDec 17: Added Caio Borralho (19-2-0) vs Gregory Rodrigues (20-6-0) · Mi
- ddleweight (Main Card)\nDec 17: Added Anthony Wint (9-0-0) vs Allen Frye J
- r. (7-1-0) · Heavyweight (Main Card)\n\nFull card: https://www.espn.com/m
- ma/fightcenter/_/id/600062902/league/ufc\nTimes and bouts can change\; thi
- s calendar refreshes every few hours.
+ key Gall (7-8-0) · Middleweight\n\nUpdates:\nDec 17: Added Ryan Gandra (1
+ 1-1-0) vs Brunno Ferreira (15-5-0) · Middleweight (Prelims)\nDec 17: Adde
+ d Jessica Andrade (26-15-0) vs Tina Black (16-4-0) · W Strawweight (Preli
+ ms)\nDec 17: Added Luis Hernandez (9-0-0) vs Mickey Gall (7-8-0) · Middle
+ weight (Prelims)\nDec 17: Added Caio Borralho (19-2-0) vs Gregory Rodrigue
+ s (20-6-0) · Middleweight (Main Card)\nDec 17: Added Anthony Wint (9-0-0)
+  vs Allen Frye Jr. (7-1-0) · Heavyweight (Main Card)\nDec 28: Early Preli
+ ms start moved to Sat Feb 20 1:00 PM PST\nDec 28: Prelims start moved to S
+ at Feb 20 3:00 PM PST\nDec 28: Main Card start moved to Sat Feb 20 5:00 PM
+  PST\n\nFull card: https://www.espn.com/mma/fightcenter/_/id/600062902/lea
+ gue/ufc\nTimes and bouts can change\; this calendar refreshes every few ho
+ urs.
 LOCATION:Kia Center\, Orlando\, FL
 URL:https://www.espn.com/mma/fightcenter/_/id/600062902/league/ufc
 CATEGORIES:UFC\,Prelims
@@ -560,30 +583,29 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-600062902-main@ufc-calendar
-DTSTAMP:20261220T045551Z
-LAST-MODIFIED:20261220T045551Z
-SEQUENCE:3
-DTSTART:20270221T020000Z
-DTEND:20270221T050000Z
+DTSTAMP:20261229T070123Z
+LAST-MODIFIED:20261229T070123Z
+SEQUENCE:4
+DTSTART:20270221T010000Z
+DTEND:20270221T040000Z
 SUMMARY:UFC 337 Main Card: Strickland vs. Imavov 2
-DESCRIPTION:Main Card starts Sat Feb 20 6:00 PM PST\nWatch: Paramount+\n\nS
+DESCRIPTION:Main Card starts Sat Feb 20 5:00 PM PST\nWatch: Paramount+\n\nS
  ean Strickland (31-7-0) vs Nassourdine Imavov (17-4-0) · Middleweight\nJo
  rge Masvidal (35-17-0) vs Mike Perry (15-9-0) · Welterweight\nCharles Jou
  rdain (18-9-1) vs Rob Font (22-10-0) · Bantamweight\nCaio Borralho (19-2-
  0) vs Gregory Rodrigues (20-6-0) · Middleweight\nAnthony Wint (9-0-0) vs 
- Allen Frye Jr. (7-1-0) · Heavyweight\n\nUpdates:\nDec 17: Added Billy Qua
- rantillo (18-8-0) vs Adam Livingston (8-1-0) · Lightweight (Early Prelims
- )\nDec 17: Added Mike Davis (12-4-0) vs Richie Miranda (13-2-0) · Lightwe
- ight (Early Prelims)\nDec 17: Added Maycee Barber (15-3-0) vs Carli Judice
-  (7-2-0) · W Flyweight (Prelims)\nDec 17: Added Ryan Gandra (11-1-0) vs B
- runno Ferreira (15-5-0) · Middleweight (Prelims)\nDec 17: Added Jessica A
- ndrade (26-15-0) vs Tina Black (16-4-0) · W Strawweight (Prelims)\nDec 17
- : Added Luis Hernandez (9-0-0) vs Mickey Gall (7-8-0) · Middleweight (Pre
- lims)\nDec 17: Added Caio Borralho (19-2-0) vs Gregory Rodrigues (20-6-0) 
- · Middleweight (Main Card)\nDec 17: Added Anthony Wint (9-0-0) vs Allen F
- rye Jr. (7-1-0) · Heavyweight (Main Card)\n\nFull card: https://www.espn.
- com/mma/fightcenter/_/id/600062902/league/ufc\nTimes and bouts can change\
- ; this calendar refreshes every few hours.
+ Allen Frye Jr. (7-1-0) · Heavyweight\n\nUpdates:\nDec 17: Added Ryan Gand
+ ra (11-1-0) vs Brunno Ferreira (15-5-0) · Middleweight (Prelims)\nDec 17:
+  Added Jessica Andrade (26-15-0) vs Tina Black (16-4-0) · W Strawweight (
+ Prelims)\nDec 17: Added Luis Hernandez (9-0-0) vs Mickey Gall (7-8-0) · M
+ iddleweight (Prelims)\nDec 17: Added Caio Borralho (19-2-0) vs Gregory Rod
+ rigues (20-6-0) · Middleweight (Main Card)\nDec 17: Added Anthony Wint (9
+ -0-0) vs Allen Frye Jr. (7-1-0) · Heavyweight (Main Card)\nDec 28: Early 
+ Prelims start moved to Sat Feb 20 1:00 PM PST\nDec 28: Prelims start moved
+  to Sat Feb 20 3:00 PM PST\nDec 28: Main Card start moved to Sat Feb 20 5:
+ 00 PM PST\n\nFull card: https://www.espn.com/mma/fightcenter/_/id/60006290
+ 2/league/ufc\nTimes and bouts can change\; this calendar refreshes every f
+ ew hours.
 LOCATION:Kia Center\, Orlando\, FL
 URL:https://www.espn.com/mma/fightcenter/_/id/600062902/league/ufc
 CATEGORIES:UFC\,Main Card

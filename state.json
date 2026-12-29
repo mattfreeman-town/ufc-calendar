@@ -91,7 +91,7 @@
           "line": "Joshua Van (18-2-0) vs Manel Kape (23-7-0) \u00b7 Flyweight"
         },
         "jos\u00e9 montanha vs tanner boser": {
-          "kind": "prelims",
+          "kind": "early",
           "line": "Tanner Boser (23-11-1) vs Jos\u00e9 Montanha (7-1-0) \u00b7 Heavyweight"
         },
         "julien leblanc vs vlasto \u010depo": {
@@ -111,20 +111,21 @@
           "line": "Marc-Andre Barriault (18-11-0) vs Tresean Gore (8-4-0) \u00b7 Middleweight"
         }
       },
-      "last_start": "2027-01-31T02:00:00+00:00",
+      "last_start": "2027-01-31T01:00:00+00:00",
       "log": [
-        "Nov 23: Added Gable Steveson (4-1-0) vs Terrance Chatman (5-2-0) (Prelims)",
-        "Nov 23: Added Tanner Boser (23-11-1) vs Jos\u00e9 Montanha (7-1-0) (Prelims)",
-        "Dec 12: Moved to Prelims: Serhiy Sidey (12-2-0) vs Louis Lee Scott (10-0-0) \u00b7 Bantamweight",
         "Dec 12: Moved to Prelims: Cam Nelson (8-1-0) vs Sean Clancy Jr. (9-0-0) \u00b7 Welterweight",
         "Dec 12: Moved to Prelims: Julien LeBlanc (10-4-0) vs Vlasto \u010cepo (14-4-0) \u00b7 Middleweight",
         "Dec 12: Moved to Main Card: Gable Steveson (4-1-0) vs Terrance Chatman (5-2-0) \u00b7 Heavyweight",
         "Dec 12: Moved to Main Card: Lance Gibson Jr. (10-2-0) vs Michael Johnson (25-20-0) \u00b7 Lightweight",
-        "Dec 12: Moved to Main Card: Marc-Andre Barriault (18-11-0) vs Tresean Gore (8-4-0) \u00b7 Middleweight"
+        "Dec 12: Moved to Main Card: Marc-Andre Barriault (18-11-0) vs Tresean Gore (8-4-0) \u00b7 Middleweight",
+        "Dec 28: Moved to Early Prelims: Tanner Boser (23-11-1) vs Jos\u00e9 Montanha (7-1-0) \u00b7 Heavyweight",
+        "Dec 28: Prelims start moved to Sat Jan 30 3:00 PM PST",
+        "Dec 28: Main Card start moved to Sat Jan 30 5:00 PM PST"
       ],
       "starts": {
-        "main": "2027-01-31T02:00:00+00:00",
-        "prelims": "2027-01-31T00:00:00+00:00"
+        "early": "2027-01-30T21:00:00+00:00",
+        "main": "2027-01-31T01:00:00+00:00",
+        "prelims": "2027-01-30T23:00:00+00:00"
       }
     },
     "600062420": {
@@ -521,21 +522,21 @@
           "line": "Sean Strickland (31-7-0) vs Nassourdine Imavov (17-4-0) \u00b7 Middleweight"
         }
       },
-      "last_start": "2027-02-21T02:00:00+00:00",
+      "last_start": "2027-02-21T01:00:00+00:00",
       "log": [
-        "Dec 17: Added Billy Quarantillo (18-8-0) vs Adam Livingston (8-1-0) \u00b7 Lightweight (Early Prelims)",
-        "Dec 17: Added Mike Davis (12-4-0) vs Richie Miranda (13-2-0) \u00b7 Lightweight (Early Prelims)",
-        "Dec 17: Added Maycee Barber (15-3-0) vs Carli Judice (7-2-0) \u00b7 W Flyweight (Prelims)",
         "Dec 17: Added Ryan Gandra (11-1-0) vs Brunno Ferreira (15-5-0) \u00b7 Middleweight (Prelims)",
         "Dec 17: Added Jessica Andrade (26-15-0) vs Tina Black (16-4-0) \u00b7 W Strawweight (Prelims)",
         "Dec 17: Added Luis Hernandez (9-0-0) vs Mickey Gall (7-8-0) \u00b7 Middleweight (Prelims)",
         "Dec 17: Added Caio Borralho (19-2-0) vs Gregory Rodrigues (20-6-0) \u00b7 Middleweight (Main Card)",
-        "Dec 17: Added Anthony Wint (9-0-0) vs Allen Frye Jr. (7-1-0) \u00b7 Heavyweight (Main Card)"
+        "Dec 17: Added Anthony Wint (9-0-0) vs Allen Frye Jr. (7-1-0) \u00b7 Heavyweight (Main Card)",
+        "Dec 28: Early Prelims start moved to Sat Feb 20 1:00 PM PST",
+        "Dec 28: Prelims start moved to Sat Feb 20 3:00 PM PST",
+        "Dec 28: Main Card start moved to Sat Feb 20 5:00 PM PST"
       ],
       "starts": {
-        "early": "2027-02-20T22:00:00+00:00",
-        "main": "2027-02-21T02:00:00+00:00",
-        "prelims": "2027-02-21T00:00:00+00:00"
+        "early": "2027-02-20T21:00:00+00:00",
+        "main": "2027-02-21T01:00:00+00:00",
+        "prelims": "2027-02-20T23:00:00+00:00"
       }
     },
     "600063620": {
@@ -596,15 +597,20 @@
       "modified": "20261213T055656Z",
       "seq": 16
     },
+    "ufc-600062191-early@ufc-calendar": {
+      "hash": "68be80c14d09c0842e02e5d52bf9bdf44ffab41bb02a2327231c5aae51c664a3",
+      "modified": "20261229T070123Z",
+      "seq": 0
+    },
     "ufc-600062191-main@ufc-calendar": {
-      "hash": "7bb339880c5184ab01422ff2efa37966fddf2b1020433734e4ab932b95e7fc16",
-      "modified": "20261213T055656Z",
-      "seq": 4
+      "hash": "a2f70b81992c1d15870a50a05f71d9f79b69913747099f38121c76830ca5b7cb",
+      "modified": "20261229T070123Z",
+      "seq": 5
     },
     "ufc-600062191-prelims@ufc-calendar": {
-      "hash": "279a7a86bc06167fa9a12742cf67d4081c002f1b87202584039cda0fbdcba299",
-      "modified": "20261213T055656Z",
-      "seq": 5
+      "hash": "9a9a5ab5ca14791f8cb90d82ae2c8f8d60c1d177efec09ee61ad4e97159d6721",
+      "modified": "20261229T070123Z",
+      "seq": 6
     },
     "ufc-600062420-main@ufc-calendar": {
       "hash": "e46fd91c9d9aefa4f7e1f8aa7ad5b93feb72b3d08ccb67a2f411681fe122f7d3",
@@ -657,19 +663,19 @@
       "seq": 4
     },
     "ufc-600062902-early@ufc-calendar": {
-      "hash": "2d43783e8392bc3d2086438be424bc9ad0c4d133d3feb3c97b76fa302149492f",
-      "modified": "20261218T003152Z",
-      "seq": 0
+      "hash": "d5fbc732867717a9e8fb628d3dc0906ae2eff02a4d0f88d4166f3aae29b26e5e",
+      "modified": "20261229T070123Z",
+      "seq": 1
     },
     "ufc-600062902-main@ufc-calendar": {
-      "hash": "67cda4640388f7de34e99411ca3482fde6ef62bec6bc03918579e6b5a481774f",
-      "modified": "20261220T045551Z",
-      "seq": 3
+      "hash": "6b7aa7259ec423419c8490bd7489d1e96f6087bcaa929dd3544a72bb9b6e8d17",
+      "modified": "20261229T070123Z",
+      "seq": 4
     },
     "ufc-600062902-prelims@ufc-calendar": {
-      "hash": "dd7fb716afb871222bbb6ad23b4543576467d6b367c86227094084479790a25b",
-      "modified": "20261218T003152Z",
-      "seq": 0
+      "hash": "defe3d520baf50ca766c09d1c67cab32538158dad386b678ea5a961cf1472018",
+      "modified": "20261229T070123Z",
+      "seq": 1
     },
     "ufc-600063620-main@ufc-calendar": {
       "hash": "8c46a62ffc67e6cb5d8d7b8d5ec984f3961f4a2e42aee9abfe98476574b88ce8",
