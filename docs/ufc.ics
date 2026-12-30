@@ -397,32 +397,31 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-600062420-prelims@ufc-calendar
-DTSTAMP:20261218T003152Z
-LAST-MODIFIED:20261218T003152Z
-SEQUENCE:4
-DTSTART:20270206T190000Z
-DTEND:20270206T220000Z
+DTSTAMP:20261230T233637Z
+LAST-MODIFIED:20261230T233637Z
+SEQUENCE:5
+DTSTART:20270206T220000Z
+DTEND:20270207T010000Z
 SUMMARY:UFC Fight Night Prelims: Salkilld vs. Saint Denis
-DESCRIPTION:Prelims starts Sat Feb 6 11:00 AM PST\nWatch: Paramount+\n\nJin
- iushiyue (13-4-0) vs Takaya Suzuki (8-1-0) · Flyweight\nMeng Bo (23-8-0) 
- vs Bo Hyun Park (10-3-0) · W Strawweight\nJonathan Micallef (10-1-0) vs S
- am Patterson (15-3-1) · Welterweight\nNina Milošević (10-1-0) vs Josian
- e Nunes (10-4-0) · W Bantamweight\nModestas Bukauskas (21-7-0) vs Jimmy C
- rute (14-4-2) · Light Heavyweight\nBen Johnston (5-2-0) vs Preston LaGran
- ge (7-1-0) · Middleweight\nCam Rowston (15-4-0) vs Ismail Naurdiev (26-8-
- 0) · Middleweight\n\nUpdates:\nNov 11: Added Meng Bo (23-8-0) vs Bo Hyun 
- Park (0-1-0) · W Strawweight (Prelims)\nNov 11: Added George Mangos (7-1-
- 0) vs Dagiisuren Chagnaadorj (11-2-0) · Featherweight (Main Card)\nNov 11
- : Added Rabindra Dhant (10-1-0) vs Ryo Tajima (12-3-0) · Bantamweight (Ma
- in Card)\nNov 20: Added Jonathan Micallef (10-1-0) vs Sam Patterson (15-3-
- 1) · Welterweight (Prelims)\nDec 8: Added Nina Milošević (10-1-0) vs Jo
- siane Nunes (10-4-0) · W Bantamweight (Prelims)\nDec 8: Added Modestas Bu
- kauskas (21-7-0) vs Jimmy Crute (14-4-2) · Light Heavyweight (Prelims)\nD
- ec 17: Added Ben Johnston (5-2-0) vs Preston LaGrange (7-1-0) · Middlewei
- ght (Prelims)\nDec 17: Added Cam Rowston (15-4-0) vs Ismail Naurdiev (26-8
- -0) · Middleweight (Prelims)\n\nFull card: https://www.espn.com/mma/fight
- center/_/id/600062420/league/ufc\nTimes and bouts can change\; this calend
- ar refreshes every few hours.
+DESCRIPTION:Prelims starts Sat Feb 6 2:00 PM PST\nWatch: Paramount+\n\nJini
+ ushiyue (13-4-0) vs Takaya Suzuki (8-1-0) · Flyweight\nMeng Bo (23-8-0) v
+ s Bo Hyun Park (10-3-0) · W Strawweight\nJonathan Micallef (10-1-0) vs Sa
+ m Patterson (15-3-1) · Welterweight\nNina Milošević (10-1-0) vs Josiane
+  Nunes (10-4-0) · W Bantamweight\nModestas Bukauskas (21-7-0) vs Jimmy Cr
+ ute (14-4-2) · Light Heavyweight\nBen Johnston (5-2-0) vs Preston LaGrang
+ e (7-1-0) · Middleweight\nCam Rowston (15-4-0) vs Ismail Naurdiev (26-8-0
+ ) · Middleweight\n\nUpdates:\nNov 11: Added Rabindra Dhant (10-1-0) vs Ry
+ o Tajima (12-3-0) · Bantamweight (Main Card)\nNov 20: Added Jonathan Mica
+ llef (10-1-0) vs Sam Patterson (15-3-1) · Welterweight (Prelims)\nDec 8: 
+ Added Nina Milošević (10-1-0) vs Josiane Nunes (10-4-0) · W Bantamweigh
+ t (Prelims)\nDec 8: Added Modestas Bukauskas (21-7-0) vs Jimmy Crute (14-4
+ -2) · Light Heavyweight (Prelims)\nDec 17: Added Ben Johnston (5-2-0) vs 
+ Preston LaGrange (7-1-0) · Middleweight (Prelims)\nDec 17: Added Cam Rows
+ ton (15-4-0) vs Ismail Naurdiev (26-8-0) · Middleweight (Prelims)\nDec 30
+ : Prelims start moved to Sat Feb 6 2:00 PM PST\nDec 30: Main Card start mo
+ ved to Sat Feb 6 5:00 PM PST\n\nFull card: https://www.espn.com/mma/fightc
+ enter/_/id/600062420/league/ufc\nTimes and bouts can change\; this calenda
+ r refreshes every few hours.
 LOCATION:Afterpay Arena\, Sydney\, NSW
 URL:https://www.espn.com/mma/fightcenter/_/id/600062420/league/ufc
 CATEGORIES:UFC\,Prelims
@@ -431,29 +430,28 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-600062420-main@ufc-calendar
-DTSTAMP:20261218T003152Z
-LAST-MODIFIED:20261218T003152Z
-SEQUENCE:7
-DTSTART:20270206T220000Z
-DTEND:20270207T010000Z
+DTSTAMP:20261230T233637Z
+LAST-MODIFIED:20261230T233637Z
+SEQUENCE:8
+DTSTART:20270207T010000Z
+DTEND:20270207T040000Z
 SUMMARY:UFC Fight Night Main Card: Salkilld vs. Saint Denis
-DESCRIPTION:Main Card starts Sat Feb 6 2:00 PM PST\nWatch: Paramount+\n\nQu
+DESCRIPTION:Main Card starts Sat Feb 6 5:00 PM PST\nWatch: Paramount+\n\nQu
  illan Salkilld (13-1-0) vs Benoît Saint Denis (17-4-0) · Lightweight\nBo
  gdan Guskov (18-4-1) vs Robert Whittaker (28-9-0) · Light Heavyweight\nMa
  rwan Rahiki (9-1-0) vs JooSang Yoo (9-2-0) · Featherweight\nKaan Ofli (15
  -4-1) vs Joanderson Brito (20-5-1) · Featherweight\nGeorge Mangos (7-1-0)
   vs Dagiisuren Chagnaadorj (11-2-0) · Featherweight\nRabindra Dhant (10-1
- -0) vs Ryo Tajima (12-3-0) · Bantamweight\n\nUpdates:\nNov 11: Added Meng
-  Bo (23-8-0) vs Bo Hyun Park (0-1-0) · W Strawweight (Prelims)\nNov 11: A
- dded George Mangos (7-1-0) vs Dagiisuren Chagnaadorj (11-2-0) · Featherwe
- ight (Main Card)\nNov 11: Added Rabindra Dhant (10-1-0) vs Ryo Tajima (12-
- 3-0) · Bantamweight (Main Card)\nNov 20: Added Jonathan Micallef (10-1-0)
-  vs Sam Patterson (15-3-1) · Welterweight (Prelims)\nDec 8: Added Nina Mi
- lošević (10-1-0) vs Josiane Nunes (10-4-0) · W Bantamweight (Prelims)\n
- Dec 8: Added Modestas Bukauskas (21-7-0) vs Jimmy Crute (14-4-2) · Light 
- Heavyweight (Prelims)\nDec 17: Added Ben Johnston (5-2-0) vs Preston LaGra
- nge (7-1-0) · Middleweight (Prelims)\nDec 17: Added Cam Rowston (15-4-0) 
- vs Ismail Naurdiev (26-8-0) · Middleweight (Prelims)\n\nFull card: https:
+ -0) vs Ryo Tajima (12-3-0) · Bantamweight\n\nUpdates:\nNov 11: Added Rabi
+ ndra Dhant (10-1-0) vs Ryo Tajima (12-3-0) · Bantamweight (Main Card)\nNo
+ v 20: Added Jonathan Micallef (10-1-0) vs Sam Patterson (15-3-1) · Welter
+ weight (Prelims)\nDec 8: Added Nina Milošević (10-1-0) vs Josiane Nunes 
+ (10-4-0) · W Bantamweight (Prelims)\nDec 8: Added Modestas Bukauskas (21-
+ 7-0) vs Jimmy Crute (14-4-2) · Light Heavyweight (Prelims)\nDec 17: Added
+  Ben Johnston (5-2-0) vs Preston LaGrange (7-1-0) · Middleweight (Prelims
+ )\nDec 17: Added Cam Rowston (15-4-0) vs Ismail Naurdiev (26-8-0) · Middl
+ eweight (Prelims)\nDec 30: Prelims start moved to Sat Feb 6 2:00 PM PST\nD
+ ec 30: Main Card start moved to Sat Feb 6 5:00 PM PST\n\nFull card: https:
  //www.espn.com/mma/fightcenter/_/id/600062420/league/ufc\nTimes and bouts 
  can change\; this calendar refreshes every few hours.
 LOCATION:Afterpay Arena\, Sydney\, NSW
@@ -671,16 +669,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-600063640-card@ufc-calendar
-DTSTAMP:20261213T055656Z
-LAST-MODIFIED:20261213T055656Z
-SEQUENCE:0
-DTSTART:20270327T120000Z
-DTEND:20270327T160000Z
+DTSTAMP:20261230T233637Z
+LAST-MODIFIED:20261230T233637Z
+SEQUENCE:1
+DTSTART:20270327T230000Z
+DTEND:20270328T030000Z
 SUMMARY:UFC Fight Night: Japan (card TBA)
-DESCRIPTION:Card starts Sat Mar 27 5:00 AM PDT\n\nFights not announced yet.
-  This entry fills in as bouts are booked.\n\nFull card: https://www.espn.c
- om/mma/fightcenter/_/id/600063640/league/ufc\nTimes and bouts can change\;
-  this calendar refreshes every few hours.
+DESCRIPTION:Card starts Sat Mar 27 4:00 PM PDT\n\nFights not announced yet.
+  This entry fills in as bouts are booked.\n\nUpdates:\nDec 30: Card start 
+ moved to Sat Mar 27 4:00 PM PDT\n\nFull card: https://www.espn.com/mma/fig
+ htcenter/_/id/600063640/league/ufc\nTimes and bouts can change\; this cale
+ ndar refreshes every few hours.
 LOCATION:IG Arena\, Nagoya\, Japan
 URL:https://www.espn.com/mma/fightcenter/_/id/600063640/league/ufc
 CATEGORIES:UFC\,Card

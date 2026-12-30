@@ -183,20 +183,20 @@
           "line": "Rabindra Dhant (10-1-0) vs Ryo Tajima (12-3-0) \u00b7 Bantamweight"
         }
       },
-      "last_start": "2027-02-06T22:00:00+00:00",
+      "last_start": "2027-02-07T01:00:00+00:00",
       "log": [
-        "Nov 11: Added Meng Bo (23-8-0) vs Bo Hyun Park (0-1-0) \u00b7 W Strawweight (Prelims)",
-        "Nov 11: Added George Mangos (7-1-0) vs Dagiisuren Chagnaadorj (11-2-0) \u00b7 Featherweight (Main Card)",
         "Nov 11: Added Rabindra Dhant (10-1-0) vs Ryo Tajima (12-3-0) \u00b7 Bantamweight (Main Card)",
         "Nov 20: Added Jonathan Micallef (10-1-0) vs Sam Patterson (15-3-1) \u00b7 Welterweight (Prelims)",
         "Dec 8: Added Nina Milo\u0161evi\u0107 (10-1-0) vs Josiane Nunes (10-4-0) \u00b7 W Bantamweight (Prelims)",
         "Dec 8: Added Modestas Bukauskas (21-7-0) vs Jimmy Crute (14-4-2) \u00b7 Light Heavyweight (Prelims)",
         "Dec 17: Added Ben Johnston (5-2-0) vs Preston LaGrange (7-1-0) \u00b7 Middleweight (Prelims)",
-        "Dec 17: Added Cam Rowston (15-4-0) vs Ismail Naurdiev (26-8-0) \u00b7 Middleweight (Prelims)"
+        "Dec 17: Added Cam Rowston (15-4-0) vs Ismail Naurdiev (26-8-0) \u00b7 Middleweight (Prelims)",
+        "Dec 30: Prelims start moved to Sat Feb 6 2:00 PM PST",
+        "Dec 30: Main Card start moved to Sat Feb 6 5:00 PM PST"
       ],
       "starts": {
-        "main": "2027-02-06T22:00:00+00:00",
-        "prelims": "2027-02-06T19:00:00+00:00"
+        "main": "2027-02-07T01:00:00+00:00",
+        "prelims": "2027-02-06T22:00:00+00:00"
       }
     },
     "600062421": {
@@ -556,10 +556,12 @@
     },
     "600063640": {
       "bouts": {},
-      "last_start": "2027-03-27T12:00:00+00:00",
-      "log": [],
+      "last_start": "2027-03-27T23:00:00+00:00",
+      "log": [
+        "Dec 30: Card start moved to Sat Mar 27 4:00 PM PDT"
+      ],
       "starts": {
-        "card": "2027-03-27T12:00:00+00:00"
+        "card": "2027-03-27T23:00:00+00:00"
       }
     },
     "600063764": {
@@ -613,14 +615,14 @@
       "seq": 6
     },
     "ufc-600062420-main@ufc-calendar": {
-      "hash": "e46fd91c9d9aefa4f7e1f8aa7ad5b93feb72b3d08ccb67a2f411681fe122f7d3",
-      "modified": "20261218T003152Z",
-      "seq": 7
+      "hash": "10c32a16f287f9c7eefa8d3f8523246c97ea425c866539ddc785b89e4992b27e",
+      "modified": "20261230T233637Z",
+      "seq": 8
     },
     "ufc-600062420-prelims@ufc-calendar": {
-      "hash": "f1642fc4c483b7e71a7aca95661955c367d40fcb7b3c6529beab0aac0bbed4b1",
-      "modified": "20261218T003152Z",
-      "seq": 4
+      "hash": "cbe677c6fbc37c4f4e8ce212a9088b3a381df31c7afa573424e6fa6ae1505789",
+      "modified": "20261230T233637Z",
+      "seq": 5
     },
     "ufc-600062421-main@ufc-calendar": {
       "hash": "418fd8781957a607c4932fedc6e3383717efdd503533c7a812aa90db5759b223",
@@ -683,9 +685,9 @@
       "seq": 0
     },
     "ufc-600063640-card@ufc-calendar": {
-      "hash": "f3a2035fe65acec9397c62445bdf7b25835e7764fb6a8c9353f558774403e9d9",
-      "modified": "20261213T055656Z",
-      "seq": 0
+      "hash": "b45b4f511671ec40c4011cec84f76a0f3ae87f6d285a6c1b0d95e28d362bf76b",
+      "modified": "20261230T233637Z",
+      "seq": 1
     },
     "ufc-600063764-card@ufc-calendar": {
       "hash": "ef57905024f90e0f1d335c4aeefb387c5c5c55f04bad89fe24f7b2e84c4fe4e5",
